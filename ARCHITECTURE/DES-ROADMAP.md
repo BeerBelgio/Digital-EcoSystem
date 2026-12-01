@@ -8,7 +8,7 @@
 | [DiGEST](../PROJECTS/digest/STATUS.md) | 0.13.0 PUBLIC/STAGING/PARTIAL, pre-release sorgente pubblicata; D/E chiuse nel perimetro sintetico, F Playground in preparazione; recupero artistico WildFlowers come direzione separata; LIVE/cutover non attivati |
 | DES storico | Recovery #119 chiuso, pubblicazione paused, checkpoint congelato; Actions disabilitate per decisione owner; R10 cumulativa superata, R1a differita |
 | DES/DESp | Pubblicazione documentale 0.3.0 completata; consolidamento 0.3.2; CI minima, Attribution Gate e cutoff storico prossimi; cutover produttivo ancora separato |
-| Licenze / pipeline | Indirizzo Studio 04 approvato; Studio 05 CI minima candidata offline; hosted e gate di attribuzione da verificare |
+| Licenze / pipeline | Indirizzo Studio 04 approvato; Studio 05 CI minima: workflow predisposto; primo gate hosted e verifica post-merge necessari, attribuzione separata |
 | Research | Creative Chronicle solo dopo Bridge; integrazione INDEX/DiGEST dopo DiGEST pubblico e LIVE; R3 differito |
 
 Non costituisce nuove attività censite, release o date obbligatorie. Ciascuna accettazione mantiene il proprio perimetro.
@@ -19,11 +19,11 @@ Consolidamento semantico mirato e Control Room locale; 03e in verifica. Contratt
 
 ## Studio 05 — checkpoint candidato
 
-CI documentale minima in bozza inattiva, validatore strutturale adattato al solo percorso del workflow previsto. La Control Room e i contatori correnti non cambiano. Ritiro di workflow storici, nuove acquisizioni, scritture private, pubblicazione del Garden e migrazione del ledger restano HOLD fino ai rispettivi gate. Il futuro percorso di indipendenza dai componenti stock per B4~M4L è differito a dopo il cantiere attuale.
+La candidata dello Studio 05 è ripresa in `.github/workflows/document-validation.yml`: un job `validate`, runner Ubuntu standard, Python 3.11 e libreria standard, checkout e setup Python con pin integrali. Trigger PR (opened, synchronize, reopened, ready_for_review), push main e dispatch manuale; niente filtri path, segreti privati, cache, artifact, scritture o acquisizioni. La CI verifica la Control Room senza rigenerarla; annulla solo le run obsolete della stessa PR. Accettazione subordinata al primo SUCCESS hosted e alla verifica post-merge. Il validatore strutturale ammette già il solo percorso previsto. Il check documentale non è un gate fidato di attribuzione; nessuna branch protection dichiarata attiva o modificata. La Control Room e i contatori correnti non cambiano. Ritiro di workflow storici, nuove acquisizioni, scritture private, pubblicazione del Garden e migrazione del ledger restano HOLD fino ai rispettivi gate. Il futuro percorso di indipendenza dai componenti stock per B4~M4L è differito a dopo il cantiere attuale.
 
 ## Prima edizione documentale e transizione
 
-L’edizione 0.3.0 separa la pubblicazione della conoscenza dal trasferimento delle funzioni produttive. Control Room e validazione documentale disponibili localmente; CI hosted, Attribution Gate reale, acquisizione DataBrag e cutover DiGEST non attivati. La transizione preserva il vecchio sistema fino ad accettazione e rollback verificati. Le prove documentali non attestano i permessi di redistribuzione dei prodotti o la portabilità dei rispettivi runtime.
+L’edizione 0.3.0 separa la pubblicazione della conoscenza dal trasferimento delle funzioni produttive. Alla prima edizione, Control Room e validazione documentale erano disponibili localmente, senza CI hosted. La CI minima è ora predisposta con accettazione separata; Attribution Gate reale, acquisizione DataBrag e cutover DiGEST non attivati. La transizione preserva il vecchio sistema fino ad accettazione e rollback verificati. Le prove documentali non attestano i permessi di redistribuzione dei prodotti o la portabilità dei rispettivi runtime.
 
 ## Checkpoint operativo — 01/12/2026
 

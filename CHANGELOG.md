@@ -32,3 +32,7 @@ Ricostruzione del nucleo DES pubblico: Foundation e governance comuni, diari con
 - 01/12/2026 — [Profilo BeerBelgio #1](https://github.com/BeerBelgio/beerbelgio/pull/1) integrata: descrizione Garden e collegamenti ai prodotti pubblici; immagine invariata. Release profilo differita al cutover.
 - 01/12/2026 — Audit trasversale delle nove repository: conservazione dei duplicati funzionali/storici; tracciamento degli interventi INDEX, B4~M4L, HUB e allineamenti editoriali DataBrag/DiGEST nei diari esistenti. Ripresa studi Copilot e direzione artistica WildFlowers; nessuna nuova attività censita.
 - Consolidamento documentale, non bump normativo o nuova release. CI minima e Attribution Gate del nuovo DES non ancora attivi; cutoff e transizione produttiva separati.
+
+## Infrastruttura — CI documentale minima
+
+- 01/12/2026 — Ripresa della candidata Studio 05 sul DES 0.3.2: un workflow read-only, pin integrali, quattro verifiche documentali e controllo finale Git clean. Validatore e regressioni esistenti invariati. Accettazione hosted e verifica post-merge separate. Nessuna nuova policy di attribuzione, modifica normativa, acquisizione, release o pubblicazione Garden.
