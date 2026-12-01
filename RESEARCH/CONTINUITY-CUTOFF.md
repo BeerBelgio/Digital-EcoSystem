@@ -41,3 +41,7 @@ La [Draft #6](https://github.com/BeerBelgio/Digital-EcoSystem/pull/6), head `2c6
 - AG-04c: accettazione del registro sorgenti e della baseline importabile, adozione idempotente, verifica last-good e rollback. Shadow e pubblicazione DiGEST restano gate distinti. Non trasferire dati grezzi, ledger o evidenze private su main pubblico.
 
 Questo documento non autorizza nuove acquisizioni, cambi di whitelist, scritture nel ledger o DataBrag, né una nuova release. La baseline storica rimane immutata.
+
+## Esito successivo — AG-04 accettato in privato
+
+AG-03b completato con #8, gate automatico verificato e merge owner firmato successivo alla prova. AG-04b/c/d hanno verificato mapping e riconciliazione offline, no-op dei commit condivisi, review delle equivalenze prive di prova, separazione tecnica/Owner-only e rollback. L’owner ha autorizzato soltanto la decisione relativa al merge #8 in un checkpoint privato separato; evidenze, decisione, ledger e proiezione restano privati. Il checkpoint storico non è stato riscritto. Non riaprire AG-04 per il confronto B06-C0: riusarne il risultato nel contratto dell’adapter. Nessuna ulteriore adozione, ingresso DiGEST, pubblicazione o whitelist autorizzati. Le condizioni dei paragrafi precedenti descrivono il contratto candidato storico.

@@ -2,13 +2,13 @@
 
 | Percorso | Stato / prossima condizione |
 |---|---|
-| INDEX | 0.22.1 FINAL; #16–#19 da integrare secondo dipendenze; componenti mature prima della conclusione UI #19, poi Pages e release; benchmark accettati preservati |
-| Bridge | Ripresa dopo INDEX; OpenMosh, WebGL2 v2, multipass/history, due layer FX seriali, mapping e rendering; doppio FX nello stesso layer distinto; diritti/portabilità separati |
-| DataBrag | 0.8.0 CANDIDATE PUBLIC, pre-release sorgente pubblicata, B06 live-prep accettato; confronto reale INDEX PENDING GO, Shadow/cutover HOLD |
-| [DiGEST](../PROJECTS/digest/STATUS.md) | 0.13.0 PUBLIC/STAGING/PARTIAL, pre-release sorgente pubblicata; D/E chiuse nel perimetro sintetico, F Playground in preparazione; recupero artistico WildFlowers come direzione separata; LIVE/cutover non attivati |
+| INDEX | 0.23.0 FINAL e Benchmark 0.4.0 FINAL, #16–#20 integrate; handoff Bridge; CF-001 separato |
+| Bridge | 1.3 Testing sigillata; B0 ricognizione documentale, verifica locale prima di B1; FX v2, multipass/history e diritti separati |
+| DataBrag | 0.8.0 CANDIDATE PUBLIC; B06-B confronto quattro sorgenti storiche accettato; B06-C0 design, nuova acquisizione e Shadow HOLD |
+| [DiGEST](../PROJECTS/digest/STATUS.md) | 0.14.0 PUBLIC/STAGING/PARTIAL, pre-release 0.13.0; F0–F4 accettate in locale; G Inspector offline, native/browser pending; continuità botanica e intake reale separati |
 | DES storico | Recovery #119 chiuso, pubblicazione paused, checkpoint congelato; Actions disabilitate per decisione owner; R10 cumulativa superata, R1a differita |
-| DES/DESp | Pubblicazione documentale 0.3.0 completata; consolidamento 0.3.2; CI minima, Attribution Gate e cutoff storico prossimi; cutover produttivo ancora separato |
-| Licenze / pipeline | Indirizzo Studio 04 approvato; Studio 05 CI minima CLOSED/PASS; Attribution Gate AG-01 CLOSED/PASS; AG-02 CLOSED/PASS; AG-03a Policy 1.0 / governance 0.4.0 attiva (#7), AG-03b primo gate automatico PENDING; [AG-04a cutoff candidato](../RESEARCH/CONTINUITY-CUTOFF.md), adozione HOLD |
+| DES/DESp | Release DES 0.4.0; consolidamento documentale 0.4.1; AG-04 prima adozione privata accettata; cutover produttivo HOLD |
+| Licenze / pipeline | Studio 05, AG-01/02/03 CLOSED/PASS; Policy 1.0 attiva; [AG-04 continuità](../RESEARCH/CONTINUITY-CUTOFF.md) ACCEPTED_PRIVATE nel perimetro approvato; nessuna estensione normativa |
 | Research | Creative Chronicle solo dopo Bridge; integrazione INDEX/DiGEST dopo DiGEST pubblico e LIVE; R3 differito |
 
 Non costituisce nuove attività censite, release o date obbligatorie. Ciascuna accettazione mantiene il proprio perimetro.
@@ -30,3 +30,7 @@ L’edizione 0.3.0 separa la pubblicazione della conoscenza dal trasferimento de
 Ordine di lavoro DES: CI documentale minima, gate di attribuzione del nuovo repository e definizione del cutoff, quindi transizione dei motori dopo i rispettivi gate. Nessun nuovo orchestratore o acquisizione privata da CI pubblica. Il sistema storico resta congelato e recuperabile; riattivazione soltanto per una necessità verificata. Non riaprire R10 o R1a per default. Il Garden pubblico resta invariato; release del profilo differita al cutover.
 
 Ricognizione trasversale: nove repository esaminate, 951 file versionati e 76 gruppi di blob identici fra repository alla fotografia dell’audit. Non equivale a verifica semantica completa, runtime o permessi. Preservare asset/font autonomi, fixture di test necessarie e renderer storici fino a migrazione verificata; nessuna deduplica indiscriminata o nuova dipendenza centrale. Le osservazioni operative sono nei NEXT-STEPS dei progetti pertinenti. B4~M4L e HUB restano sulle baseline FINAL; manutenzioni differite non sono nuove attività censite. Pilot Copilot separato e non bloccante (vedere [Quality & Distribution](../RESEARCH/QUALITY-AND-DISTRIBUTION.md)).
+
+## Convergenza verso il Garden
+
+Primo obiettivo LIVE assistito: DataBrag acquisizione incrementale autorizzata, DES adapter e proiezione privata, DiGEST Inspector e Shadow reale con continuità botanica. Collaborazioni esterne riconosciute qualitativamente dal DES su prove verificabili, non credito personale: INDEX #16 è il caso di accettazione. Preservare mapping storico, separare stati di diario e numero dei nuclei; nessuna migrazione automatica. Dopo Shadow, accettazione visiva, last-good, rollback e pubblicazione manuale autorizzata; automazione solo dopo gate distinto. Nessun nuovo orchestratore, writer pubblico o riattivazione DESp.

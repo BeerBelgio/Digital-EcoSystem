@@ -29,3 +29,7 @@ C2a: 42 eventi nel perimetro INDEX (33 branch commits, 4 merge owner firmati, 4 
 ## AG-03a — attivazione verificata
 
 [#7](https://github.com/BeerBelgio/Digital-EcoSystem/pull/7) integrata con merge owner firmato a due genitori e tre CI documentali SUCCESS. Policy 1.0 attiva dal merge verificato; AG-03b ancora da dimostrare. Il [cutoff candidato AG-04a](CONTINUITY-CUTOFF.md) distingue identità, bootstrap, eventi condivisi e adozione separata.
+
+## AG-03b e AG-04 — esiti
+
+[#8](https://github.com/BeerBelgio/Digital-EcoSystem/pull/8), [gate automatico](https://github.com/BeerBelgio/Digital-EcoSystem/actions/runs/46635417977) e CI documentale SUCCESS; identità, digest, firma e precedenza temporale verificati. AG-04 chiuso per la sola prima adozione privata. Nessuna attribuzione cross-repo automatica. Recuperare il segnale qualitativo delle collaborazioni esterne già previsto dal Garden storico: [INDEX #16](https://github.com/BeerBelgio/index-html/pull/16) è un contributo esterno integrato e raggiungibile dal main; l’integrazione personale va valutata separatamente. DES interpreta il fatto, DiGEST applica il segnale; non trasferire account o prove private nello SVG. Contratto produttivo e nuovi eventi ancora da qualificare.

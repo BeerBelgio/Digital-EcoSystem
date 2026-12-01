@@ -2,6 +2,9 @@
 
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
 
+## 2026-12-01
+- Handoff INDEX 0.23.0 / Benchmark 0.4.0 FINAL; B0 ricognizione documentale read-only, verifica locale della derivata da completare. Nessuna modifica device o certificazione FX Bridge.
+
 ## 2026-11-27
 - Ripresa dopo consolidamento INDEX; benchmark e rendering futuri distinti. Nessun aggiornamento device.
 

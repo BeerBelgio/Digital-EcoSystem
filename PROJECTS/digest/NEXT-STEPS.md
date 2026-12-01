@@ -1,10 +1,10 @@
 # DiGEST — Prossimi passi
 
-## Azione immediata — DIGEST-001 / Definire UX e perimetro del Playground creativo F0
+## Azione immediata — DIGEST-001 / Accettare Inspector e raccordare intake DES
 - **Owner:** MATTE / ECHO · **Stato:** TO_PREPARE · **Priorità:** UNVERIFIED.
 
-DIGEST-001 — Ricognizione delle interfacce già presenti sul main 0.13.0: workbench, mapping lab e browser probe. Confrontare estensione, adattamento e superficie isolata; inventariare API D/E riusabili e gap. Proporre il flusso minimo autore: dataset sintetico, renderer, preset fisso all’origine, preview/review, conferma manuale, riapertura, storico, fork e recovery. Retention esclusivamente consultiva. Distinguere Signal Bars stateless da Studio37 stateful. Concordare il perimetro con l’owner prima di qualsiasi implementazione.
+DIGEST-001 — F0–F4 chiuse. Completare accettazione G1/G2a nativa e browser, senza riaprire D/E/F. Coordinare contratto External Dataset Inspector con DES: validator specifici, provenienza, coverage, otto contatori, mapping botanico stabile, fase, osservazioni, cicli e segnale collaborativo (falso verificato distinto da ignoto); autorizzazione exact projection. Recuperare memoria botanica confermata, preservare nuclei e mapping storico, non modificare Studio37 o simulare dati reali come sintetici.
 
-Direzione artistica separata: recupero del primo Garden a 14 Wildflowers, come renderer sperimentale indipendente con baseline originale preservata, dati sintetici e verifica dei diritti. Non blocca F0. Allineare le formulazioni documentali alla pre-release effettiva nel prossimo consolidamento. Perimetro e accettazione dei lavori artistici restano nella roadmap di prodotto.
+WildFlowers Legacy resta direzione artistica separata, non blocca il primo Shadow. Nessun import reale o pubblicazione da questo diario; accettazione visiva e rollback separati.
 
 Non costituisce GO esecutivo. Nessun import INDEX, migrazione preset, export video, dato reale o writer LIVE autorizzato da questo diario. Non riaprire D/E senza regressione concreta o nuovo mandato.

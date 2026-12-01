@@ -3,6 +3,7 @@
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
 
 ## 2026-12-01
+- B06-B confronto reale delle quattro sorgenti storiche accettato nello scope comparativo; DataBrag 0.8.0 CANDIDATE invariata. C0 contratto Shadow da concordare con DES, senza ripetere AG-04 o promuovere i dati.
 - Prima [pre-release sorgente 0.8.0](https://github.com/BeerBelgio/DataBrag/releases/tag/0.8.0) pubblicata, tag verificato su `9799d02ec6276dd34dcdd7a44f1ef11f57ac3d2f`. Fase CANDIDATE invariata; nessun asset aggiuntivo, promozione FINAL o cutover.
 
 ## 2026-11-30

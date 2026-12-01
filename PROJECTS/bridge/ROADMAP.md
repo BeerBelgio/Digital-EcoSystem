@@ -42,3 +42,7 @@ Distinguere due FX in **due layer seriali** (A→B nel composito, ordine reversi
 Raccordo INDEX QA-03.1 (30/11/2026): 172/172 Serial Matrix riportati nel laboratorio INDEX, non test Bridge. In BRIDGE-009 preservare l’ordine dei due layer FX, l’identità e la history per istanza, l’isolamento degli errori e il budget/frame pacing; confrontare dry, singolo e seriale a risoluzione effettiva. Riutilizzare la metodologia INDEX e Bench4B senza assumere equivalenza fra browser standalone e host Max/Live. Doppio FX nello stesso layer richiede contratto distinto. Integrazione dei 38 FX solo dopo consolidamento INDEX e audit MIT/notice; nessun import automatico.
 
 Confronto INDEX successivo: Global 980/980 e Serial 172/172 per ciascuno dei due ambienti Intel/M5. Il candidato #19 resta in review UI; mantenere BRIDGE-009 subordinato al consolidamento INDEX e ai gate host autonomi.
+
+## Checkpoint INDEX 0.23.0
+
+Handoff dei contratti FX, inventario e classi accettate disponibile. B0 riconciliazione documentale chiusa, prova sul clone locale ancora richiesta; B1 separato. Feedback (history, Light), Melt (Moderate), Blur (tre pass, Heavy) sono casi candidati, non benchmark Bridge. Preservare provenienza MIT OpenMosh; diritti host e redistribuzione distinti.
