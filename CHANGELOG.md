@@ -25,3 +25,10 @@ Ricostruzione del nucleo DES pubblico: Foundation e governance comuni, diari con
 - 01/12/2026 — [DES 0.3.0](https://github.com/BeerBelgio/Digital-EcoSystem/releases/tag/0.3.0) pubblicato: nuovo nucleo documentale pubblico con storia Git indipendente, dieci progetti e otto attività aperte. Migrazione dei riferimenti operativi storici completata sul M5; DESp privato e Actions disabilitate.
 - 01/12/2026 — Prime pre-release sorgente: [DataBrag 0.8.0](https://github.com/BeerBelgio/DataBrag/releases/tag/0.8.0) CANDIDATE e [DiGEST 0.13.0](https://github.com/BeerBelgio/DiGEST/releases/tag/0.13.0) STAGING/PARTIAL. Tag e commit verificati; nessun asset aggiuntivo. INDEX resta alla 0.22.1 in attesa della revisione UI.
 - Consolidamento documentale, non bump normativo: nessuna nuova acquisizione, attribuzione, promozione FINAL, pubblicazione Garden o cutover. CI documentale e gate di attribuzione del nuovo DES non ancora attivi; recovery storico e R10 restano separati.
+
+## Edizione documentale 0.3.2
+
+- 01/12/2026 — Recovery storico #119 concluso e verificato; pausa pubblicazione integrata, continuità del ledger e Shadow privato verificati senza cambiare lo SVG pubblico. Decisione owner: checkpoint DESp temporaneamente congelato, Actions disabilitate; R10 cumulativa SUPERSEDED, R1a DEFERRED. Evidenze private conservate separatamente.
+- 01/12/2026 — [Profilo BeerBelgio #1](https://github.com/BeerBelgio/beerbelgio/pull/1) integrata: descrizione Garden e collegamenti ai prodotti pubblici; immagine invariata. Release profilo differita al cutover.
+- 01/12/2026 — Audit trasversale delle nove repository: conservazione dei duplicati funzionali/storici; tracciamento degli interventi INDEX, B4~M4L, HUB e allineamenti editoriali DataBrag/DiGEST nei diari esistenti. Ripresa studi Copilot e direzione artistica WildFlowers; nessuna nuova attività censita.
+- Consolidamento documentale, non bump normativo o nuova release. CI minima e Attribution Gate del nuovo DES non ancora attivi; cutoff e transizione produttiva separati.
