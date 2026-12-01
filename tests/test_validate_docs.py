@@ -92,3 +92,7 @@ class DocumentValidationTests(unittest.TestCase):
     def test_mandate_markdown(self):
         (self.mandate_dir() / 'note.md').write_text('# Unexpected')
         self.assertTrue(self.errs())
+
+    def test_allowed_attribution_probe_path(self):
+        (self.ci_dir() / 'attribution-probe.yml').write_text('name: Probe\n')
+        self.assertFalse(self.errs())
