@@ -59,3 +59,8 @@ Ricostruzione del nucleo DES pubblico: Foundation e governance comuni, diari con
 - 01/12/2026 — [DES 0.4.0](https://github.com/BeerBelgio/Digital-EcoSystem/releases/tag/0.4.0) pubblicata. AG-03 chiusa con [#8](https://github.com/BeerBelgio/Digital-EcoSystem/pull/8), prova automatica precedente al merge owner firmato; AG-04 continuità, riconciliazione e prima adozione circoscritta accettate in privato. Nessuna estensione normativa o esportazione del checkpoint.
 - INDEX HTML 0.23.0 e INDEX Benchmark 0.4.0 FINAL; Bridge riprende dalla ricognizione B0. DataBrag B06-B confronto delle quattro sorgenti storiche accettato, C0 da delimitare sul contratto Shadow. DiGEST 0.14.0 applicativa integrata, sviluppo G offline; ingresso reale DES, continuità botanica e collaborazione INDEX da raccordare.
 - Solo consolidamento documentale, nessuna nuova attività censita, acquisizione, writer, estensione whitelist, modifica artistica o pubblicazione Garden.
+
+## Edizione documentale 0.4.2 — governance 0.4.1 candidata
+
+- 01/12/2026 — Decisione owner di indipendenza implementativa M4L: sostituzione originale delle derivazioni stock problematiche, host Live/Max e dipendenze terze compatibili preservati. Foundation, Registry e Rights allineati; COT-003 R0 e Bridge B0 da preparare al ciclo autorizzato.
+- Revisione normativa circoscritta efficace dopo merge owner verificato; Attribution Policy 1.0, licenze, baseline, ID delle attività e sorgenti invariati. Nessuna modifica device, nuovo test nativo, distribuzione, acquisizione o cutover.

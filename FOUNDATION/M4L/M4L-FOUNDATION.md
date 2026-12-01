@@ -15,8 +15,14 @@ Identità Live stabile (F-010), naming e unità, range e default dichiarati, map
 ## Portabilità e distribuzione (G-007/G-008/G-011)
 Inventariare le dipendenze progressivamente, includere risorse realmente necessarie, bpatcher embedded quando verificato, mantenere packaging ordinato e installazione semplice. Freeze è un meccanismo, non prova del risultato. Tre gate distinti: Runtime, Portability, Redistribution. Verificare su ambiente dichiarato e installazione reale; stock Ableton/Max e risorse terze richiedono verifica di disponibilità e diritti per file. HELP e collaudo funzionale non autorizzano redistribuzione. Nessuna promozione FINAL senza gate richiesti e GO owner. Per vecchie build conformità progressiva, non riescrittura a tappeto.
 
+## Indipendenza implementativa — decisione owner del 01/12/2026
+
+Il percorso principale per le derivazioni stock proprietarie incorporate è la sostituzione con implementazioni originali BeerBelgio; non subordinare lo sviluppo a una futura autorizzazione di redistribuzione Ableton. Il silenzio del titolare non è né permesso né diniego. Nessuna nuova incorporazione di risorse stock di diritti incerti. Preservare Live/Max come host supportati, primitive standard e API pubbliche documentate nei termini applicabili. Componenti terzi compatibili ammessi con provenienza, diritti e obblighi verificati. Nessuna migrazione standalone/VST/AU implicita.
+
+Ricavare specifiche da contratti di prodotto, comportamento osservabile e API documentate; non copiare, tradurre o adattare ulteriormente i componenti stock da sostituire, inclusi asset e UI. Documentare progetto, provenienza e test; non dichiarare clean-room formale senza prova. Audit read-only del payload effettivo, dipendenze transitive ed embedded; specifica e GO per derivata isolata; verifiche di originalità/provenienza, mapping, recall, automazioni, regressioni pertinenti e rollback. Conservare baseline e Set storici. Runtime, Portability, Redistribution e HELP H-001 restano obbligatori; nessuna distribuzione o riscrittura automatica. Applicazione progressiva ai soli componenti interessati durante i gate dei singoli prodotti.
+
 ## Scoperte condivise
-[Dependency Registry](DEPENDENCY-REGISTRY.md) contiene le osservazioni riusabili; non copiare il codice stock. Segnalare nuove scoperte con prova, ambiente, limiti, stato e proposta di adozione. Storia 0.1.9 assorbita come metodo, non seconda norma. La riconciliazione normativa resta candidata fino al GO owner.
+[Dependency Registry](DEPENDENCY-REGISTRY.md) contiene le osservazioni riusabili; non copiare il codice stock. Segnalare nuove scoperte con prova, ambiente, limiti, stato e proposta di adozione. Storia 0.1.9 assorbita come metodo, non seconda norma. La decisione di indipendenza è approvata; le implementazioni e le verifiche di prodotto restano separate.
 
 ## Requisiti espliciti recuperati dal documento corrente
 
@@ -111,7 +117,7 @@ Queste attività seguono il controllo progressivo G-011: segnalare i problemi ap
 - Distinguere mapping, modulazione relativa e controllo remoto esclusivo; scegliere consapevolmente `live.modulate~` o `live.remote~` per ogni caso.
 - Per mapping multipli controllare: associazione, disconnessione, persistenza, recupero dopo riapertura, più destinazioni simultanee, comportamento a zero e scale min/max.
 - Dipendenze interne Ableton (`Abl.*`) devono essere localizzate, caricate e collaudate nel contesto richiesto. Non sono automaticamente garantite dal semplice fatto di comparire in un device Ableton.
-- Non distribuire copie di astrazioni proprietarie Ableton come componenti incorporati senza aver verificato autorizzazione e necessità. Per il controllo pre-release applicare la **Dependency & Distribution Policy** (sezione 8).
+- Non distribuire copie di astrazioni proprietarie Ableton come componenti incorporati senza aver verificato autorizzazione e necessità. Per le nuove derivate applicare la decisione di indipendenza implementativa e i gate di distribuzione sopra definiti.
 
 ## 6. Motore, frequenza e prestazioni
 
@@ -154,4 +160,4 @@ Nessun indicatore o pulsante fittizio: ogni stato deve rappresentare una variabi
 
 Ogni controllo live.*: nome, varname/ID, range, tipo, unità, precisione, default, persistenza, esposizione all'automazione ed effetto reale. I report identificano OS/architettura, versioni Live e Max bundled/esterno, build, data, scenario, risultato ed evidenza del difetto; compatibilità Intel/Apple Silicon/Windows distinta, non dedotta da un altro ambiente.
 
-Consultare il Dependency Registry prima di introdurre una dipendenza; riverificare condizioni alla fonte per la configurazione concreta. Prototipo interno con redistribuzione incerta soltanto se l'uso è consentito dalle condizioni applicabili; altrimenti fermare l'integrazione interessata. Distingue search path dichiarato, risorsa embedded stock e copia estratta; trovare un file non attesta caricamento o titolo di copia. Conservare il dettaglio nell'inventario device, aggiornare il registry comune solo dopo autorizzazione. L'indipendenza da codice interno è direzione futura, non un mandato di riscrittura.
+Consultare il Dependency Registry prima di introdurre una dipendenza; riverificare condizioni alla fonte per la configurazione concreta. Prototipo interno con redistribuzione incerta soltanto se l'uso è consentito dalle condizioni applicabili; altrimenti fermare l'integrazione interessata. Distingue search path dichiarato, risorsa embedded stock e copia estratta; trovare un file non attesta caricamento o titolo di copia. Conservare il dettaglio nell'inventario device, aggiornare il registry comune solo dopo autorizzazione. L'indipendenza implementativa è la direzione approvata; non costituisce un mandato di riscrittura.
