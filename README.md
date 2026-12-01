@@ -21,7 +21,7 @@ Il DES coordina la conoscenza, gli standard e l'evoluzione dei progetti indipend
 - [Research](RESEARCH/README.md): conoscenza acquisita, studi aperti.
 - [Changelog](CHANGELOG.md): evoluzione del sistema.
 
-**Edizione documentale 0.3.0.** Questa edizione descrive il nucleo pubblico del DES e i suoi standard. La Control Room deriva dai diari dei progetti, non da una nuova acquisizione produttiva. Le procedure di acquisizione, attribuzione automatica, rendering e pubblicazione del Garden rimangono nel sistema precedente fino alla loro migrazione verificata; nessun cutover o workflow hosted è implicito nella pubblicazione documentale. Per le condizioni applicabili ai materiali di questo repository, vedere [LICENSE](LICENSE.md) e [NOTICE](NOTICE.md).
+**Edizione documentale 0.3.1.** Aggiornamento della [prima release pubblica 0.3.0](https://github.com/BeerBelgio/Digital-EcoSystem/releases/tag/0.3.0), pubblicata il 01/12/2026; versione normativa invariata. Questa edizione descrive il nucleo pubblico del DES e i suoi standard. La Control Room deriva dai diari dei progetti, non da una nuova acquisizione produttiva. Le procedure di acquisizione, attribuzione automatica, rendering e pubblicazione del Garden rimangono nel sistema precedente fino alla loro migrazione verificata; nessun cutover o workflow hosted è implicito nella pubblicazione documentale. Per le condizioni applicabili ai materiali di questo repository, vedere [LICENSE](LICENSE.md) e [NOTICE](NOTICE.md).
 
 
 <!-- DES:DASHBOARD:START -->
@@ -64,8 +64,8 @@ Sintesi leggibile senza troncature; apri la scheda del progetto per build, evide
 
 Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordinati cronologicamente tra loro.
 
-- **2026-11-30 · [DataBrag](PROJECTS/databrag/CHANGELOG.md)** — [#13](https://github.com/BeerBelgio/DataBrag/pull/13) integrata: 0.8.0 CANDIDATE pubblica, 237 regressioni per quattro runti…
-- **2026-11-30 · [DiGEST](PROJECTS/digest/CHANGELOG.md)** — [#14](https://github.com/BeerBelgio/DiGEST/pull/14) integrata: 0.13.0 PUBLIC/STAGING/PARTIAL, Mapping Lifecycle E2c, fork st…
+- **2026-12-01 · [DataBrag](PROJECTS/databrag/CHANGELOG.md)** — Prima [pre-release sorgente 0.8.0](https://github.com/BeerBelgio/DataBrag/releases/tag/0.8.0) pubblicata, tag verificato su…
+- **2026-12-01 · [DiGEST](PROJECTS/digest/CHANGELOG.md)** — Prima [pre-release sorgente 0.13.0](https://github.com/BeerBelgio/DiGEST/releases/tag/0.13.0) pubblicata, tag verificato su…
 - **2026-11-30 · [INDEX HTML](PROJECTS/index-html/CHANGELOG.md)** — INDEX Benchmark 0.4.0 CANDIDATE, [#19](https://github.com/BeerBelgio/index-html/pull/19): Global e Serial Intel/M5 completat…
 - **2026-11-27 · [Bridge](PROJECTS/bridge/CHANGELOG.md)** — Ripresa dopo consolidamento INDEX; benchmark e rendering futuri distinti. Nessun aggiornamento device.
 - **2026-11-24 · [Window Recorder](PROJECTS/window-recorder/CHANGELOG.md)** — G1-TIME-MARKERS-01 MARKERS_INCONCLUSIVE: WAV 4ch all-zero e RIFF incoerente; non prova timing. Prossimo gate cattura nota →…
@@ -79,13 +79,15 @@ Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordi
 
 build_ref valorizzato è un indicatore documentale esistente, non un conteggio di build verificate. La definizione di artefatto identificato resta da approvare.
 
-**Impronta fonti dashboard (SHA-256):** 02f38a05e32a. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
+**Impronta fonti dashboard (SHA-256):** 323ca21e165b. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
 
 Cicli di feedback, tempo di sviluppo e token: **non misurati**. Nessun dato privato viene esportato su profili pubblici.
 
-> Dashboard derivata da PROJECTS/*/{STATUS,NEXT-STEPS,CHANGELOG}.md. Ultima data delle osservazioni: **2026-11-30**. Una data di osservazione non è una verifica runtime.
+> Dashboard derivata da PROJECTS/*/{STATUS,NEXT-STEPS,CHANGELOG}.md. Ultima data delle osservazioni: **2026-12-01**. Una data di osservazione non è una verifica runtime.
 
 <!-- DES:DASHBOARD:END -->
 
 ## Publication status
+The repository has been public since 1 December 2026. DataBrag and DiGEST have independent source pre-releases; their build phases remain unchanged. The dashboard release counter uses the FINAL reference in each diary, not all published pre-releases. The historical repository remains private, with its automatic workflows disabled.
+
 This documentary edition is independent of the DataBrag/DiGEST production cutover. The historical system retains its production responsibilities until the owner explicitly approves the transition. No automated attribution, collection or Garden publication is enabled by this tree. See [licensing scope](LICENSE.md) for the applicable rights and exclusions.

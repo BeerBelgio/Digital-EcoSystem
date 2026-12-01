@@ -4,10 +4,10 @@
 |---|---|
 | INDEX | 0.22.1 FINAL; Benchmark 0.4.0 candidato #19, Global/Serial Intel e M5 accettati; UI HOLD MERGE, poi integrazione e Pages HTTPS |
 | Bridge | Ripresa dopo INDEX; OpenMosh, WebGL2 v2, multipass/history, due layer FX seriali, mapping e rendering; doppio FX nello stesso layer distinto; diritti/portabilità separati |
-| DataBrag | 0.8.0 CANDIDATE PUBLIC, B06 live-prep accettato; confronto reale INDEX PENDING GO, Shadow/cutover HOLD |
-| [DiGEST](../PROJECTS/digest/STATUS.md) | 0.13.0 PUBLIC/STAGING/PARTIAL; D/E chiuse nel perimetro sintetico, F Playground NOT_STARTED; LIVE/cutover separati |
-| DES storico | Recovery #119, audit riferimenti dopo rinomina e R10 separata |
-| DES/DESp | 03a–d ricostruzione locale; 03e Control Room; 03f responsabilità; 03g pubblicazione/cutover |
+| DataBrag | 0.8.0 CANDIDATE PUBLIC, pre-release sorgente pubblicata, B06 live-prep accettato; confronto reale INDEX PENDING GO, Shadow/cutover HOLD |
+| [DiGEST](../PROJECTS/digest/STATUS.md) | 0.13.0 PUBLIC/STAGING/PARTIAL, pre-release sorgente pubblicata; D/E chiuse nel perimetro sintetico, F Playground NOT_STARTED; LIVE/cutover separati |
+| DES storico | Migrazione riferimenti completata; privato, Actions sospese; recovery #119 e R10 separati |
+| DES/DESp | Pubblicazione documentale 0.3.0 completata; consolidamento 0.3.1; cutover produttivo ancora separato |
 | Licenze / pipeline | Indirizzo Studio 04 approvato; Studio 05 CI minima candidata offline; hosted e gate di attribuzione da verificare |
 | Research | Creative Chronicle solo dopo Bridge; integrazione INDEX/DiGEST dopo DiGEST pubblico e LIVE; R3 differito |
 

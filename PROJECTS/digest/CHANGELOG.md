@@ -2,6 +2,9 @@
 
 Cronologia consolidata; non costituisce nuove release o eventi attribuiti.
 
+## 2026-12-01
+- Prima [pre-release sorgente 0.13.0](https://github.com/BeerBelgio/DiGEST/releases/tag/0.13.0) pubblicata, tag verificato su `fc0e45235d8266ff6e15d93ce3da4d5e43c68db1`. Fase STAGING / PARTIAL invariata; nessun asset aggiuntivo, promozione FINAL o cutover.
+
 ## 2026-11-30
 - [#14](https://github.com/BeerBelgio/DiGEST/pull/14) integrata: 0.13.0 PUBLIC/STAGING/PARTIAL, Mapping Lifecycle E2c, fork storico su singolo archivio, retention consultiva e recovery; D/E chiuse nello scope sintetico. 317 regressioni distinte attestate su due invocazioni; D4 finale Intel PASS. F Playground creativo NOT_STARTED.
 - [#13](https://github.com/BeerBelgio/DiGEST/pull/13): 0.12.0, Fixed Mapping & Provenance, preset dichiarativo fisso per opera e binding atomico.
