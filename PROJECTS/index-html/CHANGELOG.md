@@ -3,6 +3,7 @@
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
 
 ## 2026-12-01
+- [Release 0.23.0](https://github.com/BeerBelgio/index-html/releases/tag/0.23.0) FINAL, Benchmark 0.4.0 FINAL, PR #16–#20 integrate; 58 tool, 2.308 record accettati, relay assente dal main. Provenienza OpenMosh conservata; handoff Bridge separato.
 - Audit delle PR #16–#19: catena dipendente, relay legacy assente dal main e dagli head aggiornati #17–#19; #16 conserva il riferimento storico. Decisione owner: integrare le componenti mature prima di chiudere la review UI #19, senza ripristinare relay o duplicare contributi. Nessun merge o nuova release verificati a questo checkpoint.
 
 ## 2026-11-30

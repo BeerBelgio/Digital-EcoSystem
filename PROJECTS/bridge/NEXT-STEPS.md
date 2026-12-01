@@ -1,9 +1,9 @@
 # Bridge — Prossimi passi
 
-## Azione immediata — BRIDGE-009 / Preparare mandato FX history e moduli reali
+## Azione immediata — BRIDGE-009 / Riconciliare B0 sul clone locale
 - **Owner:** MATTE / ECHO · **Stato:** TO_PREPARE · **Priorità:** MEDIUM.
 
-BRIDGE-009 — dopo INDEX consolidato: recepire i moduli OpenMosh qualificati, adapter WebGL2 v2, toggle/choice, capability preflight, multipass, history e due layer FX seriali (QA-03.1 INDEX 172/172 riferiti, non prova Bridge); validare reset, recall, mapping, performance e rendering nativi. Due FX nello stesso layer restano un percorso distinto HOLD. Vedi [Roadmap](ROADMAP.md). BRIDGE-003 rimane PAUSED per diritti.
+BRIDGE-009 — INDEX consolidato. Eseguire il mandato B0 read-only sulla derivata reale, verificare identità e capacità, inventario dei 38 FX e proporre il primo gate runtime. Nessun porting B1 autorizzato. Priorità Feedback, Melt e Blur per copertura delle diverse capacità; preservare 1.3 Testing sigillata. Serial FX INDEX non prova Bridge; doppio FX nello stesso layer HOLD. Vedi [Roadmap](ROADMAP.md). BRIDGE-003 rimane PAUSED per diritti.
 
 
 ## Azione in pausa — BRIDGE-003 / Diritti e decisione di distribuzione

@@ -1,5 +1,5 @@
 # DataBrag — Roadmap
 
-Prima confronto reale B06 INDEX sullo stesso input; altre sorgenti solo con gate separati. Shadow Integration e cutover dopo equivalenza verificata, contratto di proiezione DES e continuità storica. Chronicle/Consumer restano source-neutral; attribuzione e metriche locali rimangono responsabilità DES. Sorgenti modulari e futuro observer M4L dopo Bridge; nessuna integrazione DiGEST implicita.
+B06-B CLOSED / ACCEPTED nel confronto delle quattro sorgenti storiche. C0: contratto Shadow e continuità sul riferimento privato AG-04, adapter esterno al motore e piano acquisizione successiva; niente riapertura ordinaria DESp. Chronicle/Consumer 0.2 restano source-neutral; attribuzione, collaborazioni e metriche locali rimangono responsabilità DES. Shadow, LIVE assistito e automazione separati. Sorgenti modulari e futuro observer M4L dopo Bridge.
 
 Non equivale a funzionalità implementate o mandato. Evidence Portability resta proposta metodologica in [Resource Efficiency](../../RESEARCH/RESOURCE-EFFICIENCY.md).
