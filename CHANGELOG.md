@@ -49,3 +49,7 @@ Ricostruzione del nucleo DES pubblico: Foundation e governance comuni, diari con
 
 - 01/12/2026 — AG-02 completata: Draft #6 chiusa senza merge, due esiti attesi verificati; nessun credito. Candidata Attribution Policy 1.0 sul nuovo ID, riuso del workflow per verifica Ready automatica da base fidata e fallback manuale, senza scritture, secrets o required check. Attivazione subordinata all'accettazione normativa e al merge owner verificato; prima prova automatica dopo merge, AG-04 adozione e cutoff separati.
 - Estensione nominativa MIT proposta per quattro file Python originali di attribuzione, subordinata al GO esplicito owner; nessun grant per workflow, manifest, brand, prodotti o DESp. Nessuna modifica degli aggregati o nuova attività censita.
+
+## AG-04a — continuità storica candidata
+
+- 01/12/2026 — AG-03a chiusa: #7, merge owner verificato, Policy 1.0 e perimetro MIT nominativo attivi. CI post-merge SUCCESS. Ricognizione cutoff: identità sorgenti, confine normativo, bootstrap, fixture esclusa e riconciliazione per evento; checkpoint privato preservato. AG-03b primo gate automatico e AG-04 adozione ancora da verificare. Nessuna nuova normativa, credito, release o cutover.

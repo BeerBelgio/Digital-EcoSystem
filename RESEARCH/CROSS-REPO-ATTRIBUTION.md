@@ -25,3 +25,7 @@ C2a: 42 eventi nel perimetro INDEX (33 branch commits, 4 merge owner firmati, 4 
 ## AG-02 — collaudo reale chiuso
 
 [Draft #6](https://github.com/BeerBelgio/Digital-EcoSystem/pull/6) chiusa senza merge. [Run positivo](https://github.com/BeerBelgio/Digital-EcoSystem/actions/runs/46629560657) SUCCESS (11 s), [run negativo](https://github.com/BeerBelgio/Digital-EcoSystem/actions/runs/46629658202) FAILURE attesa (10 s), entrambi owner / main / attempt 1; input reali e tre digest della receipt verificati indipendentemente. Nessun credito e nessuna prova di precedenza rispetto a merge. La durata è del run, non billing. AG-03 riusa il workflow; perimetro e limiti nella [Policy 1.0](../SYSTEM/ATTRIBUTION/POLICY.md).
+
+## AG-03a — attivazione verificata
+
+[#7](https://github.com/BeerBelgio/Digital-EcoSystem/pull/7) integrata con merge owner firmato a due genitori e tre CI documentali SUCCESS. Policy 1.0 attiva dal merge verificato; AG-03b ancora da dimostrare. Il [cutoff candidato AG-04a](CONTINUITY-CUTOFF.md) distingue identità, bootstrap, eventi condivisi e adozione separata.
