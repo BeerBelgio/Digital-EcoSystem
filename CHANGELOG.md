@@ -40,3 +40,7 @@ Ricostruzione del nucleo DES pubblico: Foundation e governance comuni, diari con
 ## Infrastruttura — Attribution Gate AG-01
 
 - 01/12/2026 — Studio 05 CLOSED/PASS: PR #3, tre run documentali SUCCESS. AG-01 candidata locale: dichiarazione minimale e controlli Git, regressioni sintetiche, allowlist JSON limitata. Nessuna nuova normativa, credito, receipt fidata, modifica dei diritti, workflow o acquisizione.
+
+## Infrastruttura — AG-02 probe fidato
+
+- 01/12/2026 — AG-01 #4 integrata con tre CI documentali SUCCESS. AG-02: candidata di verifica da main, dispatch manuale read-only, oggetti Git senza checkout del candidato, ricevuta sperimentale non adottabile. Prove reali dopo integrazione del workflow; normativa, attribuzione, cutoff e pubblicazione invariati.

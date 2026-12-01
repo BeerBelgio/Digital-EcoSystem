@@ -1,0 +1,36 @@
+# Experimental read-only proof; not an attribution gate or required check.
+name: AG-02 trusted attribution probe
+on:
+  workflow_dispatch:
+    inputs:
+      number:
+        description: Open internal draft PR number
+        required: true
+        type: string
+      head:
+        description: Full expected PR head SHA
+        required: true
+        type: string
+permissions:
+  contents: read
+  pull-requests: read
+jobs:
+  probe:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.11'
+      - name: Read candidate objects and validate from trusted main
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROBE_NUMBER: ${{ inputs.number }}
+          PROBE_HEAD: ${{ inputs.head }}
+        run: python3 -B scripts/probe_attribution.py

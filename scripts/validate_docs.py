@@ -11,7 +11,7 @@ ALLOWED_DIRS = {"FOUNDATION", "SYSTEM", "PROJECTS", "ARCHITECTURE", "RESEARCH", 
 # Optional workflow path; no general .github allowlist. The draft stays outside
 # the publishable tree until explicitly activated.
 CI_DIRS = {'.github', '.github/workflows'}
-CI_FILE = '.github/workflows/document-validation.yml'
+CI_FILES = {'.github/workflows/document-validation.yml', '.github/workflows/attribution-probe.yml'}
 MANDATE_DIR = 'SYSTEM/ATTRIBUTION/mandates'
 MANDATE_FILE = re.compile(r'SYSTEM/ATTRIBUTION/mandates/pr-[1-9][0-9]*\.json')
 OPTIONAL_ROOT = {"LICENSE.md", "LICENSE-MIT.txt"}
@@ -67,12 +67,12 @@ def check(root):
             if p.is_symlink() or not p.is_file(): errors.append(f"nonregular file: {rel}"); continue
             if len(rel.parts)==1 and name not in REQUIRED_ROOT | OPTIONAL_ROOT:
                 errors.append(f"unexpected root file: {rel}"); continue
-            if len(rel.parts)>1 and rel.parts[0] not in ALLOWED_DIRS and rel.as_posix() not in {CI_FILE} | BRAND_FILES:
+            if len(rel.parts)>1 and rel.parts[0] not in ALLOWED_DIRS and rel.as_posix() not in CI_FILES | BRAND_FILES:
                 errors.append(f"unexpected file: {rel}"); continue
             mandate = MANDATE_FILE.fullmatch(rel.as_posix())
             if rel.as_posix().startswith(MANDATE_DIR + '/') and not mandate:
                 errors.append(f"unexpected mandate file: {rel}"); continue
-            if not mandate and rel.as_posix() not in {CI_FILE, 'LICENSE-MIT.txt'} | BRAND_FILES and p.suffix not in ({'.py'} if rel.parts[0] in {'scripts','tests'} else {'.md'}):
+            if not mandate and rel.as_posix() not in CI_FILES | {'LICENSE-MIT.txt'} | BRAND_FILES and p.suffix not in ({'.py'} if rel.parts[0] in {'scripts','tests'} else {'.md'}):
                 errors.append(f"unexpected extension: {rel}"); continue
             try: s = p.read_text(encoding='utf-8')
             except UnicodeError: errors.append(f"not UTF-8: {rel}"); continue
