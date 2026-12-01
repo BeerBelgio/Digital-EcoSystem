@@ -74,3 +74,21 @@ class DocumentValidationTests(unittest.TestCase):
 
     def test_svg_stylesheet_processing_instruction(self):
         p=self.brand(); (p/'des-wordmark-light.svg').write_text('<?xml-stylesheet href="https://example.com/style.css"?><svg xmlns="http://www.w3.org/2000/svg"/>'); self.assertTrue(self.errs())
+
+    def mandate_dir(self):
+        p = self.root / 'SYSTEM' / 'ATTRIBUTION' / 'mandates'
+        p.mkdir(parents=True)
+        return p
+    def test_numbered_manifest_path(self):
+        (self.mandate_dir() / 'pr-4.json').write_text('{}')
+        self.assertFalse(self.errs())
+    def test_other_json(self):
+        self.write('SYSTEM/other.json', '{}'); self.assertTrue(self.errs())
+    def test_wrong_manifest_path(self):
+        (self.mandate_dir() / 'pr-04.json').write_text('{}')
+        self.assertTrue(self.errs())
+    def test_mandate_subdirectory(self):
+        (self.mandate_dir() / 'other').mkdir(); self.assertTrue(self.errs())
+    def test_mandate_markdown(self):
+        (self.mandate_dir() / 'note.md').write_text('# Unexpected')
+        self.assertTrue(self.errs())

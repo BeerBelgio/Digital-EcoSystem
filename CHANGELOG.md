@@ -36,3 +36,7 @@ Ricostruzione del nucleo DES pubblico: Foundation e governance comuni, diari con
 ## Infrastruttura — CI documentale minima
 
 - 01/12/2026 — Ripresa della candidata Studio 05 sul DES 0.3.2: un workflow read-only, pin integrali, quattro verifiche documentali e controllo finale Git clean. Validatore e regressioni esistenti invariati. Accettazione hosted e verifica post-merge separate. Nessuna nuova policy di attribuzione, modifica normativa, acquisizione, release o pubblicazione Garden.
+
+## Infrastruttura — Attribution Gate AG-01
+
+- 01/12/2026 — Studio 05 CLOSED/PASS: PR #3, tre run documentali SUCCESS. AG-01 candidata locale: dichiarazione minimale e controlli Git, regressioni sintetiche, allowlist JSON limitata. Nessuna nuova normativa, credito, receipt fidata, modifica dei diritti, workflow o acquisizione.
