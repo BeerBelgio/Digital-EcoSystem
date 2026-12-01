@@ -1,0 +1,76 @@
+import importlib.util
+from pathlib import Path
+import tempfile
+import unittest
+
+spec=importlib.util.spec_from_file_location('validate_docs',Path(__file__).resolve().parents[1]/'scripts/validate_docs.py')
+mod=importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+
+class DocumentValidationTests(unittest.TestCase):
+    def setUp(self):
+        td=tempfile.TemporaryDirectory(); self.addCleanup(td.cleanup); self.root=Path(td.name)/'DES'; self.root.mkdir()
+        for d in mod.ALLOWED_DIRS: (self.root/d).mkdir()
+        for name in mod.REQUIRED_ROOT: (self.root/name).write_text('# Fixture\n')
+    def write(self,path,txt): (self.root/path).write_text(txt)
+    def errs(self): return mod.check(self.root)[0]
+    def test_valid(self): self.write('README.md','[note](SYSTEM/note.md)'); self.write('SYSTEM/note.md','# Note'); self.assertEqual(self.errs(),[])
+    def test_missing_root(self): (self.root/'NOTICE.md').unlink(); self.assertTrue(self.errs())
+    def test_missing_dir(self): (self.root/'SYSTEM').rmdir(); self.assertTrue(self.errs())
+    def test_missing_link(self): self.write('README.md','[missing](SYSTEM/no.md)'); self.assertTrue(self.errs())
+    def test_outside_root(self): self.write('README.md','[private](../PRIVATE.md)'); self.assertTrue(self.errs())
+    def test_encoded_traversal(self): self.write('README.md','[private](%2e%2e/PRIVATE.md)'); self.assertTrue(self.errs())
+    def test_symlink(self): (self.root/'SYSTEM'/'link.md').symlink_to(self.root/'README.md'); self.assertTrue(self.errs())
+    def test_symlink_dir(self): (self.root/'SYSTEM'/'link').symlink_to(self.root/'PROJECTS',target_is_directory=True); self.assertTrue(self.errs())
+    def test_unexpected_tree(self): (self.root/'DESp').mkdir(); self.assertTrue(self.errs())
+    def test_binary(self): (self.root/'FOUNDATION'/'secret.zip').write_bytes(b'zip'); self.assertTrue(self.errs())
+    def test_token_pattern(self): self.write('README.md','ghp_'+'a'*36); self.assertTrue(self.errs())
+    def test_external_and_anchor(self): self.write('README.md','[ext](https://example.com) [same](#anchor)'); self.assertFalse(self.errs())
+    def test_fenced_example(self): self.write('README.md','```md\n[x](missing.md)\n```\n'); self.assertFalse(self.errs())
+    def test_git_metadata(self): (self.root/'.git').mkdir(); self.assertFalse(self.errs())
+
+    def ci_dir(self):
+        d = self.root / '.github' / 'workflows'
+        d.mkdir(parents=True)
+        return d
+    def test_allowed_ci_draft_path(self):
+        d = self.ci_dir(); (d / 'document-validation.yml').write_text('name: Validate\n')
+        self.assertFalse(self.errs())
+    def test_unknown_workflow(self):
+        d = self.ci_dir(); (d / 'other.yml').write_text('name: Unexpected\n')
+        self.assertTrue(self.errs())
+    def test_unexpected_github_file(self):
+        self.ci_dir(); self.write('.github/other.md','# Unexpected')
+        self.assertTrue(self.errs())
+    def test_unexpected_github_dir(self):
+        (self.ci_dir() / 'extra').mkdir(); self.assertTrue(self.errs())
+    def test_ci_symlink(self):
+        d = self.ci_dir(); (d / 'document-validation.yml').symlink_to(self.root/'README.md')
+        self.assertTrue(self.errs())
+    def test_ci_parent_symlink(self):
+        (self.root/'.github').symlink_to(self.root/'SYSTEM',target_is_directory=True)
+        self.assertTrue(self.errs())
+    def test_ci_token_pattern(self):
+        d = self.ci_dir(); (d/'document-validation.yml').write_text('ghp_'+'a'*36)
+        self.assertTrue(self.errs())
+
+    def brand(self):
+        p=self.root/'assets'/'brand'; p.mkdir(parents=True); return p
+    def test_allowed_license(self):
+        self.write('LICENSE.md','# draft'); self.write('LICENSE-MIT.txt','MIT'); self.assertFalse(self.errs())
+    def test_allowed_brand(self):
+        p=self.brand(); (p/'des-wordmark-light.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1 1"><path d="M0 0" fill="#000000"/></svg>'); self.assertFalse(self.errs())
+    def test_unknown_asset(self):
+        p=self.brand(); (p/'other.svg').write_text('<svg/>'); self.assertTrue(self.errs())
+    def test_svg_script(self):
+        p=self.brand(); (p/'des-wordmark-light.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg"><script>foo</script></svg>'); self.assertTrue(self.errs())
+    def test_svg_external(self):
+        p=self.brand(); (p/'des-wordmark-light.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg"><path d="M0 0" fill="url(https://example.com/x)"/></svg>'); self.assertTrue(self.errs())
+    def test_svg_metadata(self):
+        p=self.brand(); (p/'des-wordmark-light.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg"><metadata>secret</metadata></svg>'); self.assertTrue(self.errs())
+    def test_svg_event(self):
+        p=self.brand(); (p/'des-wordmark-light.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" onload="foo"/>'); self.assertTrue(self.errs())
+    def test_missing_html_image(self):
+        self.write('README.md','<img src="./assets/brand/des-wordmark-light.svg">'); self.assertTrue(self.errs())
+
+    def test_svg_stylesheet_processing_instruction(self):
+        p=self.brand(); (p/'des-wordmark-light.svg').write_text('<?xml-stylesheet href="https://example.com/style.css"?><svg xmlns="http://www.w3.org/2000/svg"/>'); self.assertTrue(self.errs())

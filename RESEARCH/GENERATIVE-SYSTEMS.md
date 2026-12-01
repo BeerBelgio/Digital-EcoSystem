@@ -1,0 +1,21 @@
+# Generative systems — DiGEST
+
+Feed it data. See what happens.
+
+**Ricerca e checkpoint storici:** DiGEST è ora censito come [progetto autonomo](../PROJECTS/digest/STATUS.md). Le schede di progetto sono la fonte per lo stato operativo corrente. I paragrafi iniziali descrivono il checkpoint storico 0.6.0.
+
+Motore indipendente, mapping esplicito, renderer stateless Signal Bars e stateful Studio37, LIVE distinto da Playground, revision-bound confirmation, persistenza e recovery. Dataset (valori, unità, qualità, provenienza), preset, checkpoint e sessione/timeline distinti. Null ≠ zero. Seek via replay; nessuna simulazione contabilizzata come fatto. D1/D2/D3a/b/c1 integrati nella 0.6.0 STAGING; accettazione D3 riportata 114/114 e quattro Full Gate. Genesis Origin B01 accettazione nativa 131/131 documentata nel dossier accettato, candidata non integrata; D3c2 ed E1/E2 restano lane distinte. Native Gate XML/raster storico BLOCKED/NOT_RUN; deferral per sviluppo non certifica FINAL. E2a Studio37 nativo ancora da qualificare. Public Readiness indipendente dalla maturità; licenze e diritti software/output/renderer distinti (vedi checkpoint).
+
+Ordine: Genesis → D3c2 → D4 → E1a/b → E2a → E2b. Cutover: replay e memoria botanica, proiezioni autorizzate, confronto parallelo, last-good e rollback. Nessuna promozione o sostituzione implicita. DiGEST resta autonomo da DataBrag e INDEX. [Roadmap](../ARCHITECTURE/DES-ROADMAP.md).
+
+## Checkpoint iniziale — 30 novembre 2026 (storico, superato dal consolidamento seguente)
+
+DG-PUB-001 A05 PASS nel perimetro SVG STAGING approvato, PR #7 integrata sulla 0.6.0: 122 file, 114 invariati, 3 modificati e 5 aggiunti. P0 font/SVG qualificato, P2A 140+6 test, P2B installazione/riavvio, stato persistente ed export T0/T50/T0 verificati nel perimetro sintetico; nessun nuovo test runtime dopo modifica documentale. Screening e review storica 148 blob riportati nei dossier accettati, non certificazione assoluta. PolyForm NC invariata per software e documentazione tecnica; OUTPUT-TERMS distinti per la versione espressamente pubblicata. Readiness non equivale a visibilità pubblica verificata, FINAL o LIVE. Distribuzione source-only; storico XML/raster BLOCKED/NOT_RUN, font upstream esatto e inventario binario completo non dimostrati.
+
+Genesis B01 accettato e congelato, non integrato. Riconciliare overlay/harness con main #7, non risviluppare; poi D3c2, D4, E1a/b, E2a ed E2b secondo gate distinti. A quel checkpoint il censimento era ancora in attesa di decisione (ora superato).
+
+## Consolidamento D/E — 30 novembre 2026
+
+[DiGEST 0.13.0](https://github.com/BeerBelgio/DiGEST/tree/fc0e45235d8266ff6e15d93ce3da4d5e43c68db1) PUBLIC / STAGING / PARTIAL, [PR #14](https://github.com/BeerBelgio/DiGEST/pull/14) integrata; nessuna release FINAL o LIVE. D/E chiuse nel perimetro sintetico: Genesis Origin, persistenza/recovery, backup e retention consultiva, intake/provenienza, continuità artistica, mapping dichiarativo fisso per opera e fork storico. Conservare artefatti approvati senza rerender, memoria artistica distinta dal watermark informativo, missing distinto da zero; retention REVIEW/HOLD senza cancellazioni. Signal Bars stateless; Studio37 immutabile e stateful. Chronicle 0.2 solo fixture stateless; DataBrag opzionale. E2c: 317 regressioni distinte attestate, D4 finale Intel accettato; non sommare suite. Nessuna certificazione XML/raster storico, integrazione dati reali o writer LIVE.
+
+F Playground creativo NOT_STARTED: definire prima UX autore e riuso delle API D/E, preview/review/conferma, riapertura, storico, fork e recovery. Nessun nuovo renderer, import INDEX o migrazione preset autorizzati. Per stato e prossime decisioni, vedere la [scheda progetto DiGEST](../PROJECTS/digest/STATUS.md). DiGEST × INDEX differito fino a PUBLIC e LIVE; PUBLIC raggiunto, LIVE no.

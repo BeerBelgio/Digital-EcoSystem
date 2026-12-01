@@ -1,0 +1,21 @@
+# DES — Changelog
+
+- 24/11/2026 — baseline produttiva 0.1.22 FINAL; Studio37 LIVE nel profilo, gate di attribuzione mantenuti.
+- 26/11 — governance 0.2.0 e Policy 2.3 attive; #119 integrata, riconciliazione produttiva ancora aperta.
+- 27/11 — cumulativa R10 preparata, non integrata; risultati Research R0–R1b2 conservati; R3 DEFERRED.
+- 29–30/11 — Studio 02: 344 file inventariati; approvazione dell'indirizzo, conservazione prima della privacy, consolidamento legacy.
+- 30/11 — Studio 03: direzione DES pubblico nuovo e DESp estensione privata approvata; prima ricostruzione documentale locale, nessuna versione normativa o release nuova.
+
+- 30/11/2026 — candidata 02: ripristino schema diari e Control Room locale, consolidamento mirato di norme Foundation e cronologie, modello di transizione sintetico separato. Non è bump di governance né evento produttivo.
+
+- 30/11/2026 — candidata 10: recupero mirato dei requisiti Foundation, contratti Bridge/winREC e risultati Research; delimitazione per file dei diritti, export documentale isolato per review. Nessun bump normativo, nuova attività censita o pubblicazione.
+
+## Edizione documentale 0.3.0
+
+Ricostruzione del nucleo DES pubblico: Foundation e governance comuni, diari consolidati dei dieci progetti, sei aree Research, Control Room derivata, licenze a perimetro separato, identità visiva e validazione locale. Nuove direzioni Bridge acquisite da INDEX senza promozione runtime. Prima edizione documentale, non una release dei prodotti né migrazione del ledger/Garden; CI e nuova attribuzione non attivate. La data di pubblicazione e l’attivazione della governance risultano dal commit e dalla decisione di rilascio, non dalle date di preparazione locale.
+
+- 30/11/2026 — Consolidamento pre-pubblicazione: nome Digital EcoSystem confermato, 0.3.0; repository storica rinominata e ID preservato. Intake DataBrag 0.7.1 (#8/#9), DiGEST 0.6.0 STAGING (#7/A05) e QA-03.1 INDEX, raccordo Bridge e Rights & Licensing. Nessuna nuova attività censita, acquisizione, release prodotto o cutover da questo aggiornamento.
+
+- 30/11/2026 — Aggiornamento documentale pre-pubblicazione 0.3.0: DataBrag 0.8.0 PUBLIC/CANDIDATE e ricerca B06 fino al live-prep; DiGEST 0.13.0 PUBLIC/STAGING/PARTIAL, D/E chiuse e F non avviata; INDEX Benchmark 0.4.0 candidato, dataset comparativo accettato e raccolta comunitaria cancellata. Nessun cambio normativo, nuovo progetto censito, nuova attività attribuita, release prodotto o cutover.
+
+- 30/11/2026 — Decisione owner: DiGEST promosso a decimo progetto ufficiale, diari operativi e azione F0 censiti, ricerca storica conservata. Nessuna attribuzione produttiva, release o cutover da questa decisione documentale.

@@ -1,0 +1,20 @@
+# Changelog — DataBrag
+
+Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
+
+## 2026-11-30
+- [#13](https://github.com/BeerBelgio/DataBrag/pull/13) integrata: 0.8.0 CANDIDATE pubblica, 237 regressioni per quattro runtime nello staging accettato, compatibilità archivi preservata. B06 audit, confronto sintetico, scope, replay e preparazione live R1 accettati (62/62 Linux e M5). Pilot INDEX reale ancora NOT_RUN; Shadow e cutover HOLD.
+- 0.7.1: cambio visibilità PUBLIC; B03 equivalenza reale osservata FULL/DELTA su DataBrag, B04 persistenza e B05 restore/consumer accettati nei rispettivi perimetri. PR #10–#12 consolidano le evidenze documentali; nessuna promozione della baseline candidata o migrazione. Repo tecnica unica; runtime privato fuori da Git.
+- 0.7.1 CANDIDATE: PR #8 integra strategia D e compatibilità SQLite, 230/230 consolidamento nei runtime documentati; #9 licenza/notice e README. DB-PUB-001 readiness accettata nel perimetro, pubblicazione e B03 allora da verificare (checkpoint iniziale, superato dagli esiti sopra). Direzione nuova sorgente DES pubblico e DESp escluso dall’acquisizione ordinaria futura; nessun azzeramento dello storico.
+
+## 2026-11-27
+- B02 BLOCKED QUOTA_DRIFT dopo due risposte HTTP 200; nessuna baseline o comparazione FULL/DELTA. R1-DIAG e AUTH-ISOLATION chiusi nei propri scope.
+
+## 2026-11-26
+- B01 bloccato in preflight; DB-EVID-001 0.7.0 CANDIDATE con 199/199 regressioni offline. Mandato B: Native Gate e Chronicle 0.2 nel perimetro documentato.
+
+## 2026-11-25
+- 0.6.0 CANDIDATE, Private Archive, consumer e pilot delimitato; identità DataBrag e Chronicle 0.2.
+
+## 2026-11-24
+- Data Acquisition Lab P01–P04: studio offline, non equivalenza produttiva.

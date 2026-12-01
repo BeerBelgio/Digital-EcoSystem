@@ -1,0 +1,7 @@
+# DES — Notice
+
+DES (Digital EcoSystem) is an independent documentary and operational coordination system by Matteo Belgiovine / BeerBelgio, developed with AI assistance. Copyright claims and license grants apply only where rights exist and are held or lawfully grantable.
+
+The [LICENSE](LICENSE.md) defines the exact scope: original documentation CC BY-NC-SA 4.0; the three named infrastructure scripts and two named regression-test files MIT; wordmark and distinctive visual identity reserved. Third-party names, trademarks, references and excerpts remain subject to applicable rights. No affiliation or endorsement is implied.
+
+Independent software and artistic outputs have their own licensing and distribution terms; public changelogs and documentation do not grant rights to the products. DESp is outside this distribution. See [Rights & Licensing](SYSTEM/RIGHTS.md) for the ecosystem register. Publication of this documentary edition does not activate CI, acquisition, attribution, or the Garden cutover.

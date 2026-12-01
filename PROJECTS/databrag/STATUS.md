@@ -1,0 +1,23 @@
+---
+project: "DataBrag"
+phase: "CANDIDATE"
+work_state: "TO_PREPARE"
+next_owner: "ECHO"
+priority: "UNVERIFIED"
+effort: "UNVERIFIED"
+observed_at: "2026-11-30"
+build_ref: "0.8.0 CANDIDATE"
+next_action: "DATABRAG-001 — Valutare il pilot comparativo B06 INDEX"
+---
+
+# DataBrag — Stato
+
+**Baseline documentale:** 30/11/2026. **Build:** 0.8.0 CANDIDATE, repository pubblica; non FINAL. **Stato lavoro:** TO_PREPARE.
+
+[Main 0.8.0](https://github.com/BeerBelgio/DataBrag/tree/9799d02ec6276dd34dcdd7a44f1ef11f57ac3d2f), [PR #13](https://github.com/BeerBelgio/DataBrag/pull/13) integrata. Visibilità e main verificati il 30/11. Motore source-available; dati reali, credenziali, journal e archivi privati fuori da Git. Nessun secondo repository tecnico. Verifica anonima indipendente della distribuzione ancora da completare.
+
+237 regressioni per ciascuno di quattro runtime Linux/Intel/M5 nello staging accettato; 237/237 Linux sul consolidamento finale. Compatibilità reader 0.6.0–0.8.0, writer 0.8.0; Archive e Chronicle/Consumer 0.2 invariati. Evidenze reali B03–B05 appartengono alla 0.7.1: equivalenza osservata FULL/DELTA, persistenza/restore e consumer indipendente accettati nei rispettivi perimetri; baseline candidata non promossa. B06 confronto differenziale sintetico, scope, replay e live-prep accettati (62/62 Linux e M5); confronto reale INDEX NOT_RUN, Shadow e cutover HOLD. Nessuna equivalenza produttiva o nuova attribuzione.
+
+[Prossimi passi](NEXT-STEPS.md) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md)
+
+**Ultima FINAL/baseline:** Nessuna release FINAL pubblicata.

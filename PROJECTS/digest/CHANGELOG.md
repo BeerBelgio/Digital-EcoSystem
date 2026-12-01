@@ -1,0 +1,15 @@
+# Changelog — DiGEST
+
+Cronologia consolidata; non costituisce nuove release o eventi attribuiti.
+
+## 2026-11-30
+- [#14](https://github.com/BeerBelgio/DiGEST/pull/14) integrata: 0.13.0 PUBLIC/STAGING/PARTIAL, Mapping Lifecycle E2c, fork storico su singolo archivio, retention consultiva e recovery; D/E chiuse nello scope sintetico. 317 regressioni distinte attestate su due invocazioni; D4 finale Intel PASS. F Playground creativo NOT_STARTED.
+- [#13](https://github.com/BeerBelgio/DiGEST/pull/13): 0.12.0, Fixed Mapping & Provenance, preset dichiarativo fisso per opera e binding atomico.
+- [#12](https://github.com/BeerBelgio/DiGEST/pull/12): 0.11.0, Artistic Evolution, continuità Studio37 e fork storico.
+- [#11](https://github.com/BeerBelgio/DiGEST/pull/11): 0.10.0, Intake, Provenance & Continuity.
+- [#10](https://github.com/BeerBelgio/DiGEST/pull/10): 0.9.0, Lifecycle Acceptance.
+- [#9](https://github.com/BeerBelgio/DiGEST/pull/9): 0.8.0, Backup Lifecycle & Retention.
+- [#8](https://github.com/BeerBelgio/DiGEST/pull/8): 0.7.0, Genesis Origin.
+- [#7](https://github.com/BeerBelgio/DiGEST/pull/7): 0.6.0, Public Readiness, diritti software/output/font distinti. Pubblicazione della repository distinta dalla release e dal cutover.
+
+Nessuna release FINAL o LIVE; nessuna integrazione di dati reali. DiGEST censito come progetto autonomo con decisione owner del 30/11; l’attività F0 è una nuova scheda di lavoro, non un evento di crescita o credito storico.
