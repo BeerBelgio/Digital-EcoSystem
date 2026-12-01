@@ -1,7 +1,7 @@
 # Istruzioni comuni — DES
 
 ## Prima di lavorare
-Leggere la governance autorevole corrente, STATUS, NEXT-STEPS, Foundation e specifiche del progetto. Identificare fonte, revisione, compito, esecutore, gate, evidenze e rollback. Una candidata locale non sostituisce main. L’edizione documentale 0.3.0 è il riferimento del nuovo nucleo dopo l’approvazione esplicita dell’owner; non attiva i flussi produttivi o la nuova policy di attribuzione. Segnalare accessi mancanti senza indovinare o promuovere copie locali.
+Leggere la governance autorevole corrente, STATUS, NEXT-STEPS, Foundation e specifiche del progetto. Identificare fonte, revisione, compito, esecutore, gate, evidenze e rollback. Una candidata locale non sostituisce main. La governance 0.4.0 entra in vigore dopo il merge di attivazione verificato; applicare [Attribution Policy 1.0](SYSTEM/ATTRIBUTION/POLICY.md). Nessuna acquisizione o adozione produttiva implicita. Segnalare accessi mancanti senza indovinare o promuovere copie locali.
 
 ## Autorità
 L'owner decide direzione, visibilità, normativa, permessi, release, cancellazioni e cutover. Echo e Codex operano nel mandato autorizzato; non modificano altri progetti, non delegano automaticamente e non scrivono direttamente su main. Le modifiche normative a Foundation, System, schema del diario o AGENTS richiedono approvazione, versione e changelog. Nessuna promozione FINAL implicita.

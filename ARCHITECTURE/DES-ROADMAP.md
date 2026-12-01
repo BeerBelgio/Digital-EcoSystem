@@ -8,7 +8,7 @@
 | [DiGEST](../PROJECTS/digest/STATUS.md) | 0.13.0 PUBLIC/STAGING/PARTIAL, pre-release sorgente pubblicata; D/E chiuse nel perimetro sintetico, F Playground in preparazione; recupero artistico WildFlowers come direzione separata; LIVE/cutover non attivati |
 | DES storico | Recovery #119 chiuso, pubblicazione paused, checkpoint congelato; Actions disabilitate per decisione owner; R10 cumulativa superata, R1a differita |
 | DES/DESp | Pubblicazione documentale 0.3.0 completata; consolidamento 0.3.2; CI minima, Attribution Gate e cutoff storico prossimi; cutover produttivo ancora separato |
-| Licenze / pipeline | Indirizzo Studio 04 approvato; Studio 05 CI minima CLOSED/PASS; Attribution Gate AG-01 CLOSED/PASS; AG-02 probe manuale fidato candidato, prova hosted e attivazione separate |
+| Licenze / pipeline | Indirizzo Studio 04 approvato; Studio 05 CI minima CLOSED/PASS; Attribution Gate AG-01 CLOSED/PASS; AG-02 CLOSED/PASS; AG-03 policy 1.0 / governance 0.4.0 candidata, attivazione e primo gate automatico da verificare; AG-04 cutoff e adozione separati |
 | Research | Creative Chronicle solo dopo Bridge; integrazione INDEX/DiGEST dopo DiGEST pubblico e LIVE; R3 differito |
 
 Non costituisce nuove attività censite, release o date obbligatorie. Ciascuna accettazione mantiene il proprio perimetro.

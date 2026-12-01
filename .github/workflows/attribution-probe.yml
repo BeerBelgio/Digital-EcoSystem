@@ -1,10 +1,13 @@
-# Experimental read-only proof; not an attribution gate or required check.
-name: AG-02 trusted attribution probe
+# Trusted pre-merge declaration verification; not a required status check.
+name: Validate DES attribution
 on:
+  pull_request_target:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
   workflow_dispatch:
     inputs:
       number:
-        description: Open internal draft PR number
+        description: Open internal Ready PR number
         required: true
         type: string
       head:
@@ -16,7 +19,13 @@ permissions:
   pull-requests: read
 jobs:
   probe:
-    if: github.ref == 'refs/heads/main'
+    # Never allocate a runner for drafts or external contributions. Skipped is not PASS.
+    if: >-
+      github.ref == 'refs/heads/main' && github.actor_id == '310602177' &&
+      (github.event_name == 'workflow_dispatch' ||
+      (github.event.pull_request.draft == false &&
+       github.event.pull_request.head.repo.id == 1478953693 &&
+       github.event.pull_request.user.id == 310602177))
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -28,7 +37,7 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with:
           python-version: '3.11'
-      - name: Read candidate objects and validate from trusted main
+      - name: Verify declaration using trusted main
         env:
           GH_TOKEN: ${{ github.token }}
           PROBE_NUMBER: ${{ inputs.number }}
