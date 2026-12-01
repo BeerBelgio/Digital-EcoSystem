@@ -44,3 +44,8 @@ Ricostruzione del nucleo DES pubblico: Foundation e governance comuni, diari con
 ## Infrastruttura — AG-02 probe fidato
 
 - 01/12/2026 — AG-01 #4 integrata con tre CI documentali SUCCESS. AG-02: candidata di verifica da main, dispatch manuale read-only, oggetti Git senza checkout del candidato, ricevuta sperimentale non adottabile. Prove reali dopo integrazione del workflow; normativa, attribuzione, cutoff e pubblicazione invariati.
+
+## Governance 0.4.0 — candidata AG-03
+
+- 01/12/2026 — AG-02 completata: Draft #6 chiusa senza merge, due esiti attesi verificati; nessun credito. Candidata Attribution Policy 1.0 sul nuovo ID, riuso del workflow per verifica Ready automatica da base fidata e fallback manuale, senza scritture, secrets o required check. Attivazione subordinata all'accettazione normativa e al merge owner verificato; prima prova automatica dopo merge, AG-04 adozione e cutoff separati.
+- Estensione nominativa MIT proposta per quattro file Python originali di attribuzione, subordinata al GO esplicito owner; nessun grant per workflow, manifest, brand, prodotti o DESp. Nessuna modifica degli aggregati o nuova attività censita.

@@ -1,6 +1,6 @@
-# DES Attribution Gate — AG-01 CANDIDATE
+# DES Attribution Gate — schema e verifiche
 
-Proposta sperimentale, non normativa. Nessuna attribuzione, receipt fidata, obbligo di manifest o acquisizione viene attivata da AG-01. Policy 2.3 storica invariata; nuova attivazione separata prevista per 0.4.0, previa approvazione owner. Vedi [Research](../../RESEARCH/CROSS-REPO-ATTRIBUTION.md).
+Schema e verificatore locale AG-01, con contratto normativo nella [Policy 1.0](POLICY.md) subordinata al merge di attivazione verificato. Policy 2.3 storica invariata; adozione produttiva e cutoff AG-04 separati. Vedi [Research](../../RESEARCH/CROSS-REPO-ATTRIBUTION.md).
 
 ## Dichiarazione
 
@@ -34,14 +34,18 @@ python3 -B scripts/check_attribution.py --repo . \
 
 Output JSON locale: PASS (exit 0), FAIL (1), INTAKE (2), REVIEW (3). Include coppia base/head, SHA-256 dei byte del manifest quando valido, digest del verificatore, schema e identità dichiarate. Sempre `metadata_authenticated: false`, `credit_authorized: false`. Una nuova verifica su head cambiato può passare, ma non riutilizza la prova precedente. La CI documentale esegue soltanto le regressioni sintetiche, non il gate sui contributi. Nessun manifest retroattivo per le PR già integrate o per questa fase.
 
-## Gate successivi (NOT_RUN)
+## Requisiti di attivazione e adozione
 
-AG-02 deve autenticare metadata e momento server, usare verificatore da base fidata e vincolare repo ID/PR/base/head/digest/policy/versione; head, base, policy o verificatore cambiati invalidano la prova. AG-03 richiede decisione normativa, prova di attivazione e merge owner a due genitori (head verificato come secondo genitore); squash/rebase fuori dal percorso automatico. AG-04 riconcilia fatti DataBrag e proiezione DES con cutoff esplicito, lineage, deduplica, replay identico no-op e conflitti bloccati, senza riscrivere il ledger. Nessuna estensione cross-repo, release o deploy implicita. Il controllo locale non dimostra authorship fisica, attore autenticato, tempo pre-merge, assenza di coautori non dichiarati, né accettazione owner.
+AG-02 ha provato metadata e verifica fidata nel perimetro sperimentale; AG-03 vincola anche policy e workflow al base esatto; head, base, policy o verificatore cambiati invalidano la prova. AG-03 richiede decisione normativa, prova di attivazione e merge owner a due genitori (head verificato come secondo genitore); squash/rebase fuori dal percorso automatico. AG-04 riconcilia fatti DataBrag e proiezione DES con cutoff esplicito, lineage, deduplica, replay identico no-op e conflitti bloccati, senza riscrivere il ledger. Nessuna estensione cross-repo, release o deploy implicita. Il controllo locale non dimostra authorship fisica, attore autenticato, tempo pre-merge, assenza di coautori non dichiarati, né accettazione owner.
 
-Diritti: i due nuovi file Python candidati non estendono automaticamente il perimetro MIT nominativo del [LICENSE](../../LICENSE.md); l'eventuale grant richiede decisione owner separata.
+Diritti: perimetro nominativo nel [LICENSE](../../LICENSE.md); nessun grant implicito per workflow, manifest o prodotti.
 
-## AG-02 — probe hosted candidato
+## AG-02 — storico del probe hosted
 
-AG-01 integrata e CI documentale PASS. Il workflow sperimentale `attribution-probe.yml` è esclusivamente manuale su main; usa checkout dell'esatto SHA fidato, pin integrali e token GitHub temporaneo read-only. Input: numero di Draft interna e head completo. Rifiuta contesto, ID, attore, tentativi successivi al primo, fork, checkout e revisioni incoerenti. Legge PR e main via REST prima e dopo il controllo, acquisisce solo oggetti Git del ref PR e confronta FETCH_HEAD; non checkout né esegue file del candidato. La ricevuta nel log lega run/attempt, repo/PR, base/head, schema e digest. Non contiene credito né diventa un required check.
+AG-01 integrata e CI documentale PASS. Il workflow sperimentale originale, preservato nella revisione della PR #5, era esclusivamente manuale su main; usa checkout dell'esatto SHA fidato, pin integrali e token GitHub temporaneo read-only. Input: numero di Draft interna e head completo. Rifiuta contesto, ID, attore, tentativi successivi al primo, fork, checkout e revisioni incoerenti. Legge PR e main via REST prima e dopo il controllo, acquisisce solo oggetti Git del ref PR e confronta FETCH_HEAD; non checkout né esegue file del candidato. La ricevuta nel log lega run/attempt, repo/PR, base/head, schema e digest. Non contiene credito né diventa un required check.
 
-Prima prova reale solo dopo integrazione del workflow: Draft di prova non destinata al merge, dichiarazione numerata sintetica, dispatch owner da main con head esatto; controllo positivo e almeno un controllo negativo con head errato, quindi chiusura senza merge. Verificare dai run/job REST identità, SHA del workflow, attempt, conclusione e timestamp server; nessuna prova temporale pre-merge definitivamente adottata in questo pilot. I log sono soggetti a retention; evidenza mancante o drift non equivale a PASS. AG-03 deciderà eventuale automazione e prova di attivazione; AG-04 verificherà precedenza stretta rispetto a merge owner, replay e adozione. Nessun nuovo grant MIT implicito per script e test del probe.
+Collaudo reale eseguito il 01/12/2026 sulla [Draft #6](https://github.com/BeerBelgio/Digital-EcoSystem/pull/6), chiusa senza merge: Draft di prova non destinata al merge, dichiarazione numerata sintetica, dispatch owner da main con head esatto; controllo positivo e almeno un controllo negativo con head errato, quindi chiusura senza merge. Verificare dai run/job REST identità, SHA del workflow, attempt, conclusione e timestamp server; nessuna prova temporale pre-merge definitivamente adottata in questo pilot. I log sono soggetti a retention; evidenza mancante o drift non equivale a PASS. AG-03 riusa il workflow per la verifica ordinaria; AG-04 verificherà precedenza stretta rispetto a merge owner, replay e adozione. I diritti applicabili sono quelli esplicitamente elencati in LICENSE.
+
+## AG-03 — verifica ordinaria
+
+Il workflow esistente viene riutilizzato: `pull_request_target` da base fidata, solo Ready interne e attore owner, dispatch manuale di riserva. Il candidato viene letto come oggetti Git, mai eseguito. La ricevuta `AG03_PREMERGE_RECEIPT` contiene policy e digest del workflow oltre ai binding AG-02; `credit_authorized: false`. Primo PASS automatico reale e prova del merge restano da verificare dopo attivazione. Vedere [Policy 1.0](POLICY.md).

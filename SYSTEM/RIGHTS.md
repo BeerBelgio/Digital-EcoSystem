@@ -17,7 +17,7 @@ Classificare prima ciò che si intende distribuire, poi i diritti effettivamente
 
 NC non significa semplicemente uso in privato: la finalità commerciale conta anche senza distribuzione. SA riguarda le derivate condivise, non costringe alla pubblicazione delle modifiche private. Le idee e i metodi astratti non sono monopolizzati dalla licenza; restano validi limiti/eccezioni applicabili. MIT non estende il diritto commerciale alla documentazione CC BY-NC-SA o a prodotti indipendenti.
 
-Perimetro MIT: i tre script e i due test Python originali elencati in [LICENSE](../LICENSE.md). La documentazione originale, inclusi i changelog autorizzati, segue CC BY-NC-SA 4.0; citazioni, estratti, risorse di terzi e asset esclusi conservano le condizioni applicabili. Nessun grant per codice di prodotto, probe riservati, dati o artefatti esterni.
+Perimetro MIT: i cinque script e i quattro test Python originali elencati in [LICENSE](../LICENSE.md). La documentazione originale, inclusi i changelog autorizzati, segue CC BY-NC-SA 4.0; citazioni, estratti, risorse di terzi e asset esclusi conservano le condizioni applicabili. Nessun grant per codice di prodotto, probe riservati, dati o artefatti esterni.
 
 ## Registro licensing dell’ecosistema
 

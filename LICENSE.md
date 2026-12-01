@@ -14,13 +14,17 @@ Preferred attribution: Matteo Belgiovine / BeerBelgio — DES (Digital EcoSystem
 
 ## Infrastructure — MIT
 
-The following five original Python files are licensed under the [MIT License](LICENSE-MIT.txt):
+The following nine original Python files are licensed under the [MIT License](LICENSE-MIT.txt):
 
 - `scripts/build_dashboard.py`
 - `scripts/read_activity.py`
 - `scripts/validate_docs.py`
 - `tests/test_build_dashboard.py`
 - `tests/test_validate_docs.py`
+- `scripts/check_attribution.py`
+- `scripts/probe_attribution.py`
+- `tests/test_attribution.py`
+- `tests/test_probe_attribution.py`
 
 The MIT grant covers these infrastructure and regression-test files, not the Markdown documentation licensed separately above, the brand, any independent product or private tooling. Preserve the copyright and permission notice in copies or substantial portions of the MIT-covered software.
 
