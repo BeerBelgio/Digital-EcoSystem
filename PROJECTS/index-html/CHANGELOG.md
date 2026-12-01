@@ -2,6 +2,9 @@
 
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
 
+## 2026-12-01
+- Audit delle PR #16–#19: catena dipendente, relay legacy assente dal main e dagli head aggiornati #17–#19; #16 conserva il riferimento storico. Decisione owner: integrare le componenti mature prima di chiudere la review UI #19, senza ripristinare relay o duplicare contributi. Nessun merge o nuova release verificati a questo checkpoint.
+
 ## 2026-11-30
 - INDEX Benchmark 0.4.0 CANDIDATE, [#19](https://github.com/BeerBelgio/index-html/pull/19): Global e Serial Intel/M5 completati, dataset 2.308 record PASS, classi 58 tool approvate e implementate sul ramo candidato. UI in review, HOLD MERGE; nessuna promozione live. Raccolta comunitaria automatizzata cancellata; benchmark browser-local ed export volontari.
 - Performance Laboratory 0.3.0: smoke, pilot e STOP/RESUME positivi secondo report; Global Benchmark 0.3.0: 980/980 acquisizioni Intel riferite dal rapporto; evidenza singolo ambiente, classificazione metodologica non ancora pubblicata nelle pagine tool. QA-03.1 seriale: 172/172 PASS riferiti dal checkpoint INDEX, history indipendente; doppio FX nello stesso layer HOLD. CSV FHD candidato; raccolta comunitaria allora proposta, successivamente cancellata.

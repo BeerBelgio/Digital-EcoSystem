@@ -2,7 +2,7 @@
 
 Misure di runner, non billing: campione #118 304 s / 9 job; #119 CI 699 s / 15 job, 586 s quattro validazioni grafiche. Il numero di file non misura minuti. R0 chiuso nel perimetro; R1a sola candidata tecnica, 155 s / 5 allocazioni controfattuali, non risparmio osservato. R1b studio dipendenze 47/47, non autorizza selezione produttiva; stessa proiezione non prova fingerprint identico. R2: transizioni intermedie contano (1→20→1 non equivale a saltare il picco); R2.1 checkpoint 31/31, 15/15, 10/10, 4/4 nei perimetri riportati. R2.2 31/31, separare freshness e runtime/retained; R2.3 18/18 e 3/3 probe, lost ACK richiede review, no blind retry; R1b2 44/44, integrità non autenticità, niente gate reuse autorizzato. R3 DEFERRED.
 
-Non introdurre orchestratori, cache, TTL o riduzione dei gate solo per risparmiare runner. Valutare trasferimento reale delle elaborazioni verso prodotti pubblici; misurare prima/dopo senza trasferire dati riservati. La R10 resta candidata non integrata; preflight e recovery separati.
+Non introdurre orchestratori, cache, TTL o riduzione dei gate solo per risparmiare runner. Valutare trasferimento reale delle elaborazioni verso prodotti pubblici; misurare prima/dopo senza trasferire dati riservati. R10 era candidata non integrata; dopo il recovery del 01/12/2026 la cumulativa è SUPERSEDED e conservata come evidenza. R1a DEFERRED: non applicare la patch storica alla nuova baseline; rivalutare solo per necessità concreta, con delta minimo e gate pertinenti. Nessuna adozione hosted o risparmio osservato.
 
 ## Risultati quantitativi e limiti recuperati
 
