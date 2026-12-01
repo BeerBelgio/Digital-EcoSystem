@@ -64,3 +64,8 @@ Ricostruzione del nucleo DES pubblico: Foundation e governance comuni, diari con
 
 - 01/12/2026 — Decisione owner di indipendenza implementativa M4L: sostituzione originale delle derivazioni stock problematiche, host Live/Max e dipendenze terze compatibili preservati. Foundation, Registry e Rights allineati; COT-003 R0 e Bridge B0 da preparare al ciclo autorizzato.
 - Revisione normativa circoscritta efficace dopo merge owner verificato; Attribution Policy 1.0, licenze, baseline, ID delle attività e sorgenti invariati. Nessuna modifica device, nuovo test nativo, distribuzione, acquisizione o cutover.
+
+## Edizione documentale 0.4.3
+
+- 01/12/2026 — DataBrag C1/C2a e INDEX C2b.1 FULL accettati nel perimetro candidato. DiGEST G1/G2a e R0–R4c accettati nei perimetri privati, R4b1 persistenza sperimentale offline PASS; R4b2 successivo. Architettura di consegna e responsabilità riallineate.
+- Governance 0.4.1 e Attribution Policy 1.0 invariate; nessun nuovo censimento, promozione, acquisizione, adozione, intake o cutover. Evidenze private escluse.

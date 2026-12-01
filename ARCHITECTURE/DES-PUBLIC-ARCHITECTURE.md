@@ -22,3 +22,7 @@ Il nuovo DES è pubblico dal 01/12/2026 con la release documentale 0.3.0, senza 
 ## Checkpoint di transizione — 01/12/2026
 
 Recovery storico completato: continuità del ledger, recepimento runtime e Shadow privato verificati, senza pubblicazione. La pausa mantiene l’immagine pubblica precedente, non sostituisce il renderer con DiGEST e non costituisce trasferimento o adozione di una nuova policy. Evidenze e dati di recovery restano privati. Il [profilo BeerBelgio](https://github.com/BeerBelgio/beerbelgio/pull/1) descrive ora il Garden storico e l’architettura obiettivo; la prossima release del profilo è differita al cutover accettato. Per le condizioni residue, vedere la [roadmap](DES-ROADMAP.md).
+
+## Contratti di convergenza
+
+Per il Garden, DataBrag acquisisce fatti da sorgenti autorizzate; DES li interpreta e qualifica le proprie attribuzioni, metriche e collaborazioni. Il percorso di consegna è DES e altre sorgenti → DataBrag → DiGEST, con conservazione della proiezione strutturata esatta e delle relative autorizzazioni. Chronicle 0.2 è il contratto minimizzato di osservazioni e correzioni, non la proiezione completa del Garden. La capacità generica di conservazione delle proiezioni resta uno studio; per il primo Shadow è ammesso proporre un pacchetto sigillato compatibile, con gate esplicito. DiGEST resta autonomo e autorevole per mapping, identità botaniche, memoria artistica, revisioni e lifecycle; nessuna logica botanica nel core DataBrag. Nessuna nuova acquisizione, adozione, intake o pubblicazione implicita.

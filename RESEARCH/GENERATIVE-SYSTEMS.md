@@ -23,3 +23,7 @@ F Playground creativo NOT_STARTED: definire prima UX autore e riuso delle API D/
 ## Checkpoint F/G — 1 dicembre 2026
 
 [DiGEST 0.14.0](https://github.com/BeerBelgio/DiGEST/tree/2ee5f283e3e9cbcd334fbff138ca952fe2698871), F0–F4 accettate localmente. G Inspector offline e accettazione nativa/browser separata. Il futuro contratto DES deve preservare mapping e memoria botanica, coverage e segnale qualitativo delle collaborazioni; nessuna modifica artistica Studio37 per il caso INDEX. Otto contatori non implicano otto o più nuclei correnti intercambiabili; migrazione esplicita, Shadow privato e rollback prima di qualsiasi sostituzione del Garden. Nessuna integrazione reale o nuova release implicita.
+
+## Checkpoint G/R — 1 dicembre 2026
+
+G1/G2a accettato su Intel/M5. R1a/R1b: compatibilità e replay storico n9 accettati, SVG byte-identico secondo il dossier; distinto dall’oracle XML/raster generale. R2: variegature simulate PID 6, senza adozione operativa di INDEX #16. R3/R4c: Spatophillium, U + L4 + L3 Centric; direzione owner e prototipo sintetico separati dalla build applicativa. R4b1 persistenza sperimentale fixture-backed 27/27 offline PASS riferito, macOS NOT_RUN; R4b2 producer dinamico e receipt durevole, poi UI/lifecycle. Vedere [roadmap DiGEST](../PROJECTS/digest/ROADMAP.md). Evidenze private, nessun import reale, pubblicazione o nuovo gate implicito.

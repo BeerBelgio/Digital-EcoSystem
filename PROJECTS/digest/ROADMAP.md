@@ -1,6 +1,6 @@
 # DiGEST — Roadmap
 
-F0–F4 chiuse nel perimetro applicativo locale. G Inspector: validazione per formato, import reale solo dopo accettazione separata; preservare artefatti approvati senza rerender, memoria artistica distinta dai contatori, missing distinto da zero e retention consultiva. Preset fisso per opera; varianti ipotetiche isolate.
+F0–F4 chiuse nel perimetro applicativo locale. G1/G2a Inspector accettato su Intel/M5, validatori distinti per formato; G2c contratto studiato. Import reale solo dopo accettazione separata; preservare artefatti approvati senza rerender, memoria artistica distinta dai contatori, missing distinto da zero e retention consultiva. Preset fisso per opera; varianti ipotetiche isolate.
 
 DataBrag è sorgente opzionale; Chronicle 0.2 qualificato solo con fixture stateless. Dati reali, Chronicle stateful, fork ricorsivi/multi-archivio, editing o migrazione preset, writer LIVE, oracle XML/raster storico e cutover Garden restano separati. Integrazione INDEX differita fino a PUBLIC e LIVE; PUBLIC raggiunto, LIVE no. Nessuna promozione FINAL implicita.
 
@@ -10,4 +10,8 @@ Non equivale a funzionalità implementate o mandato. Vedere [ricerca generativa]
 
 ## Convergenza DES
 
-Contratto reale distinto da Chronicle: mapping stabile, osservazioni, cicli, stato, provenienza, coverage e segnale collaborativo booleano qualificato. Il renderer Studio37 originale supporta le variegature; nessuna evoluzione artistica necessaria per il primo caso INDEX. Otto nuclei originali e conteggio progetti corrente non sono intercambiabili: recuperare checkpoint botanico e decidere esplicitamente eventuali migrazioni senza reindicizzazione. Shadow privato prima di LIVE assistito; automazione e pubblicazione separate.
+Contratto reale distinto da Chronicle: DES qualifica fatti, metriche e collaborazioni; DataBrag conserva e consegna proiezioni con schema, provenienza, coverage, digest e autorizzazioni; DiGEST decide mapping, PID, ancore, memoria e lifecycle. Il replay storico n9 e la resa collaborativa simulata sono accettati; il checkpoint del Garden pubblicato non equivale al checkpoint di attribuzione. Nessuna adozione reale INDEX o migrazione automatica a dieci nuclei. Shadow privato prima di LIVE assistito; automazione e pubblicazione separate.
+
+## Spatophillium — direzione artistica approvata
+
+U: biomassa non compressa. L4: superficie espandibile. L3 Centric: nuovi nuclei verso i margini, centro storico preservato, posizionamento deterministico senza simmetria obbligatoria. Maturità distinta dall’ordine di ammissione; PID e ancore persistenti, sovrapposizione naturale ammessa entro limiti di leggibilità. R4c è un prototipo sintetico fino a 32 nuclei, non una garanzia di resa reale. R4b1 archivio sperimentale fixture-backed; R4b2 producer dinamico e receipt durevole, poi UI/lifecycle. Core e opere storiche preservati; identificativi tecnici storici invariati. Integrazione applicativa e G3 reale restano gate distinti.

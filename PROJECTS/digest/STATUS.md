@@ -7,7 +7,7 @@ priority: "UNVERIFIED"
 effort: "UNVERIFIED"
 observed_at: "2026-12-01"
 build_ref: "0.14.0 STAGING / PARTIAL"
-next_action: "DIGEST-001 — Accettare Inspector e raccordare intake DES"
+next_action: "DIGEST-001 — Qualificare R4b2 e raccordare intake reale"
 ---
 
 # DiGEST — Stato
@@ -16,7 +16,7 @@ next_action: "DIGEST-001 — Accettare Inspector e raccordare intake DES"
 
 [Main 0.14.0](https://github.com/BeerBelgio/DiGEST/tree/2ee5f283e3e9cbcd334fbff138ca952fe2698871), [PR #15](https://github.com/BeerBelgio/DiGEST/pull/15) integrata. F0–F4 accettate nel perimetro applicativo locale: Playground, Library e LIVE di opere confermate, API D/E e core 0.13.0 preservati. Ultima [pre-release sorgente 0.13.0](https://github.com/BeerBelgio/DiGEST/releases/tag/0.13.0); 0.14.0 main non ancora rilasciata. Motore indipendente, DataBrag opzionale. Signal Bars stateless; Studio37 stateful con renderer originale immutabile.
 
-D/E chiuse nello scope sintetico; XML/raster storico BLOCKED / NOT_RUN. LIVE locale non equivale a Garden pubblico. Sviluppo successivo G: Inspector esterno unico con validatori distinti Chronicle 0.2 e futura proiezione DES; implementazione offline riferita, accettazione nativa/browser in corso. Ingresso reale, continuità botanica, segnale collaborativo e Shadow ancora da verificare. WildFlowers Legacy percorso separato; nessuna distribuzione o evoluzione implicita.
+D/E chiuse nello scope sintetico; oracle XML/raster generale ancora non certificato. LIVE locale non equivale a Garden pubblico. Sviluppo privato verso 0.15.0: G1/G2a OWNER ACCEPTED su Intel e M5 (56/56 offline e 26/26 browser); G2c contratto studiato, interoperabilità reale non qualificata. R0–R4c accettati nei rispettivi perimetri: replay storico SVG n9 byte-identico riferito, variegature PID 6 simulate, direzione Spatophillium U + L4 + L3 Centric. R4c prototipo sintetico, R4b1 persistenza sperimentale fixture-backed 27/27 offline PASS riferito, macOS NOT_RUN. R4b2 producer dinamico e receipt durevole, poi UI/lifecycle; laboratori non integrati e 0.15.0 non pubblicata. G2b, G3 Shadow reale e cutover HOLD. WildFlowers Legacy separato.
 
 [Prossimi passi](NEXT-STEPS.md) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Ricerca generativa](../../RESEARCH/GENERATIVE-SYSTEMS.md)
 

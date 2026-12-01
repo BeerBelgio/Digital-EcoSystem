@@ -1,8 +1,8 @@
 # DataBrag — Prossimi passi
 
-## Azione immediata — DATABRAG-001 / Contratto B06-C0 Shadow e aggiornamento incrementale
+## Azione immediata — DATABRAG-001 / Preparare C2b.2 FULL nuovo DES
 - **Owner:** ECHO · **Stato:** TO_PREPARE · **Priorità:** UNVERIFIED.
 
-DATABRAG-001 — B06-B chiuso sulle quattro sorgenti storiche. C0: riusare AG-04 accettato, definire il minimo adapter privato DES-specifico fuori dal motore, identità native, provenienza e coverage; evitare ripetizione del confronto già accettato. Preparare scope post-B06 e prove di completezza per nuovi eventi, PR esterne e nuovo DES; acquisizione reale solo con GO e budget dedicati. Verifica anonima distribuzione ancora aperta. Shadow esecutiva, promozione, import reale e cutover HOLD.
+DATABRAG-001 — C2b.1 INDEX FULL accettato. C2b.2 PREP: prima acquisizione indipendente del nuovo DES (repository/commit/release/PR), pin e identità correnti, budget, coverage, replay offline, restore e sigillo. Nessun GO LIVE implicito. Preservare INDEX T1, C2a, C1, AG-04 e DESp congelato; non ripetere B06 o FULL/DELTA INDEX. HUB e B4~M4L differiti, coverage non aggiornata. Verifica anonima distribuzione aperta. DB-PROJECTION-01 in backlog, non prerequisito per Shadow. C2c, promozione, import reale e cutover HOLD.
 
 Non costituisce GO esecutivo. Verificare lo stato corrente e le autorizzazioni prima di agire. I limiti dei pilot precedenti non autorizzano nuovi tentativi: applicare il contratto del gate specifico, con budget, watchdog, riserva e fail-closed. Nessun token o dati runtime in Git.

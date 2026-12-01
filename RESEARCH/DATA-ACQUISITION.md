@@ -32,3 +32,7 @@ B06 audit, confronto differenziale, scope selettivi, replay e live-prep R1 accet
 ## Checkpoint B06-B — 1 dicembre 2026
 
 Confronto reale delle quattro sorgenti storiche accettato nel perimetro comparativo, cutoff separati e replay su input comune; evidenze private. Non è nuova baseline produttiva globale, né certificazione del ledger. B06-C0 riusa continuità AG-04 accettata: adapter DES-specifico esterno al motore su identità native, provenance e coverage, con gate per aggiornamento incrementale e nuovi scope. Non ripetere i pilot accettati o riaprire DESp. Chronicle 0.2 invariato; nessuna nuova acquisizione autorizzata da questo checkpoint.
+
+## Checkpoint C — 1 dicembre 2026
+
+C1 continuità accettata privatamente, C2a tre baseline native candidate riproducibili, C2b.1 aggiornamento INDEX FULL accettato con prima acquisizione PR e binding della release. Confronto FULL/DELTA reale differito; C2b.2 PREP nuovo DES, acquisizione reale distinta. Nessuna promozione o attribuzione da parte del motore. DB-PROJECTION-01 in backlog: preservare schema, byte/digest, provenienza, coverage e autorizzazioni di proiezioni autorevoli, senza incorporare logica DES o botanica. Vedere [roadmap DataBrag](../PROJECTS/databrag/ROADMAP.md).
