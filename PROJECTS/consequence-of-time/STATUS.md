@@ -2,19 +2,19 @@
 project: "CONSEQUENCE OF TIME"
 phase: "CANDIDATE"
 work_state: "TO_PREPARE"
-next_owner: "MATTE"
+next_owner: "MATTE / ECHO"
 priority: "UNVERIFIED"
 effort: "UNVERIFIED"
-observed_at: "2026-11-20"
+observed_at: "2026-12-01"
 build_ref: "0.1.7 CANDIDATE"
-next_action: "COT-003 — Diritti stock Ableton/Max"
+next_action: "COT-003 — Preparare R0 audit stock e percorso originale"
 ---
 
 # Consequence of Time — Stato
 
-**Baseline documentale:** 20/11/2026 (checkpoint, non verifica live attuale). **Build:** 0.1.7 CANDIDATE. **Stato lavoro di riferimento:** TO_PREPARE.
+**Baseline documentale:** 01/12/2026 (decisione documentale, non nuova prova runtime). **Build:** 0.1.7 CANDIDATE. **Stato lavoro di riferimento:** TO_PREPARE.
 
-REV14 sigillata; HELP H4 PASS riferito, QA nativo circoscritto e smoke 4/4 riferito. Non rilasciata; diritti stock Ableton/Max non chiariti, redistribuzione bloccata.
+REV14 sigillata, rollback 0.1.6.9 preservato; HELP H4 PASS riferito, QA nativo circoscritto e smoke 4/4 riferito. Non rilasciata; diritti stock non chiariti, redistribuzione bloccata. Indipendenza implementativa approvata: mapper originale come percorso principale, R0 audit delle dipendenze effettive prima della specifica. Nessuna modifica o nuova verifica del device.
 
 [Prossimi passi](NEXT-STEPS.md) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md)
 

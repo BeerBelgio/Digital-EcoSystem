@@ -28,7 +28,7 @@ Catalogo online INDEX, installazione locale e uso offline; CHECK non cambia il r
 2. Frame ownership e lifecycle: clock reale, composizione, history per istanza, stop/seek/loop/resize, reset/clear e cold recall.
 3. Mapping e UI: automazione, Remote/Mod, identità stabile e recall con moduli reali; limiti espliciti.
 4. Performance: stessa metodologia su architetture compatibili, target/effettivo, pacing, memoria, cleanup Chromium, confronto con INDEX; laboratorio sintetico C0 non è benchmark del prodotto.
-5. Runtime, portabilità, diritti e HELP separati prima della distribuzione. Nessuna riscrittura o nuovo test autorizzati da questa roadmap. Il percorso winREC e la futura indipendenza dai componenti stock restano distinti.
+5. Runtime, portabilità, diritti e HELP separati prima della distribuzione. Nessuna riscrittura o nuovo test autorizzati da questa roadmap. Il percorso winREC resta distinto; indipendenza implementativa approvata, audit integrato in B0.
 
 ## Evoluzioni non immediate
 Il primo ecosistema supportato è INDEX, non una dipendenza identitaria permanente. Un solo Bridge M4L per il live, nessuna separazione LIVE/STUDIO. Solo dopo stabilizzazione, studiare standalone completo e controparti VST3/AU: nucleo riutilizzabile e adapter host, non tre implementazioni parallele né promessa multipiattaforma. Sketch e arcDrawer sono esplorazioni successive, non attività già autorizzate. Nessuna partnership o accesso al codice commerciale deducibile dalla collaborazione OpenMosh. Le analisi storiche 0.9.24/0.9.26 non qualificano automaticamente versioni upstream successive.
@@ -46,3 +46,7 @@ Confronto INDEX successivo: Global 980/980 e Serial 172/172 per ciascuno dei due
 ## Checkpoint INDEX 0.23.0
 
 Handoff dei contratti FX, inventario e classi accettate disponibile. B0 riconciliazione documentale chiusa, prova sul clone locale ancora richiesta; B1 separato. Feedback (history, Light), Melt (Moderate), Blur (tre pass, Heavy) sono casi candidati, non benchmark Bridge. Preservare provenienza MIT OpenMosh; diritti host e redistribuzione distinti.
+
+## Indipendenza implementativa — B0
+
+Integrare nel B0 read-only l’inventario delle risorse stock effettive, anche embedded/transitive, e proporre il percorso originale delle sole componenti interessate. Non ereditare il grafo COT. Preservare 1.3 Testing e i contratti di layer, preflight, parametri, mapping, CLEAR/EMPTY, recall e history. OpenMosh MIT con notices non è una derivazione stock Ableton; il riuso del compositor INDEX PolyForm NC richiede decisione distinta. B1 e ogni implementazione richiedono GO dopo B0; nessuna nuova matrice benchmark INDEX.

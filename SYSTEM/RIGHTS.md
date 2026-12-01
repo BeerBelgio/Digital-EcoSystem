@@ -27,14 +27,14 @@ Scelte di indirizzo owner approvate 30/11/2026. Il registro non sostituisce i te
 |---|---|---|
 | DES pubblico | CC BY-NC-SA 4.0 documenti originali; MIT script e test originali; brand escluso | Perimetro in [LICENSE](../LICENSE.md); edizione documentale distinta dal cutover |
 | DESp | Nessun grant pubblico | Privato, estensione documentale |
-| INDEX HTML | PolyForm NC 1.0.0 codice proprio; CC BY-NC 4.0 materiale originale; OpenMosh MIT per gli FX della candidata | Termini attuali confermati; verificare notice upstream sul merge |
+| INDEX HTML | PolyForm NC 1.0.0 codice proprio; CC BY-NC 4.0 materiale originale; OpenMosh MIT per i 38 FX della 0.23.0 FINAL | Termini e provenienza upstream preservati; compositor INDEX PolyForm NC distinto |
 | HUB / sonoDGTL | PolyForm NC + CC BY-NC | Termini attuali confermati |
 | DataBrag | PolyForm NC standard per codice, test, fixture fittizie, documentazione tecnica e manifest; brand/dati esclusi secondo NOTICE | LICENSE/NOTICE integrati #9; DB-PUB-001 verifica pubblicazione distinta |
 | DiGEST | PolyForm NC standard per software e documentazione tecnica, OUTPUT-TERMS distinti; brand, arte autonoma e dati privati esclusi secondo NOTICE | LICENSE/NOTICE/OUTPUT-TERMS integrati #7, applicabili alla versione espressamente pubblicata; A05 readiness |
 | B4~M4L | Diritti riservati, eccezioni terzi | Mantenere; consultabilità HELP non è licenza device |
 | Firme email | Diritti riservati, identità esclusa | Mantenere; esplicitare perimetro al ciclo utile |
-| Bridge | Proprietaria/EULA per prodotto; licenze dei terzi preservate | Distribuzione non autorizzata; BRIDGE-003 |
-| Consequence of Time | Proprietaria/EULA per prodotto; licenze dei terzi preservate | Distribuzione non autorizzata; COT-003 stock UNKNOWN |
+| Bridge | Proprietaria/EULA per prodotto; licenze dei terzi preservate | Distribuzione non autorizzata; BRIDGE-003, audit stock integrato in B0 |
+| Consequence of Time | Proprietaria/EULA per prodotto; licenze dei terzi preservate | Distribuzione non autorizzata; COT-003 audit R0 e percorso originale |
 | winREC / Window Recorder | Diritti riservati al checkpoint | Decisione distributiva futura |
 | Bench4B | Diritti riservati al checkpoint | Decisione distributiva futura |
 
@@ -58,4 +58,4 @@ Riferimenti canonici: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-
 
 Per Bridge e Consequence of Time il modello prevede uso personale e professionale, performance e installazioni a pagamento e commercializzazione delle opere realizzate con il prodotto, senza compensi ulteriori sugli output. La redistribuzione del prodotto proprietario e la sua rivendita non sono autorizzate salvo accordi o diritti inderogabili; le licenze dei componenti terzi rimangono valide. Testo EULA, compatibilità, inventario del payload e autorizzazioni ancora da verificare prima della release. Non è un contratto già applicabile.
 
-Principio di indipendenza: privilegiare implementazioni originali e API pubbliche documentate quando componenti stock non hanno diritti di distribuzione verificabili. L'indipendenza riguarda il codice incorporato, non l'eliminazione della dipendenza dal runtime Max for Live per i device destinati a tale ambiente. Nessuna sostituzione o nuova release autorizzata da questa scelta.
+Principio di indipendenza (decisione owner 01/12/2026): la sostituzione originale delle derivazioni stock problematiche è il percorso principale, non un fallback subordinato a una risposta del titolare. Applicare la [M4L Foundation](../FOUNDATION/M4L/M4L-FOUNDATION.md). L'indipendenza riguarda le risorse incorporate, non l'eliminazione del runtime Live/Max. I titoli d'uso e redistribuzione delle build storiche restano da qualificare; nessun nuovo grant, modifica delle licenze, sostituzione o release autorizzata da questa scelta.
