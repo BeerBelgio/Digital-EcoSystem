@@ -67,5 +67,5 @@ Ricostruzione del nucleo DES pubblico: Foundation e governance comuni, diari con
 
 ## Edizione documentale 0.4.3
 
-- 01/12/2026 — DataBrag C1/C2a e INDEX C2b.1 FULL accettati nel perimetro candidato. DiGEST G1/G2a e R0–R4c accettati nei perimetri privati, R4b1 persistenza sperimentale offline PASS; R4b2 successivo. Architettura di consegna e responsabilità riallineate.
+- 01/12/2026 — DataBrag C1/C2a, INDEX C2b.1 FULL e nuovo DES C2b.2 FULL accettati nel perimetro candidato; C2c Shadow PREP offline proposto / HOLD. DiGEST G1/G2a e R0–R4c accettati nei perimetri privati, R4b1 OWNER ACCEPTED; R4b2 64/64 offline e restart PASS, Intel BLOCKED_DEPENDENCY, M5 preflight PENDING con trasferimento autorizzato; portabilità CairoSVG/Cairo prima del consolidamento. Nessun intake reale, nuovo credito o cutover. Architettura di consegna e responsabilità riallineate.
 - Governance 0.4.1 e Attribution Policy 1.0 invariate; nessun nuovo censimento, promozione, acquisizione, adozione, intake o cutover. Evidenze private escluse.

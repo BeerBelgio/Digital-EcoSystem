@@ -4,8 +4,8 @@
 |---|---|
 | INDEX | 0.23.0 FINAL e Benchmark 0.4.0 FINAL, #16–#20 integrate; handoff Bridge; CF-001 separato |
 | Bridge | 1.3 Testing sigillata; B0 ricognizione documentale, audit stock integrato e verifica locale prima di B1; FX v2, multipass/history e diritti separati |
-| DataBrag | 0.8.0 CANDIDATE PUBLIC; B06-C1/C2a accettati, C2b.1 INDEX FULL ACCEPTED; C2b.2 PREP nuovo DES; Shadow HOLD |
-| [DiGEST](../PROJECTS/digest/STATUS.md) | 0.14.0 main, pre-release 0.13.0; G1/G2a e R0–R4c accettati privatamente, R4b1 offline PASS; R4b2 e intake reale separati |
+| DataBrag | 0.8.0 CANDIDATE PUBLIC; B06-C1/C2a accettati, C2b.1 INDEX FULL ACCEPTED; C2b.2 nuovo DES FULL ACCEPTED candidato; C2c Shadow PREP offline proposto / HOLD |
+| [DiGEST](../PROJECTS/digest/STATUS.md) | 0.14.0 main, pre-release 0.13.0; G1/G2a e R0–R4c accettati privatamente, R4b1 OWNER ACCEPTED; R4b2 64/64 offline e restart PASS, Intel BLOCKED_DEPENDENCY, M5 preflight PENDING; intake reale separato |
 | DES storico | Recovery #119 chiuso, pubblicazione paused, checkpoint congelato; Actions disabilitate per decisione owner; R10 cumulativa superata, R1a differita |
 | DES/DESp | Release DES 0.4.0; consolidamento documentale 0.4.3; AG-04 prima adozione privata accettata; cutover produttivo HOLD |
 | Licenze / pipeline | Studio 05, AG-01/02/03 CLOSED/PASS; Policy 1.0 attiva; [AG-04 continuità](../RESEARCH/CONTINUITY-CUTOFF.md) ACCEPTED_PRIVATE nel perimetro approvato; revisione Foundation 0.4.1 (efficace dopo merge owner), Attribution Policy 1.0 invariata |
@@ -33,7 +33,7 @@ Ricognizione trasversale: nove repository esaminate, 951 file versionati e 76 gr
 
 ## Convergenza verso il Garden
 
-Primo obiettivo LIVE assistito: DataBrag acquisizione autorizzata, DES adapter e proiezione privata, consegna sigillata interoperabile via DataBrag/contratto concordato, DiGEST Inspector e Shadow reale con continuità botanica. INDEX #16 verificata e acquisita, non ancora adottata; replay n9 e segnale collaborativo simulato accettati. R4c U + L4 + L3 Centric e R4b1 sono laboratori separati, non prerequisiti obbligatori del primo Shadow. R4b2 e integrazione UI/lifecycle nel percorso artistico. Preservare mapping e memoria, distinguere progetti censiti e nuclei. Dopo Shadow, accettazione visiva, last-good, rollback e pubblicazione manuale autorizzata; automazione solo dopo gate distinto. Nessun nuovo orchestratore, writer pubblico o riattivazione DESp.
+Primo obiettivo LIVE assistito: DataBrag acquisizione autorizzata, DES adapter e proiezione privata, consegna sigillata interoperabile via DataBrag/contratto concordato, DiGEST Inspector e Shadow reale con continuità botanica. INDEX #16 verificata e acquisita, non ancora adottata; replay n9 e segnale collaborativo simulato accettati. R4c U + L4 + L3 Centric, R4b1 e R4b2 sono laboratori separati, non prerequisiti obbligatori del primo Shadow. R4b2 offline qualificato, M5 e portabilità CairoSVG/Cairo aperti prima del consolidamento artistico; R5 UI/lifecycle PENDING. C2c Shadow PREP offline proposto dopo FULL nuovo DES, richiede GO separato e riconciliazione delle quattro sorgenti con ricevute e checkpoint owner corrente; nessuna nuova acquisizione o consegna implicita. Preservare mapping e memoria, distinguere progetti censiti e nuclei. Dopo Shadow, accettazione visiva, last-good, rollback e pubblicazione manuale autorizzata; automazione solo dopo gate distinto. Nessun nuovo orchestratore, writer pubblico o riattivazione DESp.
 
 ## Prossimo ciclo M4L
 

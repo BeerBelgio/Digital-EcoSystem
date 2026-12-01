@@ -3,7 +3,7 @@
 Cronologia consolidata; non costituisce nuove release o eventi attribuiti.
 
 ## 2026-12-01
-- G1/G2a e R0–R4c OWNER ACCEPTED nei rispettivi scope privati; replay storico n9 e variegature simulate qualificati. R4b1 27/27 offline PASS riferito, producer fixture-backed; R4b2 e integrazione applicativa successive. Nessuna release 0.15.0, intake reale o cutover.
+- G1/G2a e R0–R4c OWNER ACCEPTED nei rispettivi scope privati; replay storico n9 e variegature simulate qualificati. R4b1 OWNER ACCEPTED (27/27 offline, Intel OK riferito). R4b2 64/64 offline e restart PASS, Intel BLOCKED_DEPENDENCY non funzionale; M5 preflight PENDING, trasferimento autorizzato. CairoSVG/Cairo sperimentali; portabilità e R5 ancora aperti. Nessuna release 0.15.0, intake reale o cutover.
 - [#15](https://github.com/BeerBelgio/DiGEST/pull/15) integrata: 0.14.0 applicativa locale, F0–F4 accettate. G Inspector in sviluppo offline; verifica nativa/browser e ingresso DES reale separati.
 - Prima [pre-release sorgente 0.13.0](https://github.com/BeerBelgio/DiGEST/releases/tag/0.13.0) pubblicata, tag verificato su `fc0e45235d8266ff6e15d93ce3da4d5e43c68db1`. Fase STAGING / PARTIAL invariata; nessun asset aggiuntivo, promozione FINAL o cutover.
 - Direzione artistica owner: recuperare WildFlowers come renderer sperimentale separato; nessun cambiamento della baseline pubblicata.

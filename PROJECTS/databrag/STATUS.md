@@ -7,7 +7,7 @@ priority: "UNVERIFIED"
 effort: "UNVERIFIED"
 observed_at: "2026-12-01"
 build_ref: "0.8.0 CANDIDATE"
-next_action: "DATABRAG-001 — Preparare C2b.2 FULL nuovo DES"
+next_action: "DATABRAG-001 — Preparare C2c Shadow offline"
 ---
 
 # DataBrag — Stato
@@ -16,7 +16,7 @@ next_action: "DATABRAG-001 — Preparare C2b.2 FULL nuovo DES"
 
 [Main 0.8.0](https://github.com/BeerBelgio/DataBrag/tree/9799d02ec6276dd34dcdd7a44f1ef11f57ac3d2f), [PR #13](https://github.com/BeerBelgio/DataBrag/pull/13) integrata. Visibilità e main verificati il 01/12. [Pre-release sorgente 0.8.0](https://github.com/BeerBelgio/DataBrag/releases/tag/0.8.0) pubblicata il 01/12/2026; tag verificato sul commit del main indicato sopra, nessun asset aggiuntivo. Fase CANDIDATE invariata. Motore source-available; dati reali, credenziali, journal e archivi privati fuori da Git. Nessun secondo repository tecnico. Verifica anonima indipendente della distribuzione ancora da completare.
 
-237 regressioni per ciascuno di quattro runtime Linux/Intel/M5 nello staging accettato; 237/237 Linux sul consolidamento finale. Compatibilità reader 0.6.0–0.8.0, writer 0.8.0; Archive e Chronicle/Consumer 0.2 invariati. Evidenze B03–B05 accettate nei rispettivi perimetri sulla 0.7.1. B06-A/B chiuse, C0 completato, C1 ACCEPTED_PRIVATE, C2a PREP/BUILD accettati: tre baseline native candidate distinte. C2b.1 INDEX FULL ACCEPTED, T1 preserva T0 e include prima acquisizione PR; binding #16 e release 0.23.0 verificati secondo il dossier accettato. FULL/DELTA reale differito per decisione owner; nessun credito o promozione. C2b.2 PREP nuovo DES, acquisizione reale con GO separato. HUB/B4~M4L mantengono coverage precedente; DESp congelato. C2c Shadow, D cutover e import DiGEST HOLD. Evidenze native custodite in privato.
+237 regressioni per ciascuno di quattro runtime Linux/Intel/M5 nello staging accettato; 237/237 Linux sul consolidamento finale. Compatibilità reader 0.6.0–0.8.0, writer 0.8.0; Archive e Chronicle/Consumer 0.2 invariati. Evidenze B03–B05 accettate nei rispettivi perimetri sulla 0.7.1. B06-A/B chiuse, C0 completato, C1 ACCEPTED_PRIVATE, C2a PREP/BUILD accettati: tre baseline native candidate distinte. C2b.1 INDEX FULL ACCEPTED, T1 preserva T0 e include prima acquisizione PR; binding #16 e release 0.23.0 verificati secondo il dossier accettato. FULL/DELTA reale differito per decisione owner; nessun credito o promozione. C2b.2 nuovo DES FULL ACCEPTED nel perimetro candidato: secondo tentativo accettato, core invariato, replay offline e restore attestati. Pin e cutoff storici preservati; la successiva evoluzione del main è un delta distinto. Coverage repository/commit/release/PR osservata, run e branch NOT_ACQUIRED, identità tag non verificata; acquisizione non atomica. HUB/B4~M4L mantengono coverage precedente; DESp congelato. C2c Shadow PREP offline proposto, HOLD fino a GO separato; nessun credito, promozione, import DiGEST o cutover. Evidenze native custodite in privato.
 
 [Prossimi passi](NEXT-STEPS.md) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md)
 
