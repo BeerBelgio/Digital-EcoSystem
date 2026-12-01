@@ -17,3 +17,7 @@ La Policy 2.3 attiva nel DES storico non viene automaticamente attivata sul nuov
 
 ## Dettaglio delle evidenze storiche e vincolo di attivazione
 C2a: 42 eventi nel perimetro INDEX (33 branch commits, 4 merge owner firmati, 4 deploy riusciti, 1 release); zero extra/missing e zero attribuzioni automatiche. C2b: 9 casi A, 7 B funzionali e un gap temporale riprodotto; Git/GPG locali, nessun gate live. C2c: 21 casi funzionali (1 valid, 20 rejection) e un controllo dell'ipotesi server trusted. La ricognizione read-only trovava nove commenti con timestamp uguale: non prova la semantica edit/delete o la precedenza stretta; assenza trigger issues/issue_comment nei 13 workflow era una previsione statica di nessuna nuova Action, non misura di consumo. B2 rimane alternativa studiata, non receipt produttiva. C3 storica separata, niente prove retroattive inventate. Il nuovo gate candidato non sostituisce queste conclusioni né richiede il cutover dei motori per la pubblicazione documentale.
+
+## AG-01 — candidata locale
+
+[Contratto e verificatore candidato](../SYSTEM/ATTRIBUTION/README.md): schema minimale, ID numerico, manifest numerato, diff Git e SHA-256, nessuna prova fidata o attivazione. AG-02 hosted, AG-03 normativa e AG-04 cutoff/adozione restano separati.
