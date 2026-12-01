@@ -2,6 +2,9 @@
 
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
 
+## 2026-12-01
+- Prima [pre-release sorgente 0.8.0](https://github.com/BeerBelgio/DataBrag/releases/tag/0.8.0) pubblicata, tag verificato su `9799d02ec6276dd34dcdd7a44f1ef11f57ac3d2f`. Fase CANDIDATE invariata; nessun asset aggiuntivo, promozione FINAL o cutover.
+
 ## 2026-11-30
 - [#13](https://github.com/BeerBelgio/DataBrag/pull/13) integrata: 0.8.0 CANDIDATE pubblica, 237 regressioni per quattro runtime nello staging accettato, compatibilità archivi preservata. B06 audit, confronto sintetico, scope, replay e preparazione live R1 accettati (62/62 Linux e M5). Pilot INDEX reale ancora NOT_RUN; Shadow e cutover HOLD.
 - 0.7.1: cambio visibilità PUBLIC; B03 equivalenza reale osservata FULL/DELTA su DataBrag, B04 persistenza e B05 restore/consumer accettati nei rispettivi perimetri. PR #10–#12 consolidano le evidenze documentali; nessuna promozione della baseline candidata o migrazione. Repo tecnica unica; runtime privato fuori da Git.

@@ -19,3 +19,9 @@ Ricostruzione del nucleo DES pubblico: Foundation e governance comuni, diari con
 - 30/11/2026 — Aggiornamento documentale pre-pubblicazione 0.3.0: DataBrag 0.8.0 PUBLIC/CANDIDATE e ricerca B06 fino al live-prep; DiGEST 0.13.0 PUBLIC/STAGING/PARTIAL, D/E chiuse e F non avviata; INDEX Benchmark 0.4.0 candidato, dataset comparativo accettato e raccolta comunitaria cancellata. Nessun cambio normativo, nuovo progetto censito, nuova attività attribuita, release prodotto o cutover.
 
 - 30/11/2026 — Decisione owner: DiGEST promosso a decimo progetto ufficiale, diari operativi e azione F0 censiti, ricerca storica conservata. Nessuna attribuzione produttiva, release o cutover da questa decisione documentale.
+
+## Edizione documentale 0.3.1
+
+- 01/12/2026 — [DES 0.3.0](https://github.com/BeerBelgio/Digital-EcoSystem/releases/tag/0.3.0) pubblicato: nuovo nucleo documentale pubblico con storia Git indipendente, dieci progetti e otto attività aperte. Migrazione dei riferimenti operativi storici completata sul M5; DESp privato e Actions disabilitate.
+- 01/12/2026 — Prime pre-release sorgente: [DataBrag 0.8.0](https://github.com/BeerBelgio/DataBrag/releases/tag/0.8.0) CANDIDATE e [DiGEST 0.13.0](https://github.com/BeerBelgio/DiGEST/releases/tag/0.13.0) STAGING/PARTIAL. Tag e commit verificati; nessun asset aggiuntivo. INDEX resta alla 0.22.1 in attesa della revisione UI.
+- Consolidamento documentale, non bump normativo: nessuna nuova acquisizione, attribuzione, promozione FINAL, pubblicazione Garden o cutover. CI documentale e gate di attribuzione del nuovo DES non ancora attivi; recovery storico e R10 restano separati.
