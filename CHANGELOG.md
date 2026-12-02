@@ -64,3 +64,7 @@ Ricostruzione del nucleo DES pubblico: Foundation e governance comuni, diari con
 
 - 01/12/2026 — Decisione owner di indipendenza implementativa M4L: sostituzione originale delle derivazioni stock problematiche, host Live/Max e dipendenze terze compatibili preservati. Foundation, Registry e Rights allineati; COT-003 R0 e Bridge B0 da preparare al ciclo autorizzato.
 - Revisione normativa circoscritta efficace dopo merge owner verificato; Attribution Policy 1.0, licenze, baseline, ID delle attività e sorgenti invariati. Nessuna modifica device, nuovo test nativo, distribuzione, acquisizione o cutover.
+
+## Research — Semantic Flow
+
+- 02/12/2026 — Apertura della linea interna Semantic Flow, studio SF-A0 e LAB 0.1–0.3 accettati nei rispettivi perimetri funzionali; LAB 0.4 / SF-A3 candidato, estrazione pubblica nativa e owner test pendenti. Decisioni di navigazione, backlog UI/UX, licenza futura PolyForm Noncommercial 1.0.0 e prerequisiti SF-A4 consolidati in [Research](RESEARCH/SEMANTIC-FLOW.md). Nessun nuovo progetto o attività censita, grant retroattivo, bump normativo, frontend, modifica al validatore o workflow, release o pubblicazione.

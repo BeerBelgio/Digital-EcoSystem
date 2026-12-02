@@ -28,6 +28,10 @@ The following nine original Python files are licensed under the [MIT License](LI
 
 The MIT grant covers these infrastructure and regression-test files, not the Markdown documentation licensed separately above, the brand, any independent product or private tooling. Preserve the copyright and permission notice in copies or substantial portions of the MIT-covered software.
 
+## Future Semantic Flow software — intended scope
+
+Owner decision of 2 December 2026: original Semantic Flow software is intended for PolyForm Noncommercial 1.0.0, subject to exact file-level scope and notices before integration and distribution. See [Semantic Flow research](RESEARCH/SEMANTIC-FLOW.md). This records a future licensing direction, not a grant for software not yet integrated or a distribution authorization. The existing named MIT infrastructure files, including the reused parser, retain their original license and notices; original DES research documentation remains CC BY-NC-SA 4.0 as above. Upstream components and brand rights remain separate. No retroactive relicensing.
+
 ## Exclusions and independent projects
 
 `assets/brand/` wordmarks and distinctive identity are reserved, except to the extent otherwise expressly authorized. No trademark license or endorsement is implied. Third-party excerpts, assets and components remain subject to their own terms; no rights are granted for DESp, data or independent products by this document. The license text itself is not a restriction on ideas, facts or legally permitted exceptions. Nothing revokes rights granted elsewhere. See [NOTICE](NOTICE.md) and [Rights & Licensing](SYSTEM/RIGHTS.md).

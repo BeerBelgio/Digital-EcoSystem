@@ -2,6 +2,8 @@
 
 Owner ed Echo classificano e aggiornano le fonti; Codex esegue mandati delimitati. DES pubblico nuovo, con storico pulito, è centro di governance, Foundation, documentazione e flussi condivisibili. DESp è l'estensione privata versionata dell'attuale repository: solo informazioni utili non pubblicabili, niente seconda governance, Control Room o Actions per default. Accesso degli agenti solo autorizzato. DataBrag e DiGEST sono software indipendenti, non sottocartelle o dipendenze obbligatorie.
 
+[Semantic Flow](../RESEARCH/SEMANTIC-FLOW.md) è una linea di ricerca interna al DES pubblico: fonti documentali autorevoli → Semantic Index derivato e ricostruibile → frontend consultivo. Identità, relazioni e provenienza indipendenti dalla geografia grafica. Nessuna seconda governance, nuova repository o dipendenza obbligatoria dai motori; nessun accesso DESp. Integrazione applicativa e deployment da autorizzare separatamente dopo la qualificazione del candidato SF-A3.
+
 ```mermaid
 flowchart TD
   O[Owner ed Echo] --> C[Classificazione e review]

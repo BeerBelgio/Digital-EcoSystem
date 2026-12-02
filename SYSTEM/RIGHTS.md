@@ -19,6 +19,8 @@ NC non significa semplicemente uso in privato: la finalità commerciale conta an
 
 Perimetro MIT: i cinque script e i quattro test Python originali elencati in [LICENSE](../LICENSE.md). La documentazione originale, inclusi i changelog autorizzati, segue CC BY-NC-SA 4.0; citazioni, estratti, risorse di terzi e asset esclusi conservano le condizioni applicabili. Nessun grant per codice di prodotto, probe riservati, dati o artefatti esterni.
 
+Decisione owner 02/12/2026: per il futuro software originale [Semantic Flow](../RESEARCH/SEMANTIC-FLOW.md), linea interna al DES e non progetto indipendente, PolyForm Noncommercial 1.0.0. Formalizzare perimetro esatto dei nuovi file e notice prima dell'integrazione/distribuzione; nessuna estensione automatica MIT a frontend o nuovo adapter. Il parser riutilizzato conserva MIT, la documentazione DES originale CC BY-NC-SA 4.0, dipendenze upstream e brand diritti distinti. Registrazione di indirizzo futuro, non nuovo grant o revoca di licenze esistenti. Raccordo con [LICENSE](../LICENSE.md) e [NOTICE](../NOTICE.md).
+
 ## Registro licensing dell’ecosistema
 
 Scelte di indirizzo owner approvate 30/11/2026. Il registro non sostituisce i termini delle singole distribuzioni. Le licenze dei prodotti non ancora distribuiti rimangono proposte; rivalutare sull’esatto artefatto prima della rispettiva pubblicazione.
