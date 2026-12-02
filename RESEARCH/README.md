@@ -8,5 +8,7 @@ Uno studio concluso conserva risultati, limiti, decisioni e riferimenti probator
 - [Generative systems](GENERATIVE-SYSTEMS.md): continuità artistica e checkpoint di ricerca di [DiGEST](../PROJECTS/digest/STATUS.md).
 - [Quality & distribution](QUALITY-AND-DISTRIBUTION.md): gate, auditor e metodi.
 - [Creative data](CREATIVE-DATA.md): sorgenti future e installazioni.
+- [Semantic Flow](SEMANTIC-FLOW.md): portale semantico interno al DES, SF-A3 chiuso nel perimetro sperimentale; SF-A4 contratto refresh verificato sul pin originale, candidata locale.
+
 
 Dossier probatori e riferimenti originali restano disponibili per review autorizzata; non vengono ricopiati nel DES pubblico.
