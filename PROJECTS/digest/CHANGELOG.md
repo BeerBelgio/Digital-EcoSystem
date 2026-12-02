@@ -2,6 +2,10 @@
 
 Cronologia consolidata; non costituisce nuove release o eventi attribuiti.
 
+## 2026-12-02
+- R0–R6, G3a LAB e G3b-PREP accettati; integrazione applicativa progettata, attende consegna autorizzata.
+- R5 e R6 accettati nei perimetri lifecycle ed export; G3a LAB 40/40 offline, G3b-PREP 52/52 offline e 53/53 Intel, font qualificati. Espansione e mixed export sintetici, memoria precedente preservata. Nessuna migrazione reale, nuova release o cutover; UI/UX dopo LIVE.
+
 ## 2026-12-01
 - G1/G2a e R0–R4c OWNER ACCEPTED nei rispettivi scope privati; replay storico n9 e variegature simulate qualificati. R4b1 OWNER ACCEPTED (27/27 offline, Intel OK riferito). R4b2 64/64 offline e restart PASS, Intel BLOCKED_DEPENDENCY non funzionale; M5 preflight PENDING, trasferimento autorizzato. CairoSVG/Cairo sperimentali; portabilità e R5 ancora aperti. Nessuna release 0.15.0, intake reale o cutover.
 - [#15](https://github.com/BeerBelgio/DiGEST/pull/15) integrata: 0.14.0 applicativa locale, F0–F4 accettate. G Inspector in sviluppo offline; verifica nativa/browser e ingresso DES reale separati.

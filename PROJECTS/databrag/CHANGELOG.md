@@ -2,6 +2,10 @@
 
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
 
+## 2026-12-02
+- Owner Shadow offline a delta zero qualificato e candidato accettato; consegna minima a DiGEST da preparare.
+- C0 1.0 autorizzato prospetticamente il 01/12; R5A e B1 chiusura tecnica e autorità accettate. B2 preserva AG-04, cutoff, coverage e review, senza promozione o nuova attribuzione. Ricognizione lineage conclusa: relazioni dichiarate e unknown conservati, arricchimento differito. Core/Chronicle invariati; trasferimento, intake e cutover separati.
+
 ## 2026-12-01
 - C0/C1 e C2a PREP/BUILD accettati; C2b.1 INDEX FULL ACCEPTED come candidata tecnica, binding collaborazione e release verificati. C2b.2 nuovo DES FULL ACCEPTED nel perimetro candidato; replay/restore attestati, core 0.8.0 invariato. C2c Shadow PREP offline proposto, non autorizzato; confronto FULL/DELTA INDEX differito. Nessuna promozione o credito.
 - B06-B confronto reale delle quattro sorgenti storiche accettato nello scope comparativo; DataBrag 0.8.0 CANDIDATE invariata. C0 contratto Shadow da concordare con DES, senza ripetere AG-04 o promuovere i dati.
