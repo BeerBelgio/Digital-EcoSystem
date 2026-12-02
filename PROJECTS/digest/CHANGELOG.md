@@ -3,7 +3,8 @@
 Cronologia consolidata; non costituisce nuove release o eventi attribuiti.
 
 ## 2026-12-02
-- R0–R6, G3a LAB e G3b-PREP accettati; integrazione applicativa progettata, attende consegna autorizzata.
+- G3a-Binding e G3b-APPLICATION OWNER ACCEPTED; preparazione G3b-Migration autorizzata.
+- Binding reale read-only deterministico sul M5, a pin fissi; non validatore generale. G3b-APPLICATION: seam locale e gruppi sintetici C1–C8 accettati (9 metodi unittest attestati), journal/CAS, backup/restore, recupero da fault I/O simulati e selezione da current. Ammissione/migrazione reale, HTTP/browser, renderer/font ed export reale non qualificati in questa tranche; contatori rappresentati storici, candidati separati. G3c/G4/G5 HOLD.
 - R5 e R6 accettati nei perimetri lifecycle ed export; G3a LAB 40/40 offline, G3b-PREP 52/52 offline e 53/53 Intel, font qualificati. Espansione e mixed export sintetici, memoria precedente preservata. Nessuna migrazione reale, nuova release o cutover; UI/UX dopo LIVE.
 
 ## 2026-12-01
@@ -22,4 +23,4 @@ Cronologia consolidata; non costituisce nuove release o eventi attribuiti.
 - [#8](https://github.com/BeerBelgio/DiGEST/pull/8): 0.7.0, Genesis Origin.
 - [#7](https://github.com/BeerBelgio/DiGEST/pull/7): 0.6.0, Public Readiness, diritti software/output/font distinti. Pubblicazione della repository distinta dalla release e dal cutover.
 
-Nessuna release FINAL o LIVE; nessuna integrazione di dati reali. DiGEST censito come progetto autonomo con decisione owner del 30/11; l’attività F0 è una nuova scheda di lavoro, non un evento di crescita o credito storico.
+Nessuna release FINAL o Garden LIVE; nessun intake produttivo o integrazione applicativa completa dei dati reali. DiGEST censito come progetto autonomo con decisione owner del 30/11; l’attività F0 è una nuova scheda di lavoro, non un evento di crescita o credito storico.

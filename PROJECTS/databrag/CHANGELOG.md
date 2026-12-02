@@ -3,7 +3,8 @@
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
 
 ## 2026-12-02
-- Owner Shadow offline a delta zero qualificato e candidato accettato; consegna minima a DiGEST da preparare.
+- DELIVERY PREP OWNER ACCEPTED e trasferimento locale verificato; DataBrag preserva il candidato B2.
+- G3a-Binding reale read-only accettato sul M5; G3b-APPLICATION accettato nel perimetro locale sintetico. Nessuna nuova acquisizione o promozione; B06-D HOLD.
 - C0 1.0 autorizzato prospetticamente il 01/12; R5A e B1 chiusura tecnica e autorità accettate. B2 preserva AG-04, cutoff, coverage e review, senza promozione o nuova attribuzione. Ricognizione lineage conclusa: relazioni dichiarate e unknown conservati, arricchimento differito. Core/Chronicle invariati; trasferimento, intake e cutover separati.
 
 ## 2026-12-01
