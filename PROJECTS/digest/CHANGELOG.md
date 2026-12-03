@@ -2,6 +2,10 @@
 
 Cronologia consolidata; non costituisce nuove release o eventi attribuiti.
 
+## 2026-12-03
+- G3b Confirmation REAL OWNER ACCEPTED; G3c PREPARATION ONLY autorizzata.
+- G3b-Migration PREPARATION, ACTIVATION e FIX01 OWNER ACCEPTED; migrazione R1b pending-only accettata. Confirmation PREPARATION e IMPLEMENTATION sintetica, launcher e P0 nativo accettati nei rispettivi perimetri. Il primo tentativo reale si è fermato; riconciliazione read-only ha confermato il pending integro. Corrigendum documentale e Authority Rebinding accettati con nuova qualificazione sintetica M5 e P0 nativo. Il successivo GO distinto ha completato Confirmation REAL, OWNER ACCEPTED: current revisione 1, snapshot storico preservato, candidati separati, nessuna applicazione numerica o nuovo credito. Entrambe le autorità consumate. G3c PREPARATION ONLY autorizzata: revisione counter-only, Real Shadow e accettazione visiva da definire in gate distinti. Esecuzione reale, G4 e G5 HOLD. Nessuna nuova acquisizione, crescita o pubblicazione.
+
 ## 2026-12-02
 - G3a-Binding e G3b-APPLICATION OWNER ACCEPTED; preparazione G3b-Migration autorizzata.
 - Binding reale read-only deterministico sul M5, a pin fissi; non validatore generale. G3b-APPLICATION: seam locale e gruppi sintetici C1–C8 accettati (9 metodi unittest attestati), journal/CAS, backup/restore, recupero da fault I/O simulati e selezione da current. Ammissione/migrazione reale, HTTP/browser, renderer/font ed export reale non qualificati in questa tranche; contatori rappresentati storici, candidati separati. G3c/G4/G5 HOLD.

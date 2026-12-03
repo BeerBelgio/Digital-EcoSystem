@@ -1,9 +1,9 @@
 # DiGEST — Prossimi passi
 
-## Azione immediata — DIGEST-001 / Preparare G3b-Migration e qualificare ammissione offline
+## Azione immediata — DIGEST-001 / Preparare G3c counter-only, Real Shadow e accettazione
 - **Owner:** MATTE / ECHO · **Stato:** TO_PREPARE · **Priorità:** UNVERIFIED.
 
-DIGEST-001 — G3a-Binding OWNER ACCEPTED per il piano reale read-only a pin fissi; G3b-APPLICATION OWNER ACCEPTED nel seam locale e prove sintetiche C1–C8. Preparare G3b-Migration: valutare kit locale offline, riusare i sorgenti qualificati, implementare ammissione esplicita e conversione della memoria storica R1b in nuovo work privato. Verificare autorità, preservazione n9, PID, ancore, geometria e SVG outlined storico, journal/receipt/CAS, backup/restore e rollback; tenere history, candidates e represented distinti. Non sostituire i guard reali con fixture o booleani. Qualificare solo il delta sintetico, STOP alla review prima di qualsiasi esecuzione reale. Migrazione reale richiede GO distinto; G3c revisione counter-only e Real Shadow, HTTP/browser, export reale, G4 e G5 separati. Nessun aggiornamento numerico, crescita, nuovo nucleo, attribuzione o cutover. Core, last-good, legacy e U + L4 + L3 Centric preservati; UI/UX dopo LIVE. Nessun nuovo sistema intermedio o nuova acquisizione DataBrag senza incompatibilità concreta.
+DIGEST-001 — G3b CLOSED / OWNER ACCEPTED, current rev1 e memoria storica preservati; candidati separati. Preparare G3c senza accesso al work reale: verificare sorgenti e lifecycle esatti, contratto counter-only sugli assoluti candidati, compatibilità fra revisione numerica e artefatto grafico, Real Shadow (layout, font, HTTP/browser, export) e accettazione visiva con rollback e last-good. Definire delta minimo, verifiche e autorità separate; STOP DES REVIEW prima di qualsiasi esecuzione reale. Nessuna crescita, nuovo PID, applicazione numerica o attribuzione da questo diario. Nessuna nuova acquisizione DataBrag salvo incompatibilità concreta; U + L4 + L3 Centric e legacy preservati, UI/UX dopo LIVE. G4/G5 HOLD.
 
 WildFlowers Legacy resta direzione artistica separata, non blocca il primo Shadow. Nessun import reale o pubblicazione da questo diario; accettazione visiva e rollback separati.
 

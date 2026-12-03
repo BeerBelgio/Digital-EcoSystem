@@ -41,7 +41,7 @@ Tutte le attività aperte, ordinate per priorità, progetto e ID. UNVERIFIED ind
 | UNVERIFIED | Da preparare | [BENCH-001](PROJECTS/benchmark-performance-tools/NEXT-STEPS.md) | [Benchmark & Performance Tools](PROJECTS/benchmark-performance-tools/STATUS.md) | MATTE / ECHO | UNVERIFIED | progettazione P2-C2 A/B guidata dentro Observer |
 | UNVERIFIED | Da preparare | [COT-003](PROJECTS/consequence-of-time/NEXT-STEPS.md) | [CONSEQUENCE OF TIME](PROJECTS/consequence-of-time/STATUS.md) | MATTE / ECHO | UNVERIFIED | Preparare R0 audit stock e percorso originale |
 | UNVERIFIED | Da preparare | [DATABRAG-001](PROJECTS/databrag/NEXT-STEPS.md) | [DataBrag](PROJECTS/databrag/STATUS.md) | ECHO | UNVERIFIED | Preservare consegna qualificata e attendere riscontri consumer |
-| UNVERIFIED | Da preparare | [DIGEST-001](PROJECTS/digest/NEXT-STEPS.md) | [DiGEST](PROJECTS/digest/STATUS.md) | MATTE / ECHO | UNVERIFIED | Preparare G3b-Migration e qualificare ammissione offline |
+| UNVERIFIED | Da preparare | [DIGEST-001](PROJECTS/digest/NEXT-STEPS.md) | [DiGEST](PROJECTS/digest/STATUS.md) | MATTE / ECHO | UNVERIFIED | Preparare G3c counter-only, Real Shadow e accettazione |
 
 ## 02 / PROJECT STATUS
 
@@ -64,8 +64,8 @@ Sintesi leggibile senza troncature; apri la scheda del progetto per build, evide
 
 Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordinati cronologicamente tra loro.
 
+- **2026-12-03 · [DiGEST](PROJECTS/digest/CHANGELOG.md)** — G3b Confirmation REAL OWNER ACCEPTED; G3c PREPARATION ONLY autorizzata.
 - **2026-12-02 · [DataBrag](PROJECTS/databrag/CHANGELOG.md)** — DELIVERY PREP OWNER ACCEPTED e trasferimento locale verificato; DataBrag preserva il candidato B2.
-- **2026-12-02 · [DiGEST](PROJECTS/digest/CHANGELOG.md)** — G3a-Binding e G3b-APPLICATION OWNER ACCEPTED; preparazione G3b-Migration autorizzata.
 - **2026-12-01 · [Bridge](PROJECTS/bridge/CHANGELOG.md)** — Indipendenza implementativa approvata; audit stock integrato nel futuro B0, BRIDGE-003 resta aperta. Nessuna modifica della…
 - **2026-12-01 · [CONSEQUENCE OF TIME](PROJECTS/consequence-of-time/CHANGELOG.md)** — Indipendenza implementativa approvata: mapper originale come percorso principale, COT-003 rimane aperta e R0 audit da prepar…
 - **2026-12-01 · [INDEX HTML](PROJECTS/index-html/CHANGELOG.md)** — [Release 0.23.0](https://github.com/BeerBelgio/index-html/releases/tag/0.23.0) FINAL, Benchmark 0.4.0 FINAL, PR #16–#20 inte…
@@ -79,11 +79,11 @@ Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordi
 
 build_ref valorizzato è un indicatore documentale esistente, non un conteggio di build verificate. La definizione di artefatto identificato resta da approvare.
 
-**Impronta fonti dashboard (SHA-256):** eaa68289cd03. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
+**Impronta fonti dashboard (SHA-256):** c7b5b89f6a44. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
 
 Cicli di feedback, tempo di sviluppo e token: **non misurati**. Nessun dato privato viene esportato su profili pubblici.
 
-> Dashboard derivata da PROJECTS/*/{STATUS,NEXT-STEPS,CHANGELOG}.md. Ultima data delle osservazioni: **2026-12-02**. Una data di osservazione non è una verifica runtime.
+> Dashboard derivata da PROJECTS/*/{STATUS,NEXT-STEPS,CHANGELOG}.md. Ultima data delle osservazioni: **2026-12-03**. Una data di osservazione non è una verifica runtime.
 
 <!-- DES:DASHBOARD:END -->
 
