@@ -21,7 +21,7 @@ Il DES coordina la conoscenza, gli standard e l'evoluzione dei progetti indipend
 - [Research](RESEARCH/README.md): conoscenza acquisita, studi aperti.
 - [Changelog](CHANGELOG.md): evoluzione del sistema.
 
-**Edizione documentale 0.4.2 · governance 0.4.1 (efficace dopo merge owner verificato).** [Release DES 0.4.0](https://github.com/BeerBelgio/Digital-EcoSystem/releases/tag/0.4.0) pubblicata il 01/12/2026; Attribution Policy 1.0 attiva e primo gate ordinario verificato. Continuità storica e prima adozione circoscritta accettate in privato; nessun trasferimento delle evidenze. La Control Room deriva dai diari dei progetti, non da una nuova acquisizione produttiva. DESp resta congelato e il Garden pubblico invariato. La transizione dei motori e la pubblicazione restano gate separati. La [M4L Foundation](FOUNDATION/M4L/M4L-FOUNDATION.md) recepisce la direzione di indipendenza implementativa approvata; nessuna modifica dei device o dei diritti implicita. Per le condizioni applicabili vedere [LICENSE](LICENSE.md) e [NOTICE](NOTICE.md).
+**Edizione documentale 0.4.3 · governance 0.4.1.** [Release DES 0.4.0](https://github.com/BeerBelgio/Digital-EcoSystem/releases/tag/0.4.0) pubblicata il 01/12/2026; Attribution Policy 1.0 attiva e primo gate ordinario verificato. Continuità storica e prima adozione circoscritta accettate in privato; nessun trasferimento delle evidenze. La Control Room deriva dai diari dei progetti, non da una nuova acquisizione produttiva. DESp resta congelato e il Garden pubblico invariato. La transizione dei motori e la pubblicazione restano gate separati. La [M4L Foundation](FOUNDATION/M4L/M4L-FOUNDATION.md) recepisce la direzione di indipendenza implementativa approvata; nessuna modifica dei device o dei diritti implicita. Per le condizioni applicabili vedere [LICENSE](LICENSE.md) e [NOTICE](NOTICE.md).
 
 
 <!-- DES:DASHBOARD:START -->
@@ -40,8 +40,8 @@ Tutte le attività aperte, ordinate per priorità, progetto e ID. UNVERIFIED ind
 | LOW | Da preparare | [WR-001](PROJECTS/window-recorder/NEXT-STEPS.md) | [Window Recorder](PROJECTS/window-recorder/STATUS.md) | MATTE | S | Definizione del prossimo mandato winREC |
 | UNVERIFIED | Da preparare | [BENCH-001](PROJECTS/benchmark-performance-tools/NEXT-STEPS.md) | [Benchmark & Performance Tools](PROJECTS/benchmark-performance-tools/STATUS.md) | MATTE / ECHO | UNVERIFIED | progettazione P2-C2 A/B guidata dentro Observer |
 | UNVERIFIED | Da preparare | [COT-003](PROJECTS/consequence-of-time/NEXT-STEPS.md) | [CONSEQUENCE OF TIME](PROJECTS/consequence-of-time/STATUS.md) | MATTE / ECHO | UNVERIFIED | Preparare R0 audit stock e percorso originale |
-| UNVERIFIED | Da preparare | [DATABRAG-001](PROJECTS/databrag/NEXT-STEPS.md) | [DataBrag](PROJECTS/databrag/STATUS.md) | ECHO | UNVERIFIED | Contratto B06-C0 Shadow e aggiornamento incrementale |
-| UNVERIFIED | Da preparare | [DIGEST-001](PROJECTS/digest/NEXT-STEPS.md) | [DiGEST](PROJECTS/digest/STATUS.md) | MATTE / ECHO | UNVERIFIED | Accettare Inspector e raccordare intake DES |
+| UNVERIFIED | Da preparare | [DATABRAG-001](PROJECTS/databrag/NEXT-STEPS.md) | [DataBrag](PROJECTS/databrag/STATUS.md) | ECHO | UNVERIFIED | Preservare consegna qualificata e attendere riscontri consumer |
+| UNVERIFIED | Da preparare | [DIGEST-001](PROJECTS/digest/NEXT-STEPS.md) | [DiGEST](PROJECTS/digest/STATUS.md) | MATTE / ECHO | UNVERIFIED | Preparare G3c counter-only, Real Shadow e accettazione |
 
 ## 02 / PROJECT STATUS
 
@@ -64,10 +64,10 @@ Sintesi leggibile senza troncature; apri la scheda del progetto per build, evide
 
 Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordinati cronologicamente tra loro.
 
+- **2026-12-03 · [DiGEST](PROJECTS/digest/CHANGELOG.md)** — G3b Confirmation REAL OWNER ACCEPTED; G3c PREPARATION ONLY autorizzata.
+- **2026-12-02 · [DataBrag](PROJECTS/databrag/CHANGELOG.md)** — DELIVERY PREP OWNER ACCEPTED e trasferimento locale verificato; DataBrag preserva il candidato B2.
 - **2026-12-01 · [Bridge](PROJECTS/bridge/CHANGELOG.md)** — Indipendenza implementativa approvata; audit stock integrato nel futuro B0, BRIDGE-003 resta aperta. Nessuna modifica della…
 - **2026-12-01 · [CONSEQUENCE OF TIME](PROJECTS/consequence-of-time/CHANGELOG.md)** — Indipendenza implementativa approvata: mapper originale come percorso principale, COT-003 rimane aperta e R0 audit da prepar…
-- **2026-12-01 · [DataBrag](PROJECTS/databrag/CHANGELOG.md)** — B06-B confronto reale delle quattro sorgenti storiche accettato nello scope comparativo; DataBrag 0.8.0 CANDIDATE invariata.…
-- **2026-12-01 · [DiGEST](PROJECTS/digest/CHANGELOG.md)** — [#15](https://github.com/BeerBelgio/DiGEST/pull/15) integrata: 0.14.0 applicativa locale, F0–F4 accettate. G Inspector in sv…
 - **2026-12-01 · [INDEX HTML](PROJECTS/index-html/CHANGELOG.md)** — [Release 0.23.0](https://github.com/BeerBelgio/index-html/releases/tag/0.23.0) FINAL, Benchmark 0.4.0 FINAL, PR #16–#20 inte…
 - **2026-11-24 · [Window Recorder](PROJECTS/window-recorder/CHANGELOG.md)** — G1-TIME-MARKERS-01 MARKERS_INCONCLUSIVE: WAV 4ch all-zero e RIFF incoerente; non prova timing. Prossimo gate cattura nota →…
 - **2026-11-22 · [Benchmark & Performance Tools](PROJECTS/benchmark-performance-tools/CHANGELOG.md)** — P2-C2: direzione UX A/B guidata in Observer approvata, implementazione non autorizzata.
@@ -79,11 +79,11 @@ Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordi
 
 build_ref valorizzato è un indicatore documentale esistente, non un conteggio di build verificate. La definizione di artefatto identificato resta da approvare.
 
-**Impronta fonti dashboard (SHA-256):** 8ccbbd1aebf7. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
+**Impronta fonti dashboard (SHA-256):** c7b5b89f6a44. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
 
 Cicli di feedback, tempo di sviluppo e token: **non misurati**. Nessun dato privato viene esportato su profili pubblici.
 
-> Dashboard derivata da PROJECTS/*/{STATUS,NEXT-STEPS,CHANGELOG}.md. Ultima data delle osservazioni: **2026-12-01**. Una data di osservazione non è una verifica runtime.
+> Dashboard derivata da PROJECTS/*/{STATUS,NEXT-STEPS,CHANGELOG}.md. Ultima data delle osservazioni: **2026-12-03**. Una data di osservazione non è una verifica runtime.
 
 <!-- DES:DASHBOARD:END -->
 

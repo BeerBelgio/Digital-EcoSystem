@@ -2,7 +2,17 @@
 
 Cronologia consolidata; non costituisce nuove release o eventi attribuiti.
 
+## 2026-12-03
+- G3b Confirmation REAL OWNER ACCEPTED; G3c PREPARATION ONLY autorizzata.
+- G3b-Migration PREPARATION, ACTIVATION e FIX01 OWNER ACCEPTED; migrazione R1b pending-only accettata. Confirmation PREPARATION e IMPLEMENTATION sintetica, launcher e P0 nativo accettati nei rispettivi perimetri. Il primo tentativo reale si è fermato; riconciliazione read-only ha confermato il pending integro. Corrigendum documentale e Authority Rebinding accettati con nuova qualificazione sintetica M5 e P0 nativo. Il successivo GO distinto ha completato Confirmation REAL, OWNER ACCEPTED: current revisione 1, snapshot storico preservato, candidati separati, nessuna applicazione numerica o nuovo credito. Entrambe le autorità consumate. G3c PREPARATION ONLY autorizzata: revisione counter-only, Real Shadow e accettazione visiva da definire in gate distinti. Esecuzione reale, G4 e G5 HOLD. Nessuna nuova acquisizione, crescita o pubblicazione.
+
+## 2026-12-02
+- G3a-Binding e G3b-APPLICATION OWNER ACCEPTED; preparazione G3b-Migration autorizzata.
+- Binding reale read-only deterministico sul M5, a pin fissi; non validatore generale. G3b-APPLICATION: seam locale e gruppi sintetici C1–C8 accettati (9 metodi unittest attestati), journal/CAS, backup/restore, recupero da fault I/O simulati e selezione da current. Ammissione/migrazione reale, HTTP/browser, renderer/font ed export reale non qualificati in questa tranche; contatori rappresentati storici, candidati separati. G3c/G4/G5 HOLD.
+- R5 e R6 accettati nei perimetri lifecycle ed export; G3a LAB 40/40 offline, G3b-PREP 52/52 offline e 53/53 Intel, font qualificati. Espansione e mixed export sintetici, memoria precedente preservata. Nessuna migrazione reale, nuova release o cutover; UI/UX dopo LIVE.
+
 ## 2026-12-01
+- G1/G2a e R0–R4c OWNER ACCEPTED nei rispettivi scope privati; replay storico n9 e variegature simulate qualificati. R4b1 OWNER ACCEPTED (27/27 offline, Intel OK riferito). R4b2 64/64 offline e restart PASS, Intel BLOCKED_DEPENDENCY non funzionale; M5 preflight PENDING, trasferimento autorizzato. CairoSVG/Cairo sperimentali; portabilità e R5 ancora aperti. Nessuna release 0.15.0, intake reale o cutover.
 - [#15](https://github.com/BeerBelgio/DiGEST/pull/15) integrata: 0.14.0 applicativa locale, F0–F4 accettate. G Inspector in sviluppo offline; verifica nativa/browser e ingresso DES reale separati.
 - Prima [pre-release sorgente 0.13.0](https://github.com/BeerBelgio/DiGEST/releases/tag/0.13.0) pubblicata, tag verificato su `fc0e45235d8266ff6e15d93ce3da4d5e43c68db1`. Fase STAGING / PARTIAL invariata; nessun asset aggiuntivo, promozione FINAL o cutover.
 - Direzione artistica owner: recuperare WildFlowers come renderer sperimentale separato; nessun cambiamento della baseline pubblicata.
@@ -17,4 +27,4 @@ Cronologia consolidata; non costituisce nuove release o eventi attribuiti.
 - [#8](https://github.com/BeerBelgio/DiGEST/pull/8): 0.7.0, Genesis Origin.
 - [#7](https://github.com/BeerBelgio/DiGEST/pull/7): 0.6.0, Public Readiness, diritti software/output/font distinti. Pubblicazione della repository distinta dalla release e dal cutover.
 
-Nessuna release FINAL o LIVE; nessuna integrazione di dati reali. DiGEST censito come progetto autonomo con decisione owner del 30/11; l’attività F0 è una nuova scheda di lavoro, non un evento di crescita o credito storico.
+Nessuna release FINAL o Garden LIVE; nessun intake produttivo o integrazione applicativa completa dei dati reali. DiGEST censito come progetto autonomo con decisione owner del 30/11; l’attività F0 è una nuova scheda di lavoro, non un evento di crescita o credito storico.
