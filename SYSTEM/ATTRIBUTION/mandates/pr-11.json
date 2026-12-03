@@ -5,9 +5,10 @@
   "mandate_ref": "DES-DIGEST-DATABRAG-20261201",
   "executor_role": "OWNER_DELEGATED",
   "executors": [
+    "Codex",
     "Echo"
   ],
-  "collaboration": "NONE_DECLARED",
+  "collaboration": "INTERNAL",
   "acceptance": "OWNER_AUTHENTICATED_MERGE",
   "scope": "EXACT_PR_HEAD"
 }
