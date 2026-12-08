@@ -2,6 +2,10 @@
 
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
 
+## 2026-12-08
+- FC08: primo snapshot produttivo pubblicato e accettato; sei contatori FROZEN, due FULL.
+- PR #14–#17 consolidate; writer sintetico, safety/audit e first-publication qualificati. Run 47537195814 attempt 1 SUCCESS, postcheck remoto esatto, cleanup secret confermato dall'owner. Private Rebinding A CLOSED. Cutoff 04/12/2026 preservato; nessun nuovo credito o acquisizione nel run produttivo. Counter Activation in studio; pre-release 0.9.0 proposta.
+
 ## 2026-12-02
 - DELIVERY PREP OWNER ACCEPTED e trasferimento locale verificato; DataBrag preserva il candidato B2.
 - G3a-Binding reale read-only accettato sul M5; G3b-APPLICATION accettato nel perimetro locale sintetico. Nessuna nuova acquisizione o promozione; B06-D HOLD.

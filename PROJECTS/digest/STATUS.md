@@ -5,12 +5,16 @@ work_state: "TO_PREPARE"
 next_owner: "MATTE / ECHO"
 priority: "UNVERIFIED"
 effort: "UNVERIFIED"
-observed_at: "2026-12-03"
-build_ref: "0.14.0 STAGING / PARTIAL"
-next_action: "DIGEST-001 — Preparare G3c counter-only, Real Shadow e accettazione"
+observed_at: "2026-12-08"
+build_ref: "FC08 main · 0.15.0 proposta"
+next_action: "DIGEST-001 — Preparare secondo ciclo produttivo e labor limae"
 ---
 
 # DiGEST — Stato
+
+**Stato corrente — 08/12/2026:** FC08 FIRST PROFILE PUBLICATION / DES FINAL LIVE ACCEPTED. [Main qualificato](https://github.com/BeerBelgio/DiGEST/tree/e4b87ebeb44c4325e2e84f1c7597ab92b36abe0a), PR #18–#20 integrate; consumer produttivo 18/18 hosted, due esecuzioni native effettive riferite nel dossier accettato. Validatore DataBrag al pin originale, ingresso produttivo indipendente dal binding privato, A Stateless / Centric / Portable, 10 nuclei; equivalenza REVIEW/SNAPSHOT limitata a footer e metadati. [Garden pubblico](https://github.com/BeerBelgio/BeerBelgio/commit/a5fdf5efb481cafb630a893384ae0e2f883727a7), SVG e ABOUT promossi con postcheck Git; visualizzazione e resa accettate dall'owner. Ultimo Garden storico preservato come rollback. Nessuna schedulazione, crescita oltre n12, B/C o nuova attribuzione. Prima edizione pubblica non equivale a FINAL del motore; ultima pre-release 0.13.0, 0.15.0 proposta non ancora rilasciata. Secondo ciclo dopo Counter Activation; labor limae separato.
+
+## Checkpoint storico precedente a FC08
 
 **Baseline documentale:** 03/12/2026. **Build:** 0.14.0 STAGING / PARTIAL, repository pubblica; non FINAL o Garden LIVE. **Stato lavoro:** TO_PREPARE.
 

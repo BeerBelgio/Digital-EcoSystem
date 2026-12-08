@@ -1,5 +1,11 @@
 # DiGEST — Roadmap
 
+## Direzione corrente — 08/12/2026
+
+FC08 FIRST LIVE DES ACCEPTED; Spatophillium Centric A Stateless, dieci nuclei e primo last-good pubblico. Proposta pre-release 0.15.0. Secondo ciclo dopo snapshot DataBrag successivo qualificato; preservare renderer e contratto, NOOP/stale/last-good. Labor limae separato; B/C, oltre n12 e automazione successivi e da qualificare. Nessuna nuova implementazione autorizzata dal diario.
+
+## Checkpoint storici precedenti a FC08
+
 F0–F4 chiuse nel perimetro applicativo locale. G1/G2a Inspector accettato su Intel/M5, validatori distinti per formato; G2c contratto studiato. Import reale solo dopo accettazione separata; preservare artefatti approvati senza rerender, memoria artistica distinta dai contatori, missing distinto da zero e retention consultiva. Preset fisso per opera; varianti ipotetiche isolate.
 
 DataBrag è sorgente opzionale; Chronicle 0.2 qualificato solo con fixture stateless. Dati reali, Chronicle stateful, fork ricorsivi/multi-archivio, editing o migrazione preset, writer LIVE, oracle XML/raster storico e cutover Garden restano separati. Integrazione INDEX differita fino a PUBLIC e LIVE; PUBLIC raggiunto, LIVE no. Nessuna promozione FINAL implicita.

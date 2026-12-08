@@ -5,12 +5,16 @@ work_state: "TO_PREPARE"
 next_owner: "ECHO"
 priority: "UNVERIFIED"
 effort: "UNVERIFIED"
-observed_at: "2026-12-02"
-build_ref: "0.8.0 CANDIDATE"
-next_action: "DATABRAG-001 — Preservare consegna qualificata e attendere riscontri consumer"
+observed_at: "2026-12-08"
+build_ref: "FC08 main · 0.9.0 proposta"
+next_action: "DATABRAG-001 — Studiare attivazione dei sei contatori FROZEN"
 ---
 
 # DataBrag — Stato
+
+**Stato corrente — 08/12/2026:** FC08 FIRST PRODUCTION SNAPSHOT DES ACCEPTED. [Main qualificato](https://github.com/BeerBelgio/DataBrag/tree/bd360b2517733285ff5518eb5f81b7a6034ef74f), PR #14–#17 integrate. Prima acquisizione informativa accettata con limiti storici NOT_RECORDED preservati; writer sintetico e safety/audit qualificati, adattatore first-publication 100/100 hosted. [Run 47537195814](https://github.com/BeerBelgio/DataBrag/actions/runs/47537195814) SUCCESS attempt 1 (plan, publish, postcheck); [snapshot pubblico immutabile](https://github.com/BeerBelgio/DataBrag/blob/9f47a9f9501ab21c8c95ffa9a47f66f31158ca64/snapshots/current.json) esatto, cutoff 04/12/2026, 6 BASELINE_ONLY/FROZEN e 2 FULL/QUALIFIED_SCOPE. Cleanup dei due secret temporanei confermato dall'owner; private rebinding A chiuso, launcher non attivato. Nessuna nuova acquisizione, credito o automazione implicita. Studio Counter Activation avviato dall'owner; aggiornamenti incrementali e automazione da qualificare. Pre-release 0.8.0 resta l'ultima pubblicata; 0.9.0 proposta per consolidare FC08, non ancora rilasciata. Fase CANDIDATE invariata.
+
+## Checkpoint storico precedente a FC08
 
 **Baseline documentale:** 02/12/2026. **Build:** 0.8.0 CANDIDATE, repository pubblica; non FINAL. **Stato lavoro:** TO_PREPARE.
 

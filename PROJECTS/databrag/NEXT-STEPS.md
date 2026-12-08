@@ -1,8 +1,8 @@
 # DataBrag — Prossimi passi
 
-## Azione immediata — DATABRAG-001 / Preservare consegna qualificata e attendere riscontri consumer
+## Azione immediata — DATABRAG-001 / Studiare attivazione dei sei contatori FROZEN
 - **Owner:** ECHO · **Stato:** TO_PREPARE · **Priorità:** UNVERIFIED.
 
-DATABRAG-001 — B1/B2, DELIVERY PREP A–E e trasferimento locale verificato conclusi nei perimetri accettati. G3a-Binding read-only OWNER ACCEPTED per candidato congelato; G3b-APPLICATION OWNER ACCEPTED nel seam locale sintetico. Conservare checkpoint AG-04, consegna esatta, lineage dichiarata e unknown. Nessuna nuova acquisizione o modifica producer per questo incremento; intervenire solo su incompatibilità concreta, drift o nuova autorità. Verifica anonima distribuzione aperta; DB-PROJECTION-01, FULL/DELTA reale INDEX e B06-D differiti/HOLD. Non stampare record privati, payload o credenziali neppure negli output intermedi.
+FC08 first publication CLOSED / DES ACCEPTED. Studio Counter Activation inviato dall'owner: inventario del codice già qualificato, sorgenti e incrementi recuperabili per Releases, Commits, Merges, Builds, Revisions e Test Sessions; definire baseline, cutoff, attribuzione, coverage, deduplica e prove necessarie. Preservare Projects/Activities, snapshot e last-good pubblico; nessun azzeramento o rimozione cosmetica delle F. Separare preparazione pre-release 0.9.0 dal futuro delta applicativo. Secondo ciclo e automazione dopo accettazione dello studio e GO distinti. Private Rebinding A chiuso; B06-D e studi storici non riaperti implicitamente.
 
-Non costituisce GO esecutivo. Verificare lo stato corrente e le autorizzazioni prima di agire. I limiti dei pilot precedenti non autorizzano nuovi tentativi: applicare il contratto del gate specifico, con budget, watchdog, riserva e fail-closed. Nessun token o dati runtime in Git.
+Non costituisce GO esecutivo. Nessuna nuova acquisizione, scrittura produttiva, credito o secret da questo diario. Preservare policy e limiti storici.

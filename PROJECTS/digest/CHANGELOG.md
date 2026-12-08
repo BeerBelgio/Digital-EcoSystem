@@ -2,6 +2,10 @@
 
 Cronologia consolidata; non costituisce nuove release o eventi attribuiti.
 
+## 2026-12-08
+- FC08: Spatophillium LIVE sul profilo BeerBelgio; primo ciclo produttivo e accettazione owner conclusi.
+- PR #18–#20 consolidate; Centric, Real Consumer e Production Consumer qualificati nei rispettivi perimetri. Due esecuzioni native HTTPS e prova di equivalenza attestate; Cairo M5 FAIL storico preservato, sips accettato. Pubblicazione SVG e ABOUT con readback, rollback e visualizzazione owner confermata. A Stateless, dieci nuclei; nessuna automazione o credito. Pre-release 0.15.0 proposta; labor limae dopo LIVE.
+
 ## 2026-12-03
 - G3b Confirmation REAL OWNER ACCEPTED; G3c PREPARATION ONLY autorizzata.
 - G3b-Migration PREPARATION, ACTIVATION e FIX01 OWNER ACCEPTED; migrazione R1b pending-only accettata. Confirmation PREPARATION e IMPLEMENTATION sintetica, launcher e P0 nativo accettati nei rispettivi perimetri. Il primo tentativo reale si è fermato; riconciliazione read-only ha confermato il pending integro. Corrigendum documentale e Authority Rebinding accettati con nuova qualificazione sintetica M5 e P0 nativo. Il successivo GO distinto ha completato Confirmation REAL, OWNER ACCEPTED: current revisione 1, snapshot storico preservato, candidati separati, nessuna applicazione numerica o nuovo credito. Entrambe le autorità consumate. G3c PREPARATION ONLY autorizzata: revisione counter-only, Real Shadow e accettazione visiva da definire in gate distinti. Esecuzione reale, G4 e G5 HOLD. Nessuna nuova acquisizione, crescita o pubblicazione.
