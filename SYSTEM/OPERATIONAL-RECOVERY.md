@@ -37,3 +37,20 @@ La revisione normativa candidata 0.4.2 autorizza espressamente la conservazione 
 Archivio privato originale, ledger DESp, prove riservate, log raw, contenuti personali non necessari, token e chiavi restano fuori dal ref e dagli artifact di CI. La deroga di migrazione non autorizza il trasferimento di originali. Il primo ciclo reale shadow richiede authority e pin approvati, storage inizializzato sul confine verificato, Apps configurate, prova delle restrizioni e pubblicazione verso il profilo disabilitata. Policy 1.0, registry e semantica degli aggregati restano invariati.
 
 Il raccordo DES candidato trasmette solo ID repository, tipo e riferimento nativo. Il segnale dalla PR integrata non concede credito. Il workflow resta inattivo senza la variabile `RECOVERY_SOURCE_ENABLED=yes` e la configurazione App autorizzata. Il ramo del candidato non è una sorgente di notifiche.
+
+## Regole prospettiche candidate per la review standing
+
+Il fascicolo di migrazione continua a fissare seed, confini, inventario rappresentato e decisioni già qualificate. La standing authority è un documento separato, con digest approvato e configurato prima del run. Identifica quel fascicolo, regole supportate, sorgenti, account e chiavi di firma approvate, inizio e scadenza. La notifica non fornisce alcuno di questi elementi. La finestra temporale vale per l'autorità di esercizio. La disgiunzione degli eventi usa identità e ancestry, senza confrontare la data dell'evento con il cutoff.
+
+| Aggregato | Candidata di esercizio ordinario | Casi in review |
+|---|---|---|
+| COMMITS | Commit non di merge sulla first-parent di main dopo il confine approvato. API lega oggetto, repository, account owner e firma valida a una chiave autorizzata. | Chiave GitHub condivisa, firma insufficiente, coautori, merge e lineage ambiguo. Bot documentati esclusi. |
+| BUILDS | Workflow Pages autorizzato, SUCCESS al primo tentativo sulla sorgente e head già qualificato. Un gruppo per repository e head. | Run ambiguo, retry, build locale priva di evidenza VERIFIED o crosswalk. |
+| RELEASES | Osservazione automatica della release stabile e del tag. | Adozione richiede prova indipendente della pubblicazione e risoluzione di edit, ritiro o conflitto ID/tag. |
+| MERGES | Osservazione automatica delle PR integrate nel DES. | L'adozione ordinaria richiede binding completo a ricevuta trusted exact-head, prova pre-merge e merge owner firmato secondo Policy 1.0. Questa candidata conserva il percorso di review. |
+| REVISIONS | Proiezione delle evidenze VERIFIED già qualificate. | Prova locale mancante, privata o ambigua. |
+| TEST SESSIONS | Proiezione delle evidenze VERIFIED già qualificate. | Duplicati, setup non dimostrato e prove senza esito. |
+| PROJECTS | FULL dal parser canonico pin-nato, sul catalogo corrente. | Drift di schema o origine del catalogo. |
+| ACTIVITIES | FULL dagli ID aperti del catalogo corrente, senza incremento cumulativo. | Drift o collisione di identità. |
+
+Per i casi ordinari coperti, DataBrag conserva separatamente l'osservazione minimizzata, la decisione derivata dalla verifica e l'adozione deduplicata. Un fatto modificato o non più presente nell'enumerazione lascia una traccia con il motivo. Una copertura incompleta blocca l'avanzamento. La revoca ferma nuove transazioni e conserva lo stato approvato. Il percorso per le eccezioni continua a richiedere evidenza indipendente. Le definizioni degli otto aggregati e Attribution Policy 1.0 rimangono in vigore. Il GO standing, la qualificazione delle chiavi e la prima esecuzione reale restano separati dalla presente review.
