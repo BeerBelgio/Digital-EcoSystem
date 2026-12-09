@@ -1,0 +1,67 @@
+"""Exercise workflow shell with synthetic GitHub event files, without an App."""
+import json
+import os
+from pathlib import Path
+import re
+import subprocess
+import tempfile
+import textwrap
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+WORKFLOW = ROOT / '.github/workflows/recovery-source.yml'
+SOURCE = '1383674086'
+SHA = 'a' * 40
+
+
+def run_steps():
+    return [textwrap.dedent(part) for part in
+            re.findall(r'        run: \|\n((?:          [^\n]*\n)+)', WORKFLOW.read_text())]
+
+
+class Source(unittest.TestCase):
+    def exercise(self, name, event, script):
+        with tempfile.TemporaryDirectory() as path:
+            work = Path(path)
+            event_file = work / 'event.json'
+            event_file.write_text(json.dumps(event))
+            build = subprocess.run(
+                ['bash', '-c', script], check=True, capture_output=True, text=True,
+                env=dict(os.environ, GITHUB_EVENT_NAME=name, GITHUB_REPOSITORY_ID=SOURCE,
+                         GITHUB_SHA=SHA, GITHUB_RUN_ID='993', GITHUB_EVENT_PATH=str(event_file),
+                         SOURCE_PAGES='177', RUNNER_TEMP=path, GITHUB_OUTPUT=str(work / 'out')))
+            notice_file = work / 'recovery-notice.json'
+            return build.stdout, json.loads(notice_file.read_text()) if (
+                notice_file.exists() and notice_file.stat().st_size) else None
+
+    def test_release_evidence_precedes_notification(self):
+        proof_script, notification_script = run_steps()
+        release = dict(repository={'id':int(SOURCE)}, action='published', sender={'id':21},
+                       release=dict(id=19, tag_name='2.3', published_at='2026-12-10T00:00:00Z',
+                                    draft=False, prerelease=False, body='private fixture body'))
+        proof, _ = self.exercise('release', release, proof_script)
+        self.assertEqual(json.loads(proof.removeprefix('DES_RECOVERY_RELEASE ')),
+                         dict(repository=SOURCE, actor=21, release=19, tag='2.3',
+                              target=SHA, at='2026-12-10T00:00:00Z', run=993))
+        _, notice = self.exercise('release', release, notification_script)
+        self.assertEqual(notice, dict(ref='main', inputs=dict(source=SOURCE, kind='release', native='19')))
+        self.assertNotIn('private fixture body', proof)
+
+    def test_reject_force_and_wrong_repository(self):
+        _, notify = run_steps()
+        push = dict(repository={'id':int(SOURCE)}, ref='refs/heads/main',
+                    deleted=False, forced=True, after=SHA)
+        self.assertIsNone(self.exercise('push', push, notify)[1])
+        self.assertIsNone(self.exercise('push', dict(push, repository={'id':999}, forced=False), notify)[1])
+        self.assertEqual(self.exercise('push', dict(push, forced=False), notify)[1]['inputs'],
+                         dict(source=SOURCE, kind='commit', native=SHA))
+
+    def test_pages_uses_only_registered_workflow(self):
+        _, notify = run_steps()
+        event = dict(repository={'id':int(SOURCE)}, action='completed',
+                     workflow_run=dict(id=88, workflow_id=99, conclusion='success', head_branch='main',
+                                       head_repository={'id':int(SOURCE)}))
+        self.assertIsNone(self.exercise('workflow_run', event, notify)[1])
+        event['workflow_run']['workflow_id'] = 177
+        self.assertEqual(self.exercise('workflow_run', event, notify)[1]['inputs'],
+                         dict(source=SOURCE, kind='run', native='88'))

@@ -2,7 +2,7 @@
 
 ## Direzione corrente — 08/12/2026
 
-FC08 FIRST LIVE DES ACCEPTED; Spatophillium Centric A Stateless, dieci nuclei e primo last-good pubblico. Proposta pre-release 0.15.0. Secondo ciclo dopo snapshot DataBrag successivo qualificato; preservare renderer e contratto, NOOP/stale/last-good. Labor limae separato; B/C, oltre n12 e automazione successivi e da qualificare. Nessuna nuova implementazione autorizzata dal diario.
+FC08 FIRST LIVE DES ACCEPTED; Spatophillium Centric A Stateless, dieci nuclei e primo last-good pubblico. Pre-release 0.15.0 pubblicata. Secondo ciclo dopo snapshot DataBrag successivo qualificato; preservare renderer e contratto, NOOP/stale/last-good. Labor limae separato; B/C, oltre n12 e automazione successivi e da qualificare. Nessuna nuova implementazione autorizzata dal diario.
 
 ## Checkpoint storici precedenti a FC08
 
