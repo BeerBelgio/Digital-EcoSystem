@@ -54,3 +54,26 @@ Il fascicolo di migrazione continua a fissare seed, confini, inventario rapprese
 | ACTIVITIES | FULL dagli ID aperti del catalogo corrente, senza incremento cumulativo. | Drift o collisione di identità. |
 
 Per i casi ordinari coperti, DataBrag conserva separatamente l'osservazione minimizzata, la decisione derivata dalla verifica e l'adozione deduplicata. Un fatto modificato o non più presente nell'enumerazione lascia una traccia con il motivo. Una copertura incompleta blocca l'avanzamento. La revoca ferma nuove transazioni e conserva lo stato approvato. Il percorso per le eccezioni continua a richiedere evidenza indipendente. Le definizioni degli otto aggregati e Attribution Policy 1.0 rimangono in vigore. Il GO standing, la qualificazione delle chiavi e la prima esecuzione reale restano separati dalla presente review.
+
+## Real Workflow Integration — candidata
+
+Il [perimetro sorgenti](RECOVERY-SOURCES.json) lega ID GitHub, locator, operazioni ammissibili e workflow Pages. I nuovi repository richiedono un'iscrizione deliberata per aggregato e una verifica del confine di migrazione. Il raccordo comune riceve l'evento originale del chiamante, senza fare checkout dei sorgenti o di una PR. I repository di prodotto riceveranno solo il chiamante sottile, fissato allo SHA DES approvato. Le notifiche non sono prove di attribuzione.
+
+| Aggregato | Percorso ordinario candidato | Eccezioni |
+|---|---|---|
+| MERGES | Solo DES; ricevuta AG03 originale, CI documentale separata, merge owner a due genitori, policy e verifier fissati, precedenza temporale AG04 | Prova mancante, scaduta, squashed/rebased, fork e ruoli ambigui in review |
+| RELEASES | Evento owner e binding ID/tag/SHA, con riscontro del run sorgente sul commit del tag | Draft, prerelease, conflitti, tag mosso e log non verificabile |
+| BUILDS | Pages riuscito su head con provenienza verificata, indipendentemente dal credito COMMITS | Build locali ancora VERIFIED; provenienza del deploy non dimostrata in review |
+| COMMITS | Corsia personale SSH/GPG invariata nel suo perimetro, su inventario raggiungibile da main | Browser, unsigned e lavoro delegato osservabili. Nessun credito aggiunto per un push, una firma web-flow o l'accettazione owner |
+| REVISIONS / TEST SESSIONS | Solo record locali VERIFIED | Nessuna prova ricostruita |
+| PROJECTS / ACTIVITIES | Catalogo DES, parser canonico | Nessun nuovo aggregato |
+
+### Collaborazioni e responsabilità
+
+Il [riscontro cross-repo](../RESEARCH/CROSS-REPO-ATTRIBUTION.md) separa l'autore, l'esecuzione delegata, il contributo esterno, la collaborazione mista e l'integrazione owner. L'ID repository e l'ID PR identificano l'evidenza. Una qualifica di accettazione non converte il contributo in credito COMMITS. DataBrag conserva la provenienza minima e può alimentare il booleano per progetto già letto da DiGEST. Replay e più contributi verificati sullo stesso progetto non moltiplicano il segnale. Gli account, i log raw e le prove riservate non entrano nello snapshot o nell'SVG.
+
+### Qualificazione e eventuale configurazione owner
+
+La candidata usa la stessa Intake App, con Actions write sul solo DataBrag, e il token effimero dell'intake per le letture. Il diritto effettivo di leggere i log pubblici cross-repository con quel token è un gate di configurazione. Il collaudo con fixture non lo sostituisce. Se non disponibile, tenere il ramo delle prove in review e qualificare a parte un trasferimento del record originale dal runner sorgente con Actions read. Un digest da solo non autorizza il recupero. Custodire prima della retention la sola ricevuta AG03 originalmente emessa e i riferimenti verificati, nello storage pubblico soltanto quando il contenuto è pubblicabile. Il caller non ha bisogno di segreti del renderer o del publisher.
+
+Le prove di run riusabili richiedono il riscontro della revisione fissata, dell'attore e del job via GitHub. La riconciliazione ricontrolla le sorgenti entro i limiti di enumerazione e retention. Notifiche perse oltre il limite restano un gap dichiarato. Una futura autorità preventiva va fissata separatamente dall'autorità di migrazione. Per revocarla fermare anche gli eventuali run già avviati prima del salvataggio, poi controllare last-good e checkpoint. L'attivazione, il provisioning e il primo ciclo reale restano soggetti a decisione owner.

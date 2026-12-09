@@ -15,6 +15,7 @@ CI_FILES = {
     '.github/workflows/document-validation.yml',
     '.github/workflows/attribution-probe.yml',
     '.github/workflows/recovery-notification.yml',
+    '.github/workflows/recovery-source.yml',
 }
 MANDATE_DIR = 'SYSTEM/ATTRIBUTION/mandates'
 MANDATE_FILE = re.compile(r'SYSTEM/ATTRIBUTION/mandates/pr-[1-9][0-9]*\.json')
@@ -76,7 +77,7 @@ def check(root):
             mandate = MANDATE_FILE.fullmatch(rel.as_posix())
             if rel.as_posix().startswith(MANDATE_DIR + '/') and not mandate:
                 errors.append(f"unexpected mandate file: {rel}"); continue
-            if not mandate and rel.as_posix() not in CI_FILES | {'LICENSE-MIT.txt'} | BRAND_FILES and p.suffix not in ({'.py'} if rel.parts[0] in {'scripts','tests'} else {'.md'}):
+            if not mandate and rel.as_posix() not in CI_FILES | {'LICENSE-MIT.txt', 'SYSTEM/RECOVERY-SOURCES.json'} | BRAND_FILES and p.suffix not in ({'.py'} if rel.parts[0] in {'scripts','tests'} else {'.md'}):
                 errors.append(f"unexpected extension: {rel}"); continue
             try: s = p.read_text(encoding='utf-8')
             except UnicodeError: errors.append(f"not UTF-8: {rel}"); continue

@@ -1,0 +1,93 @@
+# Reusable on authorized sources. Operates exclusively on the caller's event.
+name: Recovery source notice
+on:
+  workflow_call:
+    inputs:
+      repository_id:
+        required: true
+        type: string
+      pages_workflow_id:
+        type: string
+        default: ''
+permissions: {}
+jobs:
+  release-proof:
+    name: Record original release event
+    if: >-
+      github.repository_id == inputs.repository_id && github.run_attempt == '1' &&
+      vars.RECOVERY_SOURCE_ENABLED == 'yes' && github.event_name == 'release' &&
+      github.event.action == 'published' && !github.event.release.draft && !github.event.release.prerelease
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Record minimal public native evidence before dispatch
+        shell: bash
+        run: |
+          set -euo pipefail
+          jq -cr --arg source "$GITHUB_REPOSITORY_ID" --arg sha "$GITHUB_SHA" --arg run "$GITHUB_RUN_ID" '
+            select((.repository.id|tostring) == $source and .action == "published" and
+                   .release.draft == false and .release.prerelease == false)
+            | select(($sha|test("^[0-9a-f]{40}$")) and
+                     (.release.tag_name|test("^[A-Za-z0-9_-][A-Za-z0-9_.-]{0,127}$")))
+            | "DES_RECOVERY_RELEASE " + ({repository:$source, actor:.sender.id, release:.release.id,
+              tag:.release.tag_name, target:$sha, at:.release.published_at, run:($run|tonumber)}|tojson)
+          ' "$GITHUB_EVENT_PATH"
+  notify:
+    needs: release-proof
+    if: >-
+      always() && !cancelled() && github.repository_id == inputs.repository_id &&
+      github.run_attempt == '1' && vars.RECOVERY_SOURCE_ENABLED == 'yes' &&
+      (needs.release-proof.result == 'success' || needs.release-proof.result == 'skipped')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    environment: recovery-source-notification
+    steps:
+      - name: Reduce the original event to a typed locator
+        id: locator
+        env:
+          SOURCE_PAGES: ${{ inputs.pages_workflow_id }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          jq -c --arg event "$GITHUB_EVENT_NAME" --arg source "$GITHUB_REPOSITORY_ID" --arg pages "$SOURCE_PAGES" '
+            select((.repository.id|tostring) == $source)
+            | if $event == "push" and .ref == "refs/heads/main" and .deleted == false and .forced == false then
+                {kind:"commit",native:.after}
+              elif $event == "release" then
+                select(.action == "published" or .action == "edited" or .action == "deleted")
+                | {kind:"release",native:(.release.id|tostring)}
+              elif $event == "pull_request_target" and .action == "closed" and
+                   .pull_request.merged and .pull_request.base.ref == "main" then
+                {kind:(if $source == "1478953693" then "pr" else "collaboration" end),
+                 native:(.pull_request.id|tostring)}
+              elif $event == "workflow_run" and .action == "completed" and
+                   $pages != "" and (.workflow_run.workflow_id|tostring) == $pages and
+                   .workflow_run.head_repository.id == .repository.id and
+                   .workflow_run.head_branch == "main" and .workflow_run.conclusion == "success" then
+                {kind:"run",native:(.workflow_run.id|tostring)}
+              elif $event == "deployment_status" and $pages != "" and
+                   .deployment_status.state == "success" and .deployment.environment == "github-pages" and
+                   (.deployment.ref == "main" or .deployment.ref == "refs/heads/main") then
+                {kind:"pages-head",native:.deployment.sha}
+              else empty end
+            | select(if (.kind=="commit" or .kind=="pages-head") then (.native|test("^[0-9a-f]{40}$"))
+                     else (.native|test("^[1-9][0-9]{0,19}$")) end)
+            | {ref:"main",inputs:(. + {source:$source})}
+          ' "$GITHUB_EVENT_PATH" > "$RUNNER_TEMP/recovery-notice.json"
+          if test -s "$RUNNER_TEMP/recovery-notice.json"; then
+            echo 'dispatch=yes' >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc
+        id: app
+        if: steps.locator.outputs.dispatch == 'yes'
+        with:
+          client-id: ${{ vars.RECOVERY_INTAKE_CLIENT_ID }}
+          private-key: ${{ secrets.RECOVERY_INTAKE_PRIVATE_KEY }}
+          owner: BeerBelgio
+          repositories: DataBrag
+          permission-actions: write
+      - name: Notify the fixed DataBrag intake
+        if: steps.locator.outputs.dispatch == 'yes'
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+        run: gh api --method POST repos/BeerBelgio/DataBrag/actions/workflows/recovery-intake.yml/dispatches --input "$RUNNER_TEMP/recovery-notice.json" >/dev/null
