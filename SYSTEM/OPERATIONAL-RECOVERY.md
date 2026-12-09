@@ -131,3 +131,63 @@ Questa modifica è candidata normativa, non un grant, una nuova
 authority configurata, un GO shadow o LIVE. La prova finale deve
 includere l'anchor di esercizio effettivo dopo il consolidamento
 normativo, la ricognizione aggiornata e il consenso owner.
+
+
+## AG03 — Actions event policy e ammissione dell'automazione
+
+Dal 2 dicembre 2026 GitHub applica alle repository pubbliche interessate
+il blocco predefinito di `pull_request_target` in assenza di una policy
+Actions applicabile che lo consenta. Riferimenti ufficiali:
+[enforcement del 2 dicembre](https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/)
+e [workflow execution policies](https://docs.github.com/en/actions/how-tos/administer/control-workflow-execution).
+Nel DES #14, il run 48341990784 termina con startup_failure senza job,
+mentre il dispatch owner 48342405586 e la CI 48341990810 hanno successo.
+Anche il relay post-merge 48342893610 termina con startup_failure.
+La corrispondenza è diagnostica, non prova dell'effettiva policy locale:
+l'owner verifica Policy insights e le regole applicabili.
+
+### AG03: ripristino circoscritto, non cambio di autorità
+
+Se la restrizione è confermata, l'owner può autorizzare esplicitamente
+`pull_request_target` e `workflow_dispatch` per il solo percorso
+`.github/workflows/attribution-probe.yml`, con attore owner se supportato.
+Non allargare la policy agli altri workflow o repository; preservare
+gli eventi già necessari e verificare la copertura effettiva delle
+protezioni prima di salvare. Niente permessi token aggiuntivi, segreti,
+checkout o esecuzione del codice candidato. AG03 legge gli oggetti Git
+della PR ma esegue il verificatore della base fidata. Un normale
+`pull_request` non è un sostituto equivalente: la definizione del
+workflow può provenire dalla candidata. Policy Attribution 1.0,
+schema della receipt, digest, activation, trusted main e verifica AG04
+restano immutati. Nessun fallback automatico a prove non fidate.
+
+Qualificazione: prima del merge, su una PR interna Ready reale,
+attendere un nuovo run automatico attempt 1 con esito SUCCESS,
+attore owner, job probe e ricevuta AG03 con base/head, manifest e
+cinque digest esatti; verificare anche la CI documentale. Un run
+skipped, startup_failure o un rerun non è prova adottabile.
+Il fallback manuale owner resta distinto e non dimostra l'automazione.
+Preservare la prova originale prima della retention dei log.
+Se la policy non è disponibile o non è possibile circoscriverla,
+mantenere HOLD sull'automazione e valutare una diversa architettura
+trusted-main con nuova qualificazione; non ridurre i controlli.
+
+### Separazione dal relay e dal credito
+
+La policy del probe non autorizza automaticamente il relay
+`.github/workflows/recovery-notification.yml`. Tale percorso necessita
+di review e qualificazione proprie, comprese le policy, la separazione
+delle credenziali e il comportamento di notifiche multiple.
+RECOVERY_SOURCE_ENABLED e LIVE rimangono disabilitati durante il primo
+incremento MERGES in shadow; il dispatch owner di riconciliazione
+DataBrag è separato dalla prova automatica AG03.
+
+L'accettazione di una policy Actions non crea un credito. Il merge
+successivo all'anchor di esercizio può essere adottato solo se il grant
+MERGES è attivo al momento del merge e dell'acquisizione, il dominio
+prospettico è completo e la prova AG04 è qualificata. Il primo
+incremento atteso è 119 + 1 = 120, con le dodici review storiche
+preservate; gli altri sette aggregati non cambiano per effetto
+dell'adozione di questo merge. Replay, continuità, integrità e
+assenza di pubblicazione sono verifiche separate. Non retrodatare
+o rinnovare implicitamente un grant scaduto.
