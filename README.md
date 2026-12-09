@@ -21,7 +21,7 @@ Il DES coordina la conoscenza, gli standard e l'evoluzione dei progetti indipend
 - [Research](RESEARCH/README.md): conoscenza acquisita, studi aperti.
 - [Changelog](CHANGELOG.md): evoluzione del sistema.
 
-**Edizione documentale 0.5.0 · governance 0.4.1 invariata.** [Release DES 0.4.0](https://github.com/BeerBelgio/Digital-EcoSystem/releases/tag/0.4.0) pubblicata il 01/12/2026; Attribution Policy 1.0 attiva e primo gate ordinario verificato. Continuità storica e prima adozione circoscritta accettate in privato; nessun trasferimento delle evidenze. La Control Room deriva dai diari dei progetti, non da una nuova acquisizione produttiva. DESp resta congelato e le Actions storiche disabilitate. Dal 08/12/2026 [Spatophillium è LIVE](https://github.com/BeerBelgio/BeerBelgio/commit/a5fdf5efb481cafb630a893384ae0e2f883727a7): primo ciclo produttivo assistito DES / DataBrag / DiGEST, non aggiornamento automatico. Sei aggregati FROZEN e due FULL; riattivazione contatori e automazione restano gate separati. La release documentale 0.5.0 è proposta, non pubblicata. La [M4L Foundation](FOUNDATION/M4L/M4L-FOUNDATION.md) recepisce la direzione di indipendenza implementativa approvata; nessuna modifica dei device o dei diritti implicita. Per le condizioni applicabili vedere [LICENSE](LICENSE.md) e [NOTICE](NOTICE.md).
+**Edizione documentale 0.5.0 · governance 0.4.1 vigente, revisione 0.4.2 candidata.** [Release DES 0.4.0](https://github.com/BeerBelgio/Digital-EcoSystem/releases/tag/0.4.0) pubblicata il 01/12/2026; Attribution Policy 1.0 attiva e primo gate ordinario verificato. Continuità storica e prima adozione circoscritta accettate in privato; nessun trasferimento delle evidenze. La Control Room deriva dai diari dei progetti, non da una nuova acquisizione produttiva. DESp resta congelato e le Actions storiche disabilitate. Dal 08/12/2026 [Spatophillium è LIVE](https://github.com/BeerBelgio/BeerBelgio/commit/a5fdf5efb481cafb630a893384ae0e2f883727a7): primo ciclo produttivo assistito DES / DataBrag / DiGEST, non aggiornamento automatico. Sei aggregati FROZEN e due FULL; riattivazione contatori e automazione restano gate separati. La release documentale 0.5.0 è proposta, non pubblicata. La [M4L Foundation](FOUNDATION/M4L/M4L-FOUNDATION.md) recepisce la direzione di indipendenza implementativa approvata; nessuna modifica dei device o dei diritti implicita. Per le condizioni applicabili vedere [LICENSE](LICENSE.md) e [NOTICE](NOTICE.md).
 
 
 <!-- DES:DASHBOARD:START -->
@@ -57,8 +57,8 @@ Sintesi leggibile senza troncature; apri la scheda del progetto per build, evide
 | [**Window Recorder**](PROJECTS/window-recorder/STATUS.md) | **FINAL:** Da verificare<br>**In corso:** Ricerca Gate B REV2 LAB | UNVERIFIED · MATTE |
 | [**Benchmark & Performance Tools**](PROJECTS/benchmark-performance-tools/STATUS.md) | **FINAL:** Nessuna release FINAL<br>**In corso:** 0.4.4 CANDIDATE | CANDIDATE · MATTE / ECHO |
 | [**CONSEQUENCE OF TIME**](PROJECTS/consequence-of-time/STATUS.md) | **FINAL:** Nessuna release FINAL<br>**In corso:** 0.1.7 CANDIDATE | CANDIDATE · MATTE / ECHO |
-| [**DataBrag**](PROJECTS/databrag/STATUS.md) | **FINAL:** Nessuna release FINAL pubblicata<br>**In corso:** FC08 main · 0.9.0 proposta | CANDIDATE · ECHO |
-| [**DiGEST**](PROJECTS/digest/STATUS.md) | **FINAL:** Nessuna release FINAL pubblicata<br>**In corso:** FC08 main · 0.15.0 proposta | STAGING · MATTE / ECHO |
+| [**DataBrag**](PROJECTS/databrag/STATUS.md) | **FINAL:** Nessuna release FINAL pubblicata<br>**In corso:** FC08 · pre-release 0.9.0 | CANDIDATE · ECHO |
+| [**DiGEST**](PROJECTS/digest/STATUS.md) | **FINAL:** Nessuna release FINAL pubblicata<br>**In corso:** FC08 · pre-release 0.15.0 | STAGING · MATTE / ECHO |
 
 ## 03 / RECENT ACTIVITY
 
@@ -79,7 +79,7 @@ Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordi
 
 build_ref valorizzato è un indicatore documentale esistente, non un conteggio di build verificate. La definizione di artefatto identificato resta da approvare.
 
-**Impronta fonti dashboard (SHA-256):** 9ff5210bfc57. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
+**Impronta fonti dashboard (SHA-256):** b10486bc23a4. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
 
 Cicli di feedback, tempo di sviluppo e token: **non misurati**. Nessun dato privato viene esportato su profili pubblici.
 

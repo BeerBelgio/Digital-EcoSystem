@@ -85,7 +85,7 @@ Ricostruzione del nucleo DES pubblico: Foundation e governance comuni, diari con
 - 08/12/2026 — [Spatophillium FIRST LIVE](https://github.com/BeerBelgio/BeerBelgio/commit/a5fdf5efb481cafb630a893384ae0e2f883727a7): consumo HTTPS effettivo, determinismo nativo attestato, accettazione tecnica e artistica, promozione SVG e ABOUT con readback, visualizzazione owner confermata. README profilo invariato, rollback storico preservato. Primo ciclo assistito concluso; aggiornamenti ricorrenti non attivi.
 - Counter Activation in studio; secondo ciclo, automazione, labor limae, B/C e oltre n12 separati. Proposte release DataBrag 0.9.0, DiGEST 0.15.0 e DES 0.5.0, non pubblicate da questo diario. Governance 0.4.1 e Attribution Policy 1.0 invariate; nessun incremento di credito, nuova attività censita, dato privato, automazione o mutazione dei motori/profilo da questo consolidamento.
 
-## Candidata normativa 0.4.2 — Operational Recovery
+## Revisione normativa 0.4.2 candidata — Operational Recovery
 
 - Contratto per il passaggio prospettico una tantum da DESp, senza cambiare la semantica degli aggregati o acquisire nuovi crediti.
-- Perimetro di autorità preventiva e storage pubblico DataBrag. FC08, policy e originali preservati. Attivazione separata.
+- Autorizzazione normativa distinta per il ref pubblico DataBrag e separazione dagli originali privati. Registrate le pre-release pubblicate DataBrag 0.9.0 e DiGEST 0.15.0. Perimetro di autorità preventiva. FC08, policy e originali preservati. Attivazione separata.

@@ -2,7 +2,7 @@
 
 ## Direzione corrente — 08/12/2026
 
-FC08 first-publication DES ACCEPTED; primo last-good pubblico preservato. Prossima fase: Counter Activation dei sei aggregati FROZEN, studio di sorgenti, delta, cutoff e attribuzione; nessuna modifica a Projects/Activities. Qualificare successore produttivo e poi automazione, senza ripetere il bootstrap né riattivare launcher privato per default. Pre-release 0.9.0 proposta; non ancora pubblicata.
+FC08 first-publication DES ACCEPTED; primo last-good pubblico preservato. Prossima fase: Counter Activation dei sei aggregati FROZEN, studio di sorgenti, delta, cutoff e attribuzione; nessuna modifica a Projects/Activities. Qualificare successore produttivo e poi automazione, senza ripetere il bootstrap né riattivare launcher privato per default. Pre-release 0.9.0 pubblicata.
 
 ## Checkpoint storici precedenti a FC08
 
