@@ -11,7 +11,11 @@ ALLOWED_DIRS = {"FOUNDATION", "SYSTEM", "PROJECTS", "ARCHITECTURE", "RESEARCH", 
 # Optional workflow path; no general .github allowlist. The draft stays outside
 # the publishable tree until explicitly activated.
 CI_DIRS = {'.github', '.github/workflows'}
-CI_FILES = {'.github/workflows/document-validation.yml', '.github/workflows/attribution-probe.yml'}
+CI_FILES = {
+    '.github/workflows/document-validation.yml',
+    '.github/workflows/attribution-probe.yml',
+    '.github/workflows/recovery-notification.yml',
+}
 MANDATE_DIR = 'SYSTEM/ATTRIBUTION/mandates'
 MANDATE_FILE = re.compile(r'SYSTEM/ATTRIBUTION/mandates/pr-[1-9][0-9]*\.json')
 OPTIONAL_ROOT = {"LICENSE.md", "LICENSE-MIT.txt"}

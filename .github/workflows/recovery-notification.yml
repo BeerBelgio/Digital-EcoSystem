@@ -1,0 +1,46 @@
+name: Signal DataBrag from DES
+on:
+  push:
+    branches: [main]
+  release:
+    types: [published, edited, deleted]
+  pull_request_target:
+    branches: [main]
+    types: [closed]
+permissions: {}
+jobs:
+  notify:
+    if: >-
+      github.repository_id == '1478953693' && vars.RECOVERY_SOURCE_ENABLED == 'yes' &&
+      ((github.event_name == 'push' && github.ref == 'refs/heads/main' && !github.event.deleted) ||
+       github.event_name == 'release' ||
+       (github.event_name == 'pull_request_target' && github.event.pull_request.merged))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    environment: recovery-source-notification
+    steps:
+      - name: Construct typed locator without checking out PR code
+        shell: bash
+        run: |
+          set -euo pipefail
+          jq -ce --arg event "$GITHUB_EVENT_NAME" --arg source "$GITHUB_REPOSITORY_ID" '
+            (if $event == "push" then {kind:"commit",native:.after}
+             elif $event == "release" then {kind:"release",native:(.release.id|tostring)}
+             elif $event == "pull_request_target" then {kind:"pr",native:(.pull_request.id|tostring)}
+             else error("unsupported event") end)
+            | select(if .kind=="commit" then (.native|test("^[0-9a-f]{40}$"))
+                     else (.native|test("^[1-9][0-9]{0,19}$")) end)
+            | {ref:"main",inputs:(. + {source:$source})}
+          ' "$GITHUB_EVENT_PATH" > "$RUNNER_TEMP/recovery-notice.json"
+      - uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc
+        id: app
+        with:
+          client-id: ${{ vars.RECOVERY_INTAKE_CLIENT_ID }}
+          private-key: ${{ secrets.RECOVERY_INTAKE_PRIVATE_KEY }}
+          owner: BeerBelgio
+          repositories: DataBrag
+          permission-actions: write
+      - name: Notify the fixed DataBrag intake
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+        run: gh api --method POST repos/BeerBelgio/DataBrag/actions/workflows/recovery-intake.yml/dispatches --input "$RUNNER_TEMP/recovery-notice.json" >/dev/null
