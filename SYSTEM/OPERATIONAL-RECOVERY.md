@@ -77,3 +77,57 @@ Il [riscontro cross-repo](../RESEARCH/CROSS-REPO-ATTRIBUTION.md) separa l'autore
 La candidata usa la stessa Intake App, con Actions write sul solo DataBrag, e il token effimero dell'intake per le letture. Il diritto effettivo di leggere i log pubblici cross-repository con quel token è un gate di configurazione. Il collaudo con fixture non lo sostituisce. Se non disponibile, tenere il ramo delle prove in review e qualificare a parte un trasferimento del record originale dal runner sorgente con Actions read. Un digest da solo non autorizza il recupero. Custodire prima della retention la sola ricevuta AG03 originalmente emessa e i riferimenti verificati, nello storage pubblico soltanto quando il contenuto è pubblicabile. Il caller non ha bisogno di segreti del renderer o del publisher.
 
 Le prove di run riusabili richiedono il riscontro della revisione fissata, dell'attore e del job via GitHub. La riconciliazione ricontrolla le sorgenti entro i limiti di enumerazione e retention. Notifiche perse oltre il limite restano un gap dichiarato. Una futura autorità preventiva va fissata separatamente dall'autorità di migrazione. Per revocarla fermare anche gli eventuali run già avviati prima del salvataggio, poi controllare last-good e checkpoint. L'attivazione, il provisioning e il primo ciclo reale restano soggetti a decisione owner.
+
+
+## MERGES — confine prospettico e qualificazione (candidata)
+
+Il fascicolo Gate 4A rimane immutato: baseline FC08 119 (118 unità
+storiche non ricostruite individualmente e overlay pubblico PR #8),
+frontier DES `591e08f668524250d8400e51616f17bfbba783d9`, quattro
+sorgenti e identità stabili. Le altre undici PR integrate entro il
+frontier rimangono in review storica. Non sono gruppi già rappresentati
+né esclusioni definitive. La PR #6 non è un merge.
+
+Per l'esercizio ordinario MERGES, una revisione esplicitamente approvata
+dell'autorità di migrazione può contenere `merge_boundary`:
+`schema: des-merges-boundary/1`, `frontier` (immutato),
+`start` (anchor first-parent di inizio esercizio) e `historical`
+(mappa ID PR -> digest del fatto GitHub minimizzato già osservato).
+`bounds.MERGES.proof` deve essere il digest SHA-256 della codifica
+canonica di tale oggetto; `covered` resta vuoto per questa corsia.
+L'anchor start può includere una fase di transizione dopo il frontier
+(p.es. la presente PR normativa), solo con inventario completo e
+approvazione separata; tali PR restano review, non credito. Non cambiano
+seed, frontier, parser autorizzato, cutover e gruppi represented.
+Non retrodatare il grant per far rientrare una PR precedente.
+
+Il runtime confronta la doppia enumerazione stabile delle PR main con
+il grafo completo dal frontier al main corrente, verifica che start
+appartenga al first-parent e che i merge successivi a start siano
+coperti uno a uno da PR integrate su quel percorso. Base e secondo
+genitore devono corrispondere agli oggetti esatti; parent mancanti,
+fork di storia, merge senza PR associata, collisioni o mutazioni
+dell'inventario fermano l'avanzamento. Una PR aperta prima del confine
+può essere eleggibile se integrata dopo start nel perimetro del grant.
+La data da sola non prova appartenenza. Nessun recupero automatico
+delle PR storiche o di transizione.
+
+La standing authority deve essere attiva, consentire merge sul solo
+DES per questa corsia, e la route di evidenze deve essere abilitata.
+La ricevuta AG03 originale, CI exact-head, due genitori, merge owner
+e tutti i controlli AG04 restano obbligatori. Un grant senza chiavi
+personali è consentito per merge/release, non per commit, pages o
+collaboration. Nessun BASELINE_DELTA zero finché non è verificato
+l'intero dominio prospettico: un fatto prospettico in review impedisce
+nuove adozioni in quel ciclo, preservando il last-good. Review storica
+separata dalla popolazione prospettica, ma mantenuta nel conteggio
+review e nell'inventario. Crediti già adottati conservati; replay
+identico NOOP. Una boundary già vincolata al checkpoint non viene
+rimossa o sostituita implicitamente. Altri cinque contatori storici
+invariati in questa fase. Nessuna modifica alle definizioni degli otto
+aggregati o alla policy Attribution 1.0.
+
+Questa modifica è candidata normativa, non un grant, una nuova
+authority configurata, un GO shadow o LIVE. La prova finale deve
+includere l'anchor di esercizio effettivo dopo il consolidamento
+normativo, la ricognizione aggiornata e il consenso owner.
