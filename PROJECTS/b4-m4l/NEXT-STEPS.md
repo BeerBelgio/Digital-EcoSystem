@@ -1,5 +1,5 @@
 # B4~M4L — Prossimi passi
 
-Conservare release; prossimo ciclo utile: wordmark e documentazione dei device, su mandato. Comunicazione pubblica del sito prevista nella settimana del 01/12, non una release. Alla prossima manutenzione verificare i consumatori dei manifest HELP duplicati in bridge/help e index-html-bridge/help; il percorso storico reindirizza a bridge, ma eventuali device legacy possono ancora usare i manifest. Nessuna cancellazione preventiva.
+Allineamento HELP Bridge di dicembre concluso con PR #9 e Pages SUCCESS; nessuna attività aperta nel perimetro documentato. Conservare la release 0.13.3 FINAL, i manifest canonici e legacy sincronizzati e la compatibilità dei consumatori esistenti. Alla prossima manutenzione, su mandato, verificare i consumatori dei manifest duplicati prima di qualsiasi ritiro; nessuna cancellazione preventiva. Wordmark, comunicazione pubblica e futuri aggiornamenti device restano distinti da una nuova release. Mirror, Intel e distribuzione dipendono dai rispettivi gate Bridge.
 
 Non costituisce GO esecutivo. Verificare lo stato corrente e le autorizzazioni prima di agire.

@@ -5,14 +5,18 @@ work_state: "TO_PREPARE"
 next_owner: "ECHO"
 priority: "UNVERIFIED"
 effort: "UNVERIFIED"
-observed_at: "2026-12-09"
+observed_at: "2026-12-10"
 build_ref: "FC08 · pre-release 0.9.0"
-next_action: "DATABRAG-001 — Qualificare il primo relay automatico MERGES in shadow"
+next_action: "DATABRAG-001 — Verificare il primo ciclo automatico MERGES LIVE"
 ---
 
 # DataBrag — Stato
 
-**Stato corrente — 09/12/2026.** Il Recovery shadow ha rappresentato un solo incremento MERGES (119 → 120) per la [PR DES #15](https://github.com/BeerBelgio/Digital-EcoSystem/pull/15). Il ciclo è stato avviato dall’owner e il [replay](https://github.com/BeerBelgio/DataBrag/actions/runs/48357986278) ha preservato credito e checkpoint. La [sonda Intake](https://github.com/BeerBelgio/Digital-EcoSystem/actions/runs/48373679456) ha qualificato trasporto e revoca in un ambiente isolato. Restano da qualificare il relay su un evento reale e il primo incremento automatico in shadow. Recovery fermo, relay disabilitato, FC08 pubblico invariato.
+**Stato corrente — 10/12/2026.** Relay automatico reale qualificato in shadow con DES #17; recupero owner #18 SUCCESS ([run 48594937996](https://github.com/BeerBelgio/DataBrag/actions/runs/48594937996)). Standing 03 autorizzata per MERGES / DES dal 10/12/2026 16:47:24 UTC al 09/01/2027 16:47:24 UTC e riconciliata ([run 48597163050](https://github.com/BeerBelgio/DataBrag/actions/runs/48597163050)). [Storage qualificato](https://github.com/BeerBelgio/DataBrag/tree/6a87cef3ddf344597eb5fa234e56a934f79d201a): MERGES 123 / BASELINE_DELTA, baseline 119, quattro crediti distinti e dodici review MERGES preservate. Altri sette aggregati invariati; FC08 pubblico ancora a 119. Readiness relay accettata, modalità shadow e relay sospeso al checkpoint; primo ciclo automatico LIVE ancora NOT_RUN e subordinato a GO owner. GPR in HOLD.
+
+## Checkpoint Recovery del 09/12/2026
+
+**Stato al 09/12/2026.** Il Recovery shadow ha rappresentato un solo incremento MERGES (119 → 120) per la [PR DES #15](https://github.com/BeerBelgio/Digital-EcoSystem/pull/15). Il ciclo è stato avviato dall’owner e il [replay](https://github.com/BeerBelgio/DataBrag/actions/runs/48357986278) ha preservato credito e checkpoint. La [sonda Intake](https://github.com/BeerBelgio/Digital-EcoSystem/actions/runs/48373679456) ha qualificato trasporto e revoca in un ambiente isolato. Restano da qualificare il relay su un evento reale e il primo incremento automatico in shadow. Recovery fermo, relay disabilitato, FC08 pubblico invariato.
 
 ## Checkpoint FC08 del 08/12/2026
 

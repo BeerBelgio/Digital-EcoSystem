@@ -2,6 +2,11 @@
 
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
 
+## 2026-12-10
+- PR #9 integrata: HELP Bridge allineata ai checkpoint M5 di dicembre; Pages SUCCESS e H4 documentale accettato.
+- [PR #9](https://github.com/BeerBelgio/b4-m4l/pull/9), merge `5a60c6173c2a3f0cf0e474025f9889b2d39b107a` del 10/12 alle 17:48:48 UTC; [Pages run 48608693511](https://github.com/BeerBelgio/b4-m4l/actions/runs/48608693511) attempt 1 SUCCESS. QA visuale 7/7 riferita dall'owner: Quick start, Project Resources, Library, Version History, Under the hood, IT, navigazione/impaginazione/distribuzione. Nessuna nuova prova nativa H1–H3.
+- Preflight LOAD, installazione distinta da attivazione, revisioni archiviate, Save As, ARCHIVED, limiti di portabilità e troubleshooting aggiornati; IT/EN e corrispondenti traduzioni DE/ES/FR. Manifest canonici/legacy sincronizzati; schema e riferimento compatibile preservati. UI e runtime invariati, release sito 0.13.3 FINAL invariata. Bridge 1.3 Testing non distribuito; primo Save nativo senza nome e Intel pending, Mirror futuro.
+
 ## 2026-11-20
 - PR #8 allineamento documentale dopo navigazione Bridge/COT (#6/#7); HELP COT H4 accettato secondo owner, 0.1.7 device non promosso.
 

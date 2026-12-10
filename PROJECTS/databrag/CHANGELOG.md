@@ -2,6 +2,10 @@
 
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
 
+## 2026-12-10
+- MERGES automatico shadow qualificato; recupero #18 e Standing 03 accettati, MERGES 123, FC08 pubblico invariato.
+- DES #17 relay automatico SUCCESS; #18 riconciliata tramite owner, [Intake 48594937996](https://github.com/BeerBelgio/DataBrag/actions/runs/48594937996). Standing 03 riconciliata con [run 48597163050](https://github.com/BeerBelgio/DataBrag/actions/runs/48597163050); quattro crediti, dodici review MERGES, altri aggregati invariati. Nuove osservazioni in review per BUILDS/COMMITS non costituiscono crediti. Primo ciclo LIVE NOT_RUN; GPR HOLD.
+
 ## 2026-12-08
 - FC08: primo snapshot produttivo pubblicato e accettato; sei contatori FROZEN, due FULL.
 - PR #14–#17 consolidate; writer sintetico, safety/audit e first-publication qualificati. Run 47537195814 attempt 1 SUCCESS, postcheck remoto esatto, cleanup secret confermato dall'owner. Private Rebinding A CLOSED. Cutoff 04/12/2026 preservato; nessun nuovo credito o acquisizione nel run produttivo. Counter Activation in studio; pre-release 0.9.0 proposta.

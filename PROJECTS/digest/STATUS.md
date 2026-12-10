@@ -5,14 +5,18 @@ work_state: "TO_PREPARE"
 next_owner: "MATTE / ECHO"
 priority: "UNVERIFIED"
 effort: "UNVERIFIED"
-observed_at: "2026-12-09"
+observed_at: "2026-12-10"
 build_ref: "FC08 · pre-release 0.15.0"
-next_action: "DIGEST-001 — Verificare il nuovo snapshot del pilot nel solo shadow"
+next_action: "DIGEST-001 — Verificare la prima promozione automatica SVG LIVE"
 ---
 
 # DiGEST — Stato
 
-**Stato corrente — 09/12/2026.** Il [run shadow di Standing 01](https://github.com/BeerBelgio/DiGEST/actions/runs/48357354028) ha elaborato e rappresentato MERGES 120 dopo l’acquisizione avviata dall’owner. Il [ref shadow](https://github.com/BeerBelgio/DiGEST/tree/0bba336a2401e0e95e7836b2b49632aa1baebb43) e il Garden pubblico FC08 sono conservati su ref separati. Il prossimo controllo riguarda processed, represented e SVG per il pilot automatico in shadow. Recovery fermo. LIVE ed Evolution restano in HOLD.
+**Stato corrente — 10/12/2026.** Rendering automatico shadow qualificato con DES #17 e recupero #18 ([run 48595148600](https://github.com/BeerBelgio/DiGEST/actions/runs/48595148600)); MERGES 123. Rotazione Standing 03 riconciliata ([run 48597347481](https://github.com/BeerBelgio/DiGEST/actions/runs/48597347481)) senza modifica dello snapshot o SVG. [Recovery-shadow](https://github.com/BeerBelgio/DiGEST/tree/7fe525ed56dca2848817d19f4cca346adb76ed58) qualificato. MO01-C1: environment e Publisher App configurati secondo audit amministrativo owner/Echo; protezione profilo attiva verificata. FC08 pubblico invariato. Pubblicazione automatica e rollback reale NOT_RUN; LIVE da autorizzare separatamente. Evolution e Workbench HOLD.
+
+## Checkpoint Recovery del 09/12/2026
+
+**Stato al 09/12/2026.** Il [run shadow di Standing 01](https://github.com/BeerBelgio/DiGEST/actions/runs/48357354028) ha elaborato e rappresentato MERGES 120 dopo l’acquisizione avviata dall’owner. Il [ref shadow](https://github.com/BeerBelgio/DiGEST/tree/0bba336a2401e0e95e7836b2b49632aa1baebb43) e il Garden pubblico FC08 sono conservati su ref separati. Il prossimo controllo riguarda processed, represented e SVG per il pilot automatico in shadow. Recovery fermo. LIVE ed Evolution restano in HOLD.
 
 ## Checkpoint FC08 del 08/12/2026
 

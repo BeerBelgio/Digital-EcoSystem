@@ -9,6 +9,7 @@ Cronologia consolidata del progetto; non costituisce una nuova release o un cont
 - Ripristinati DOWNLOAD, UPDATE e UPDATE ALL. Il download dal catalogo reale è stato provato in Live. L’aggiornamento verso byte diversi e UPDATE ALL concorrente sono stati verificati a livello componente.
 - La review documenta 81/81 checksum del pacchetto completo, 21/21 della consegna di review e 45/45 file runtime. Ricostruzione e rollback dai diff verificati. Su Linux sono passati 18 gruppi di test dei componenti e cinque gruppi Project Resources. L’AMXD coincide con B1 e conserva 87 controlli Live funzionali, un gauge nascosto e uno Stored Only Blob.
 - Il trasferimento M5 ha coperto il ricollegamento manuale e il cold recall di Cellular Field su L2. Il primo salvataggio nativo di un Set senza nome passa al pilot Mirror. BG globale approvato in roadmap.
+- HELP pubblica allineata con [B4~M4L #9](https://github.com/BeerBelgio/b4-m4l/pull/9), Pages SUCCESS e H4 documentale OWNER ACCEPTED. Vedi [diario B4~M4L](../b4-m4l/CHANGELOG.md); nessun nuovo collaudo nativo o rilascio Bridge.
 
 ## 2026-12-08
 

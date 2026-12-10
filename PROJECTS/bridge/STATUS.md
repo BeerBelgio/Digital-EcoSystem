@@ -20,6 +20,8 @@ La prova di portabilità riguarda Cellular Field su L2, tra due installazioni is
 
 Mirror v1.0 è il primo pilot previsto per FX API v2. Il mandato è pronto e l’esecuzione deve ancora iniziare. I diritti di redistribuzione restano aperti in BRIDGE-003.
 
+[HELP pubblica Bridge](https://beerbelgio.github.io/b4-m4l/bridge/#help) aggiornata con B4~M4L #9, Pages SUCCESS e H4 documentale OWNER ACCEPTED (QA visuale 7/7 riferita dall'owner). Non è un nuovo gate nativo H1–H3 né una qualifica Intel, Mirror o distribuzione. Vedi [B4~M4L](../b4-m4l/STATUS.md).
+
 [Prossimi passi](NEXT-STEPS.md) · [Changelog ed evidenze](CHANGELOG.md) · [Roadmap](ROADMAP.md)
 
 **Ultima FINAL/baseline:** Nessuna release pubblica FINAL di Bridge.

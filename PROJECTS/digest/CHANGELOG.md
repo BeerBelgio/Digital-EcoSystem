@@ -2,6 +2,10 @@
 
 Cronologia consolidata; non costituisce nuove release o eventi attribuiti.
 
+## 2026-12-10
+- Shadow automatico qualificato, MERGES 123 rappresentato; Standing 03 riconciliata e publisher predisposto.
+- [Rendering #18](https://github.com/BeerBelgio/DiGEST/actions/runs/48595148600) e [riconciliazione Standing 03](https://github.com/BeerBelgio/DiGEST/actions/runs/48597347481) SUCCESS. Rotazione senza modifica SVG. MO01-C1 configurazione amministrativa accettata; FC08 pubblico invariato, promozione automatica e rollback reale NOT_RUN. Evolution / Workbench HOLD.
+
 ## 2026-12-08
 - FC08: Spatophillium LIVE sul profilo BeerBelgio; primo ciclo produttivo e accettazione owner conclusi.
 - PR #18–#20 consolidate; Centric, Real Consumer e Production Consumer qualificati nei rispettivi perimetri. Due esecuzioni native HTTPS e prova di equivalenza attestate; Cairo M5 FAIL storico preservato, sips accettato. Pubblicazione SVG e ABOUT con readback, rollback e visualizzazione owner confermata. A Stateless, dieci nuclei; nessuna automazione o credito. Pre-release 0.15.0 proposta; labor limae dopo LIVE.
