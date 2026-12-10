@@ -40,8 +40,8 @@ Tutte le attività aperte, ordinate per priorità, progetto e ID. UNVERIFIED ind
 | LOW | Da preparare | [WR-001](PROJECTS/window-recorder/NEXT-STEPS.md) | [Window Recorder](PROJECTS/window-recorder/STATUS.md) | MATTE | S | Definizione del prossimo mandato winREC |
 | UNVERIFIED | Da preparare | [BENCH-001](PROJECTS/benchmark-performance-tools/NEXT-STEPS.md) | [Benchmark & Performance Tools](PROJECTS/benchmark-performance-tools/STATUS.md) | MATTE / ECHO | UNVERIFIED | progettazione P2-C2 A/B guidata dentro Observer |
 | UNVERIFIED | Da preparare | [COT-003](PROJECTS/consequence-of-time/NEXT-STEPS.md) | [CONSEQUENCE OF TIME](PROJECTS/consequence-of-time/STATUS.md) | MATTE / ECHO | UNVERIFIED | Preparare R0 audit stock e percorso originale |
-| UNVERIFIED | Da preparare | [DATABRAG-001](PROJECTS/databrag/NEXT-STEPS.md) | [DataBrag](PROJECTS/databrag/STATUS.md) | ECHO | UNVERIFIED | Studiare attivazione dei sei contatori FROZEN |
-| UNVERIFIED | Da preparare | [DIGEST-001](PROJECTS/digest/NEXT-STEPS.md) | [DiGEST](PROJECTS/digest/STATUS.md) | MATTE / ECHO | UNVERIFIED | Preparare secondo ciclo produttivo e labor limae |
+| UNVERIFIED | Da preparare | [DATABRAG-001](PROJECTS/databrag/NEXT-STEPS.md) | [DataBrag](PROJECTS/databrag/STATUS.md) | ECHO | UNVERIFIED | Qualificare il primo relay automatico MERGES in shadow |
+| UNVERIFIED | Da preparare | [DIGEST-001](PROJECTS/digest/NEXT-STEPS.md) | [DiGEST](PROJECTS/digest/STATUS.md) | MATTE / ECHO | UNVERIFIED | Verificare il nuovo snapshot del pilot nel solo shadow |
 
 ## 02 / PROJECT STATUS
 
@@ -79,11 +79,11 @@ Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordi
 
 build_ref valorizzato è un indicatore documentale esistente, non un conteggio di build verificate. La definizione di artefatto identificato resta da approvare.
 
-**Impronta fonti dashboard (SHA-256):** b10486bc23a4. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
+**Impronta fonti dashboard (SHA-256):** 55ee8f1503a8. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
 
 Cicli di feedback, tempo di sviluppo e token: **non misurati**. Nessun dato privato viene esportato su profili pubblici.
 
-> Dashboard derivata da PROJECTS/*/{STATUS,NEXT-STEPS,CHANGELOG}.md. Ultima data delle osservazioni: **2026-12-08**. Una data di osservazione non è una verifica runtime.
+> Dashboard derivata da PROJECTS/*/{STATUS,NEXT-STEPS,CHANGELOG}.md. Ultima data delle osservazioni: **2026-12-09**. Una data di osservazione non è una verifica runtime.
 
 <!-- DES:DASHBOARD:END -->
 
