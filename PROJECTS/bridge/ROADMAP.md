@@ -41,12 +41,16 @@ Distinguere due FX in **due layer seriali** (A→B nel composito, ordine reversi
 
 Raccordo INDEX QA-03.1 (30/11/2026): 172/172 Serial Matrix riportati nel laboratorio INDEX, non test Bridge. In BRIDGE-009 preservare l’ordine dei due layer FX, l’identità e la history per istanza, l’isolamento degli errori e il budget/frame pacing; confrontare dry, singolo e seriale a risoluzione effettiva. Riutilizzare la metodologia INDEX e Bench4B senza assumere equivalenza fra browser standalone e host Max/Live. Doppio FX nello stesso layer richiede contratto distinto. Integrazione dei 38 FX solo dopo consolidamento INDEX e audit MIT/notice; nessun import automatico.
 
-Confronto INDEX successivo: Global 980/980 e Serial 172/172 per ciascuno dei due ambienti Intel/M5. Il candidato #19 resta in review UI; mantenere BRIDGE-009 subordinato al consolidamento INDEX e ai gate host autonomi.
+## BRIDGE-009 dopo Project Resources
 
-## Checkpoint INDEX 0.23.0
+Mirror v1.0 apre la qualifica degli export FX API v2. L’ordine di lavoro approvato prosegue con controlli toggle/choice e colori, Feedback/Melt con history per istanza, Blur multipass e FX seriali fra layer. I 38 FX entrano progressivamente in base alle capacità verificate. Il benchmark Bridge misurerà il comportamento dell’host. Intel rimane PENDING. La combinazione di due FX nello stesso layer rimane in HOLD.
 
-Handoff dei contratti FX, inventario e classi accettate disponibile. B0 riconciliazione documentale chiusa, prova sul clone locale ancora richiesta; B1 separato. Feedback (history, Light), Melt (Moderate), Blur (tre pass, Heavy) sono casi candidati, non benchmark Bridge. Preservare provenienza MIT OpenMosh; diritti host e redistribuzione distinti.
+### Background globale approvato, da implementare
 
-## Indipendenza implementativa — B0
+Il fondale opaco è opzionale e precede i cinque layer. Il toggle e il colore trovano posto in una sezione espandibile del pannello COLOR di L1. Lo stato è globale, persistente e inizialmente a controllo manuale. I parametri e i quattro colori disponibili a ciascun layer restano interamente dedicati al layer. Con BG attivo, un FX in L1 riceve il fondale come composito inferiore. CLEAR o HIDE di L1 agiscono sul layer e conservano il fondale. BG OFF ripristina il composito senza fondale aggiunto.
 
-Integrare nel B0 read-only l’inventario delle risorse stock effettive, anche embedded/transitive, e proporre il percorso originale delle sole componenti interessate. Non ereditare il grafo COT. Preservare 1.3 Testing e i contratti di layer, preflight, parametri, mapping, CLEAR/EMPTY, recall e history. OpenMosh MIT con notices non è una derivazione stock Ableton; il riuso del compositor INDEX PolyForm NC richiede decisione distinta. B1 e ogni implementazione richiedono GO dopo B0; nessuna nuova matrice benchmark INDEX.
+## Riferimenti INDEX e diritti
+
+Il confronto INDEX 0.23.0 comprende 980/980 acquisizioni Global e 172/172 Serial per ciascuno degli ambienti Intel e M5. Questi dati e le classi di costo di Feedback, Melt e Blur sono riferimenti per il futuro benchmark Bridge. Per i risultati del censimento e dell’audit B0 vedere il [changelog](CHANGELOG.md).
+
+Preservare la provenienza MIT e le notice OpenMosh. L’eventuale riuso del compositor INDEX PolyForm NC richiede una decisione distinta. BRIDGE-003 raccoglie la decisione sui diritti complessivi e sulla distribuzione.
