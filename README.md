@@ -51,7 +51,7 @@ Sintesi leggibile senza troncature; apri la scheda del progetto per build, evide
 |---|---|---|
 | [**Bridge**](PROJECTS/bridge/STATUS.md) | **FINAL:** Nessuna release FINAL<br>**In corso:** 1.3 Testing · Project Resources (M5) | CANDIDATE · CODEX |
 | [**Firme email**](PROJECTS/email-signatures/STATUS.md) | **FINAL:** Release 0.1.2<br>**In corso:** 0.1.2 FINAL | FINAL · MATTE |
-| [**INDEX HTML**](PROJECTS/index-html/STATUS.md) | **FINAL:** Release 0.23.0<br>**In corso:** 0.23.0 FINAL + INDEX Benchmark 0.4.0 FINAL | FINAL · MATTE |
+| [**INDEX HTML**](PROJECTS/index-html/STATUS.md) | **FINAL:** Release 0.25.0<br>**In corso:** 0.25.0 FINAL + INDEX Benchmark 0.4.0 FINAL | FINAL · MATTE |
 | [**B4~M4L**](PROJECTS/b4-m4l/STATUS.md) | **FINAL:** Release 0.13.3<br>**In corso:** 0.13.3 FINAL | FINAL · MATTE |
 | [**HUB / sonoDGTL**](PROJECTS/hub-sonodgtl/STATUS.md) | **FINAL:** Release 1.4.0<br>**In corso:** 1.4.0 FINAL | FINAL · MATTE |
 | [**Window Recorder**](PROJECTS/window-recorder/STATUS.md) | **FINAL:** Da verificare<br>**In corso:** Ricerca Gate B REV2 LAB | UNVERIFIED · MATTE |
@@ -68,8 +68,8 @@ Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordi
 - **2026-12-10 · [Bridge](PROJECTS/bridge/CHANGELOG.md)** — Project Resources accettata su M5 Testing come baseline di sviluppo.
 - **2026-12-10 · [DataBrag](PROJECTS/databrag/CHANGELOG.md)** — MERGES automatico shadow qualificato; recupero #18 e Standing 03 accettati, MERGES 123, FC08 pubblico invariato.
 - **2026-12-10 · [DiGEST](PROJECTS/digest/CHANGELOG.md)** — Shadow automatico qualificato, MERGES 123 rappresentato; Standing 03 riconciliata e publisher predisposto.
+- **2026-12-10 · [INDEX HTML](PROJECTS/index-html/CHANGELOG.md)** — [Release 0.25.0](https://github.com/BeerBelgio/index-html/releases/tag/0.25.0) FINAL / OWNER ACCEPTED, PR #21–#25 integrate;…
 - **2026-12-01 · [CONSEQUENCE OF TIME](PROJECTS/consequence-of-time/CHANGELOG.md)** — Indipendenza implementativa approvata: mapper originale come percorso principale, COT-003 rimane aperta e R0 audit da prepar…
-- **2026-12-01 · [INDEX HTML](PROJECTS/index-html/CHANGELOG.md)** — [Release 0.23.0](https://github.com/BeerBelgio/index-html/releases/tag/0.23.0) FINAL, Benchmark 0.4.0 FINAL, PR #16–#20 inte…
 - **2026-11-24 · [Window Recorder](PROJECTS/window-recorder/CHANGELOG.md)** — G1-TIME-MARKERS-01 MARKERS_INCONCLUSIVE: WAV 4ch all-zero e RIFF incoerente; non prova timing. Prossimo gate cattura nota →…
 - **2026-11-22 · [Benchmark & Performance Tools](PROJECTS/benchmark-performance-tools/CHANGELOG.md)** — P2-C2: direzione UX A/B guidata in Observer approvata, implementazione non autorizzata.
 
@@ -79,7 +79,7 @@ Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordi
 
 build_ref valorizzato è un indicatore documentale esistente, non un conteggio di build verificate. La definizione di artefatto identificato resta da approvare.
 
-**Impronta fonti dashboard (SHA-256):** 8232ee4ef05f. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
+**Impronta fonti dashboard (SHA-256):** 8834cb41f008. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
 
 Cicli di feedback, tempo di sviluppo e token: **non misurati**. Nessun dato privato viene esportato su profili pubblici.
 

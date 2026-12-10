@@ -2,6 +2,13 @@
 
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
 
+## 2026-12-10
+- [Release 0.25.0](https://github.com/BeerBelgio/index-html/releases/tag/0.25.0) FINAL / OWNER ACCEPTED, PR #21–#25 integrate; main/tag `81cf40aa1195c562eef03cb6e01339b526c81cdc`, tree `fe1ba809bbb1be11250c006ac6c0c324a49edb45`, head qualificato `a9b41df8c36b0f0a52b66015fdcf7c7e67453dc7`. [CI finale](https://github.com/BeerBelgio/index-html/actions/runs/48612237934) e [Pages](https://github.com/BeerBelgio/index-html/actions/runs/48612400962) SUCCESS. Candidata 0.24.0 superata senza release intermedia.
+- Editorial #22: overlay separato, documentazione inglese 58 tool / 393 controlli, nessuna modifica creativa. Background #21: sotto i cinque layer, input reale per FX, OFF iniziale, stato di sessione; nove verifiche LIVE Intel accettate secondo owner; M5 manuale NOT_RUN e overhead nativo non misurato.
+- Dual FX #23 e FIX01 #24: due FX WebGL2 seriali nello stesso layer, parametri, Wet e history indipendenti, rimozione e reset selettivi, sostituzione non distruttiva, rack A/B a tutta larghezza. Accettazione LIVE riferita dall'owner, tre prove FIX01 PASS; hardware non specificato.
+- Benchmark Gate 102/102, Editorial 28/28, Dual FX 21/21, Experimental A/B e HTTPS PASS documentati. Intermittenza B1 software cadence-accounting: primo FAIL, retry PASS senza modifica, causa non accertata. Benchmark 0.4.0 FINAL, 2.308 record, 20 generatori e 38 FX creativi invariati, contratto generatori v1.0 preservato; FX API v2 provvisoria. Nessuna nuova acquisizione prestazionale nativa o qualifica Bridge. [Note di consolidamento](https://github.com/BeerBelgio/index-html/blob/81cf40aa1195c562eef03cb6e01339b526c81cdc/docs/releases/0.25.0.md).
+- Raccordo Bridge: censimento dei 38 manifest e indirizzo owner di allocazione dinamica condivisa anziché due banche rigide da sei. Il porting host resta da progettare e qualificare dopo Mirror.
+
 ## 2026-12-01
 - [Release 0.23.0](https://github.com/BeerBelgio/index-html/releases/tag/0.23.0) FINAL, Benchmark 0.4.0 FINAL, PR #16–#20 integrate; 58 tool, 2.308 record accettati, relay assente dal main. Provenienza OpenMosh conservata; handoff Bridge separato.
 - Audit delle PR #16–#19: catena dipendente, relay legacy assente dal main e dagli head aggiornati #17–#19; #16 conserva il riferimento storico. Decisione owner: integrare le componenti mature prima di chiudere la review UI #19, senza ripristinare relay o duplicare contributi. Nessun merge o nuova release verificati a questo checkpoint.
