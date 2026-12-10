@@ -2,6 +2,19 @@
 
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
 
+## 2026-12-10
+
+- Project Resources accettata su M5 Testing come baseline di sviluppo.
+- Il progetto Ableton archivia le revisioni HTML per SHA-256 nella cartella Bridge/Revisions. I Set senza nome usano un deposito provvisorio persistente. Il runtime Bridge si installa separatamente.
+- Ripristinati DOWNLOAD, UPDATE e UPDATE ALL. Il download dal catalogo reale è stato provato in Live. L’aggiornamento verso byte diversi e UPDATE ALL concorrente sono stati verificati a livello componente.
+- La review documenta 81/81 checksum del pacchetto completo, 21/21 della consegna di review e 45/45 file runtime. Ricostruzione e rollback dai diff verificati. Su Linux sono passati 18 gruppi di test dei componenti e cinque gruppi Project Resources. L’AMXD coincide con B1 e conserva 87 controlli Live funzionali, un gauge nascosto e uno Stored Only Blob.
+- Il trasferimento M5 ha coperto il ricollegamento manuale e il cold recall di Cellular Field su L2. Il primo salvataggio nativo di un Set senza nome passa al pilot Mirror. BG globale approvato in roadmap.
+
+## 2026-12-08
+
+- **B0 accettato.** Riconciliata la derivata FX/CLEAR C del 20 novembre. I 38 FX INDEX censiti rispettano i limiti host di 12 parametri e quattro colori per layer. FX API v2 è ancora da qualificare. Nell’inventario esaminato non è stata confermata alcuna derivazione stock Ableton incorporata e non è emersa una sostituzione sul percorso critico.
+- **B1 accettato su M5 Testing.** Il preflight verifica il candidato prima di attivarlo. Con RENDER spento attende l’apertura volontaria. La revisione confermata è identificata per SHA-256. I 18 gruppi di test dei componenti e le prove Chromium/M5 coprono, nei rispettivi perimetri, pending e rifiuto, CLEAR/EMPTY, automazioni, MIDI, Remote/Mod e isolamento fra istanze. L’AMXD coincide con la derivata C. La limitazione di B1 ai LOAD locali è stata superata con Project Resources.
+
 ## 2026-12-01
 - Indipendenza implementativa approvata; audit stock integrato nel futuro B0, BRIDGE-003 resta aperta. Nessuna modifica della candidata 1.3 o autorizzazione B1.
 - Handoff INDEX 0.23.0 / Benchmark 0.4.0 FINAL; B0 ricognizione documentale read-only, verifica locale della derivata da completare. Nessuna modifica device o certificazione FX Bridge.

@@ -1,21 +1,25 @@
 ---
 project: "Bridge"
 phase: "CANDIDATE"
-work_state: "TO_PREPARE"
-next_owner: "MATTE / ECHO"
+work_state: "READY_FOR_CODEX"
+next_owner: "CODEX"
 priority: "MEDIUM"
 effort: "UNVERIFIED"
-observed_at: "2026-12-01"
-build_ref: "1.3 Testing · CANDIDATE"
-next_action: "BRIDGE-009 — Riconciliare B0 e audit stock"
+observed_at: "2026-12-10"
+build_ref: "1.3 Testing · Project Resources (M5)"
+next_action: "BRIDGE-009 — Qualificare Mirror v1.0 su FX API v2"
 ---
 
 # Bridge — Stato
 
-**Baseline documentale:** 01/12/2026 (handoff documentale, non nuova prova runtime). **Build:** 1.3 Testing · CANDIDATE. **Stato lavoro di riferimento:** TO_PREPARE.
+**Project Resources del 10 dicembre è la baseline di sviluppo accettata da Matte su M5 Testing.** Deriva da B1 e conserva l’identità dell’AMXD. La build resta CANDIDATE. La 1.3 sigillata e i precedenti checkpoint restano disponibili per il rollback.
 
-Candidata sigillata; QA nativo circoscritto accettato. BRIDGE-006 nativo scoped, BRIDGE-007 C0 sintetico, BRIDGE-008 Channel Relay/CLEAR e mapping accettati. API FX v2 INDEX non supportata; type/options preservati in test parser, non prova runtime. Portabilità completa e redistribuzione ancora aperte. Le evoluzioni INDEX/OpenMosh, WebGL2 v2, FX seriali e history reale sono requisiti futuri di BRIDGE-009; nessun porting o modifica della 1.3 dimostrati. Handoff INDEX 0.23.0 / Benchmark 0.4.0 acquisito; ricognizione B0 documentale chiusa, confronto con derivata locale e inventario runtime da verificare. B0 comprende anche audit delle eventuali risorse stock e proposta di sostituzione originale; BRIDGE-003 distribuzione resta aperta, senza attesa strategica di Ableton. B1 non autorizzato. Vedi [Roadmap](ROADMAP.md).
+Bridge conserva nel progetto Ableton le revisioni dei tool confermati con LOAD. Più Set nello stesso progetto condividono la stessa revisione. Save As in un altro progetto crea una copia indipendente. DOWNLOAD, UPDATE e UPDATE ALL alimentano la libreria generale. Il musicista sceglie quando attivare la revisione con LOAD, attraverso il preflight B1. Se il candidato è in attesa o viene rifiutato, il modulo attivo, i valori Live e il recall restano disponibili.
 
-[Prossimi passi](NEXT-STEPS.md) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md)
+La prova di portabilità riguarda Cellular Field su L2, tra due installazioni isolate sullo stesso M5. Dopo il ricollegamento manuale del device in File Manager, Live ha richiamato a freddo l’HTML esatto dall’archivio del progetto. Sul Set di prova sono stati verificati parametri, Macro, automazioni, configurazione MIDI e riferimenti di modulazione. Per il trasferimento attendere la conferma ARCHIVED e verificare la presenza delle risorse. Gli altri layer, le combinazioni di versioni e Intel richiedono prove proprie.
+
+Mirror v1.0 è il primo pilot previsto per FX API v2. Il mandato è pronto e l’esecuzione deve ancora iniziare. I diritti di redistribuzione restano aperti in BRIDGE-003.
+
+[Prossimi passi](NEXT-STEPS.md) · [Changelog ed evidenze](CHANGELOG.md) · [Roadmap](ROADMAP.md)
 
 **Ultima FINAL/baseline:** Nessuna release pubblica FINAL di Bridge.

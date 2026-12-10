@@ -1,14 +1,13 @@
 # Bridge — Prossimi passi
 
-## Azione immediata — BRIDGE-009 / Riconciliare B0 e audit stock
-- **Owner:** MATTE / ECHO · **Stato:** TO_PREPARE · **Priorità:** MEDIUM.
+## Azione immediata — BRIDGE-009 / Qualificare Mirror v1.0 su FX API v2
 
-BRIDGE-009 — INDEX consolidato. Eseguire il mandato B0 read-only sulla derivata reale, verificare identità e capacità, inventario dei 38 FX e audit delle eventuali risorse stock nel runtime, AMXD, Support, bpatcher, Freeze e dipendenze transitive; proporre il primo gate runtime e la sostituzione originale delle sole risorse interessate. Verificare cinque layer, 12 parametri/4 colori per layer e contratti approvati senza assumere le dipendenze COT. Nessun porting B1 autorizzato. Priorità Feedback, Melt e Blur per copertura delle diverse capacità; preservare 1.3 Testing sigillata. Serial FX INDEX non prova Bridge; doppio FX nello stesso layer HOLD. Vedi [Roadmap](ROADMAP.md). BRIDGE-003 rimane PAUSED per distribuzione fino al ciclo autorizzato.
+- **Owner:** CODEX · **Stato:** READY_FOR_CODEX · **Priorità:** MEDIUM.
 
+Partire dalla derivata Project Resources accettata il 10 dicembre. Come prima prova, salvare su M5 un Set aperto senza nome e verificare che la revisione provvisoria venga archiviata nel progetto. Per Mirror v1.0 usare l’export INDEX di riferimento e un adattatore single-pass stateless. Confrontare l’output grafico di Bridge e INDEX a parità di input e parametri. Verificare che LOAD, libreria, archivio del progetto e identità dei controlli Live conservino i comportamenti accettati. Il mandato è pronto per l’esecuzione.
 
 ## Azione in pausa — BRIDGE-003 / Diritti e decisione di distribuzione
+
 - **Owner:** MATTE / ECHO · **Stato:** PAUSED · **Priorità:** HIGH.
 
-Diritti di redistribuzione ancora UNKNOWN; indirizzo originale approvato, verifica coordinata con B0 nel prossimo ciclo. Non dipende più strategicamente dalla risposta Ableton. Nessuna autorizzazione di rilascio.
-
-Non costituisce GO esecutivo. Verificare lo stato corrente e le autorizzazioni prima di agire.
+L’audit B0 è concluso. La decisione di redistribuzione richiede ancora la verifica dei diritti complessivi del prodotto.
