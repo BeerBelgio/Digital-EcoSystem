@@ -5,14 +5,18 @@ work_state: "TO_PREPARE"
 next_owner: "ECHO"
 priority: "UNVERIFIED"
 effort: "UNVERIFIED"
-observed_at: "2026-12-08"
+observed_at: "2026-12-09"
 build_ref: "FC08 · pre-release 0.9.0"
-next_action: "DATABRAG-001 — Studiare attivazione dei sei contatori FROZEN"
+next_action: "DATABRAG-001 — Qualificare il primo relay automatico MERGES in shadow"
 ---
 
 # DataBrag — Stato
 
-**Stato corrente — 08/12/2026:** FC08 FIRST PRODUCTION SNAPSHOT DES ACCEPTED. [Main qualificato](https://github.com/BeerBelgio/DataBrag/tree/bd360b2517733285ff5518eb5f81b7a6034ef74f), PR #14–#17 integrate. Prima acquisizione informativa accettata con limiti storici NOT_RECORDED preservati; writer sintetico e safety/audit qualificati, adattatore first-publication 100/100 hosted. [Run 47537195814](https://github.com/BeerBelgio/DataBrag/actions/runs/47537195814) SUCCESS attempt 1 (plan, publish, postcheck); [snapshot pubblico immutabile](https://github.com/BeerBelgio/DataBrag/blob/9f47a9f9501ab21c8c95ffa9a47f66f31158ca64/snapshots/current.json) esatto, cutoff 04/12/2026, 6 BASELINE_ONLY/FROZEN e 2 FULL/QUALIFIED_SCOPE. Cleanup dei due secret temporanei confermato dall'owner; private rebinding A chiuso, launcher non attivato. Nessuna nuova acquisizione, credito o automazione implicita. Studio Counter Activation avviato dall'owner; aggiornamenti incrementali e automazione da qualificare. [Pre-release 0.9.0 pubblicata](https://github.com/BeerBelgio/DataBrag/releases/tag/0.9.0) per consolidare FC08. Fase CANDIDATE invariata.
+**Stato corrente — 09/12/2026.** Il Recovery shadow ha rappresentato un solo incremento MERGES (119 → 120) per la [PR DES #15](https://github.com/BeerBelgio/Digital-EcoSystem/pull/15). Il ciclo è stato avviato dall’owner e il [replay](https://github.com/BeerBelgio/DataBrag/actions/runs/48357986278) ha preservato credito e checkpoint. La [sonda Intake](https://github.com/BeerBelgio/Digital-EcoSystem/actions/runs/48373679456) ha qualificato trasporto e revoca in un ambiente isolato. Restano da qualificare il relay su un evento reale e il primo incremento automatico in shadow. Recovery fermo, relay disabilitato, FC08 pubblico invariato.
+
+## Checkpoint FC08 del 08/12/2026
+
+**Verifica FC08:** FC08 FIRST PRODUCTION SNAPSHOT DES ACCEPTED. [Main qualificato](https://github.com/BeerBelgio/DataBrag/tree/bd360b2517733285ff5518eb5f81b7a6034ef74f), PR #14–#17 integrate. Prima acquisizione informativa accettata con limiti storici NOT_RECORDED preservati; writer sintetico e safety/audit qualificati, adattatore first-publication 100/100 hosted. [Run 47537195814](https://github.com/BeerBelgio/DataBrag/actions/runs/47537195814) SUCCESS attempt 1 (plan, publish, postcheck); [snapshot pubblico immutabile](https://github.com/BeerBelgio/DataBrag/blob/9f47a9f9501ab21c8c95ffa9a47f66f31158ca64/snapshots/current.json) esatto, cutoff 04/12/2026, 6 BASELINE_ONLY/FROZEN e 2 FULL/QUALIFIED_SCOPE. Cleanup dei due secret temporanei confermato dall'owner; private rebinding A chiuso, launcher non attivato. Nessuna nuova acquisizione, credito o automazione implicita. Studio Counter Activation avviato dall'owner; aggiornamenti incrementali e automazione da qualificare. [Pre-release 0.9.0 pubblicata](https://github.com/BeerBelgio/DataBrag/releases/tag/0.9.0) per consolidare FC08. Fase CANDIDATE invariata.
 
 ## Checkpoint storico precedente a FC08
 
