@@ -2,6 +2,9 @@
 name: Recovery source notice
 on:
   workflow_call:
+    secrets:
+      RECOVERY_INTAKE_PRIVATE_KEY:
+        required: true
     inputs:
       repository_id:
         required: true
@@ -77,9 +80,20 @@ jobs:
           if test -s "$RUNNER_TEMP/recovery-notice.json"; then
             echo 'dispatch=yes' >> "$GITHUB_OUTPUT"
           fi
+      - name: Require Intake environment secret before token mint
+        id: intake_secret
+        if: steps.locator.outputs.dispatch == 'yes'
+        shell: bash
+        env:
+          INTAKE_PRIVATE_KEY: ${{ secrets.RECOVERY_INTAKE_PRIVATE_KEY }}
+        run: |
+          if [[ ! "$INTAKE_PRIVATE_KEY" =~ [^[:space:]] ]]; then
+            printf '%s\n' '::error::Intake environment secret unavailable'
+            exit 1
+          fi
       - uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc
         id: app
-        if: steps.locator.outputs.dispatch == 'yes'
+        if: steps.locator.outputs.dispatch == 'yes' && steps.intake_secret.outcome == 'success'
         with:
           client-id: ${{ vars.RECOVERY_INTAKE_CLIENT_ID }}
           private-key: ${{ secrets.RECOVERY_INTAKE_PRIVATE_KEY }}

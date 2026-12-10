@@ -14,5 +14,7 @@ jobs:
       github.repository_id == '1478953693' && vars.RECOVERY_SOURCE_ENABLED == 'yes' &&
       (github.event_name != 'pull_request_target' || github.event.pull_request.merged)
     uses: ./.github/workflows/recovery-source.yml
+    secrets:
+      RECOVERY_INTAKE_PRIVATE_KEY: ${{ secrets.RECOVERY_INTAKE_PRIVATE_KEY }}
     with:
       repository_id: '1478953693'
