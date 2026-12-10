@@ -5,21 +5,25 @@ work_state: "TO_PREPARE"
 next_owner: "MATTE"
 priority: "MEDIUM"
 effort: "S"
-observed_at: "2026-12-01"
-build_ref: "0.23.0 FINAL + INDEX Benchmark 0.4.0 FINAL"
+observed_at: "2026-12-10"
+build_ref: "0.25.0 FINAL + INDEX Benchmark 0.4.0 FINAL"
 next_action: "INDEX-002 — Valutare il mandato CF-001"
 ---
 
 # INDEX HTML — Stato
 
-**Baseline documentale:** 01/12/2026. **Build:** 0.23.0 FINAL; INDEX Benchmark 0.4.0 FINAL. **Stato lavoro:** TO_PREPARE.
+**Baseline documentale:** 10/12/2026. **Build:** 0.25.0 FINAL; INDEX Benchmark 0.4.0 FINAL. **Stato lavoro:** TO_PREPARE.
 
-[Release 0.23.0](https://github.com/BeerBelgio/index-html/releases/tag/0.23.0), tag verificato sul [main](https://github.com/BeerBelgio/index-html/tree/84a4f98e7d17ece7f05633d69984bac21523f828), [#16](https://github.com/BeerBelgio/index-html/pull/16) OpenMosh, [#17](https://github.com/BeerBelgio/index-html/pull/17) integrazione, [#18](https://github.com/BeerBelgio/index-html/pull/18) QA, [#19](https://github.com/BeerBelgio/index-html/pull/19) benchmark e [#20](https://github.com/BeerBelgio/index-html/pull/20) release integrate. Relay legacy assente dal tree finale. 20 generatori originali e 38 FX OpenMosh MIT con provenienza esterna preservata; cinque layer, API FX v2 provvisoria, toggle/choice. Contratto generatori v1.0 invariato.
+[Precedente release 0.23.0](https://github.com/BeerBelgio/index-html/releases/tag/0.23.0), tag verificato sul [main](https://github.com/BeerBelgio/index-html/tree/84a4f98e7d17ece7f05633d69984bac21523f828), [#16](https://github.com/BeerBelgio/index-html/pull/16) OpenMosh, [#17](https://github.com/BeerBelgio/index-html/pull/17) integrazione, [#18](https://github.com/BeerBelgio/index-html/pull/18) QA, [#19](https://github.com/BeerBelgio/index-html/pull/19) benchmark e [#20](https://github.com/BeerBelgio/index-html/pull/20) release integrate. Relay legacy assente dal tree finale. 20 generatori originali e 38 FX OpenMosh MIT con provenienza esterna preservata; cinque layer, API FX v2 provvisoria, toggle/choice. Contratto generatori v1.0 invariato.
+
+[Release 0.25.0 — Editorial Completion, Background & Dual FX](https://github.com/BeerBelgio/index-html/releases/tag/0.25.0) FINAL / OWNER ACCEPTED; main/tag `81cf40aa1195c562eef03cb6e01339b526c81cdc`, tree `fe1ba809bbb1be11250c006ac6c0c324a49edb45`, head qualificato `a9b41df8c36b0f0a52b66015fdcf7c7e67453dc7`. PR #21–#25 integrate, [CI finale 48612237934](https://github.com/BeerBelgio/index-html/actions/runs/48612237934) e [Pages 48612400962](https://github.com/BeerBelgio/index-html/actions/runs/48612400962) SUCCESS. Solo main e nessuna PR aperta al checkpoint. Candidata 0.24.0 superata senza release intermedia. Le [note di consolidamento](https://github.com/BeerBelgio/index-html/blob/81cf40aa1195c562eef03cb6e01339b526c81cdc/docs/releases/0.25.0.md) conservano l'intestazione candidate anteriore alla promozione; il tag e la release ufficiale attestano la FINAL.
+
+Editorial Completion, INDEX-BG-001 e INDEX-DUAL-FX-001/FIX01 conclusi: overlay editoriale inglese per 58 tool e 393 controlli, background opzionale sotto i cinque layer (OFF iniziale, stato di sessione), due FX WebGL2 seriali per layer con parametri, Wet e history indipendenti, sostituzione non distruttiva, rimozione e reset selettivi, UI A/B a tutta larghezza. Nove prove BG Intel e tre verifiche FIX01 LIVE accettate secondo owner; M5 BG manuale NOT_RUN, hardware Dual FX non specificato. Nessuna nuova acquisizione prestazionale nativa. Benchmark Gate 102/102, Editorial 28/28, Dual FX 21/21, Experimental A/B e inizializzazione HTTPS PASS documentati. Intermittenza B1 software cadence-accounting: FAIL iniziale, PASS al retry senza modifica, causa non accertata. Creatività dei 20 generatori e 38 FX invariata; contratto generatori v1.0 preservato, FX API v2 provvisoria.
 
 QA-02.1: 1.402 acquisizioni storiche, 38/38 FX visibili almeno in una configurazione. Global Intel/M5 980/980 ciascuno; Serial 172/172 ciascuno; paired Intel 4/4. Dataset accettato: 2.308 record PASS, 58 revisioni, classificazione approvata (generatori 8 Light, 2 Moderate, 4 Heavy, 6 Intensive; FX 26/9/2/1). Risultati circoscritti a due ambienti e default FHD60; pipeline FPS non equivale a monitor FPS. [Dataset e metodologia](https://github.com/BeerBelgio/index-html/blob/7a4925af0fa053a01c99ac0dc6b96784a6558269/performance/COMPARISON.md).
 
-Benchmark 0.4.0 FINAL, browser-local, export volontari, import maintainer; raccolta comunitaria automatizzata cancellata. UI accettata, gate integrazione 92/92 documentato; nessuna nuova matrice o prova A/B implicita. Compatibilità Bridge/FX e parità GPU/browser estesa non certificate; CF-001 e doppio FX nello stesso layer restano separati. Il ciclo corrente INDEX è concluso.
+Benchmark 0.4.0 FINAL, browser-local, export volontari, import maintainer; raccolta comunitaria automatizzata cancellata. UI accettata, gate integrazione 92/92 documentato; nessuna nuova matrice o prova A/B implicita. Compatibilità Bridge/FX e parità GPU/browser estesa non certificate. Dual FX nello stesso layer è accettato in INDEX 0.25.0, non in Bridge. CF-001 resta aperto, senza diagnosi causale definitiva. Il ciclo release INDEX è concluso; ottimizzazione e nuovi strumenti sono direzioni successive.
 
 [Prossimi passi](NEXT-STEPS.md) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md)
 
-**Ultima FINAL/baseline:** GitHub Release 0.23.0.
+**Ultima FINAL/baseline:** GitHub Release 0.25.0.

@@ -7,6 +7,6 @@ INDEX-002 / CF-001 resta aperto con identità invariata.
 
 ### Priorità operativa INDEX (non nuovo ID censito)
 
-Ciclo 0.23.0 / Benchmark 0.4.0 concluso. Preservare baseline e provenance OpenMosh; nessun nuovo benchmark senza regressione concreta o cambiamento del motore. Handoff Bridge consegnato, porting e certificazione host separati. CF-001 rimane il solo ID aperto, senza nuovo mandato. Due FX nello stesso layer HOLD.
+Ciclo 0.25.0 / Benchmark 0.4.0 concluso. Priorità owner: Code Optimization con Experimental A/B; generatori Lava Lamp, Cassini Flow, poi gli altri candidati classificati; FX Relief, Blur, Fiber Displace; Native Audio-Driven Tools con ingresso audio diretto, waveform e FFT, distinti dall'attuale audio[]. Preservare baseline e provenance OpenMosh; nessuna nuova acquisizione benchmark senza motivazione tecnica. Background e Dual FX chiusi in INDEX; porting e certificazione host Bridge separati. CF-001 rimane il solo ID aperto, senza diagnosi causale definitiva o nuovo mandato. Le nuove priorità sono indirizzi di lavoro, non nuovi ID o autorizzazioni esecutive.
 
 Non costituisce GO esecutivo. Verificare lo stato corrente e le autorizzazioni prima di agire.
