@@ -1,0 +1,13 @@
+{
+  "schema": "DES_ATTRIBUTION_V1",
+  "repository_id": 1478953693,
+  "pull_request": 17,
+  "mandate_ref": "DES-RELAY-FIX01-FINAL-20261210",
+  "executor_role": "OWNER_DELEGATED",
+  "executors": [
+    "Codex"
+  ],
+  "collaboration": "NONE_DECLARED",
+  "acceptance": "OWNER_AUTHENTICATED_MERGE",
+  "scope": "EXACT_PR_HEAD"
+}
