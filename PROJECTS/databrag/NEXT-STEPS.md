@@ -1,9 +1,9 @@
 # DataBrag — Prossimi passi
 
-## Azione immediata — DATABRAG-001 / Qualificare il primo relay automatico MERGES in shadow
+## Azione immediata — DATABRAG-001 / Verificare il primo ciclo automatico MERGES LIVE
 - **Owner:** ECHO · **Stato:** TO_PREPARE · **Priorità:** UNVERIFIED.
 
-La qualificazione hosted di Intake e il cleanup dei ref di prova sono conclusi. Dopo un GO separato, riconciliare il rinnovo MERGES-only sullo shadow 120, poi qualificare il relay DES su push a main fino alla ricevuta shadow DiGEST. Richiedere un solo nuovo gruppo MERGES, replay senza nuovo credito e readback FC08 immutato. Gli altri contatori storici e GPR conservano i perimetri già registrati.
+Pilot automatico shadow, recupero #18 e Standing 03 conclusi. Dopo GO owner distinto, verificare il primo merge DES qualificato in esercizio LIVE: un solo nuovo gruppo MERGES (123 → 124 atteso), snapshot-output esatto, handoff DiGEST, readback e replay senza nuovo credito. In caso di esito parziale sospendere e riconciliare. Gli altri contatori storici e GPR conservano i perimetri già registrati.
 
 ### Riferimento FC08 e perimetro storico
 

@@ -1,9 +1,9 @@
 # DiGEST — Prossimi passi
 
-## Azione immediata — DIGEST-001 / Verificare il nuovo snapshot del pilot nel solo shadow
+## Azione immediata — DIGEST-001 / Verificare la prima promozione automatica SVG LIVE
 - **Owner:** MATTE / ECHO · **Stato:** TO_PREPARE · **Priorità:** UNVERIFIED.
 
-Dopo un GO separato, attendere il primo successore del relay DataBrag e verificare la ricevuta, il binding exact-pin e l’SVG sul solo ref recovery-shadow. Confermare che il replay non inneschi un nuovo handoff e che FC08 pubblico sia immutato. Labor limae ed Evolution restano separati.
+Shadow qualificato, Standing 03 riconciliata e publisher amministrativamente predisposto. Dopo GO owner distinto, verificare il primo successore LIVE: binding exact-pin, snapshot pubblico, SVG già renderizzato, promozione fast-forward e readback pubblico. Replay senza nuovo credito o modifica artistica indebita; in caso di esito parziale sospendere e riconciliare. Labor limae, Evolution e Workbench restano separati.
 
 ### Riferimento FC08 e perimetro storico
 
