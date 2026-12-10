@@ -40,8 +40,8 @@ Tutte le attività aperte, ordinate per priorità, progetto e ID. UNVERIFIED ind
 | LOW | Da preparare | [WR-001](PROJECTS/window-recorder/NEXT-STEPS.md) | [Window Recorder](PROJECTS/window-recorder/STATUS.md) | MATTE | S | Definizione del prossimo mandato winREC |
 | UNVERIFIED | Da preparare | [BENCH-001](PROJECTS/benchmark-performance-tools/NEXT-STEPS.md) | [Benchmark & Performance Tools](PROJECTS/benchmark-performance-tools/STATUS.md) | MATTE / ECHO | UNVERIFIED | progettazione P2-C2 A/B guidata dentro Observer |
 | UNVERIFIED | Da preparare | [COT-003](PROJECTS/consequence-of-time/NEXT-STEPS.md) | [CONSEQUENCE OF TIME](PROJECTS/consequence-of-time/STATUS.md) | MATTE / ECHO | UNVERIFIED | Preparare R0 audit stock e percorso originale |
-| UNVERIFIED | Da preparare | [DATABRAG-001](PROJECTS/databrag/NEXT-STEPS.md) | [DataBrag](PROJECTS/databrag/STATUS.md) | ECHO | UNVERIFIED | Qualificare il primo relay automatico MERGES in shadow |
-| UNVERIFIED | Da preparare | [DIGEST-001](PROJECTS/digest/NEXT-STEPS.md) | [DiGEST](PROJECTS/digest/STATUS.md) | MATTE / ECHO | UNVERIFIED | Verificare il nuovo snapshot del pilot nel solo shadow |
+| UNVERIFIED | Da preparare | [DATABRAG-001](PROJECTS/databrag/NEXT-STEPS.md) | [DataBrag](PROJECTS/databrag/STATUS.md) | ECHO | UNVERIFIED | Verificare il primo ciclo automatico MERGES LIVE |
+| UNVERIFIED | Da preparare | [DIGEST-001](PROJECTS/digest/NEXT-STEPS.md) | [DiGEST](PROJECTS/digest/STATUS.md) | MATTE / ECHO | UNVERIFIED | Verificare la prima promozione automatica SVG LIVE |
 
 ## 02 / PROJECT STATUS
 
@@ -64,14 +64,14 @@ Sintesi leggibile senza troncature; apri la scheda del progetto per build, evide
 
 Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordinati cronologicamente tra loro.
 
+- **2026-12-10 · [B4~M4L](PROJECTS/b4-m4l/CHANGELOG.md)** — PR #9 integrata: HELP Bridge allineata ai checkpoint M5 di dicembre; Pages SUCCESS e H4 documentale accettato.
 - **2026-12-10 · [Bridge](PROJECTS/bridge/CHANGELOG.md)** — Project Resources accettata su M5 Testing come baseline di sviluppo.
-- **2026-12-08 · [DataBrag](PROJECTS/databrag/CHANGELOG.md)** — FC08: primo snapshot produttivo pubblicato e accettato; sei contatori FROZEN, due FULL.
-- **2026-12-08 · [DiGEST](PROJECTS/digest/CHANGELOG.md)** — FC08: Spatophillium LIVE sul profilo BeerBelgio; primo ciclo produttivo e accettazione owner conclusi.
+- **2026-12-10 · [DataBrag](PROJECTS/databrag/CHANGELOG.md)** — MERGES automatico shadow qualificato; recupero #18 e Standing 03 accettati, MERGES 123, FC08 pubblico invariato.
+- **2026-12-10 · [DiGEST](PROJECTS/digest/CHANGELOG.md)** — Shadow automatico qualificato, MERGES 123 rappresentato; Standing 03 riconciliata e publisher predisposto.
 - **2026-12-01 · [CONSEQUENCE OF TIME](PROJECTS/consequence-of-time/CHANGELOG.md)** — Indipendenza implementativa approvata: mapper originale come percorso principale, COT-003 rimane aperta e R0 audit da prepar…
 - **2026-12-01 · [INDEX HTML](PROJECTS/index-html/CHANGELOG.md)** — [Release 0.23.0](https://github.com/BeerBelgio/index-html/releases/tag/0.23.0) FINAL, Benchmark 0.4.0 FINAL, PR #16–#20 inte…
 - **2026-11-24 · [Window Recorder](PROJECTS/window-recorder/CHANGELOG.md)** — G1-TIME-MARKERS-01 MARKERS_INCONCLUSIVE: WAV 4ch all-zero e RIFF incoerente; non prova timing. Prossimo gate cattura nota →…
 - **2026-11-22 · [Benchmark & Performance Tools](PROJECTS/benchmark-performance-tools/CHANGELOG.md)** — P2-C2: direzione UX A/B guidata in Observer approvata, implementazione non autorizzata.
-- **2026-11-20 · [B4~M4L](PROJECTS/b4-m4l/CHANGELOG.md)** — PR #8 allineamento documentale dopo navigazione Bridge/COT (#6/#7); HELP COT H4 accettato secondo owner, 0.1.7 device non pr…
 
 ## 04 / DEVELOPMENT ACTIVITY
 
@@ -79,7 +79,7 @@ Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordi
 
 build_ref valorizzato è un indicatore documentale esistente, non un conteggio di build verificate. La definizione di artefatto identificato resta da approvare.
 
-**Impronta fonti dashboard (SHA-256):** 3d8fa15b5a4d. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
+**Impronta fonti dashboard (SHA-256):** 8232ee4ef05f. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
 
 Cicli di feedback, tempo di sviluppo e token: **non misurati**. Nessun dato privato viene esportato su profili pubblici.
 
