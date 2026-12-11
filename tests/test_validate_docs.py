@@ -96,3 +96,26 @@ class DocumentValidationTests(unittest.TestCase):
     def test_allowed_attribution_probe_path(self):
         (self.ci_dir() / 'attribution-probe.yml').write_text('name: Probe\n')
         self.assertFalse(self.errs())
+
+    def mc01_dir(self):
+        p = self.root / 'SYSTEM' / 'ATTRIBUTION' / 'MC01' / 'v1'
+        p.mkdir(parents=True)
+        return p
+    def test_allowed_mc01_workflow(self):
+        (self.ci_dir() / 'mc01-attribution-v1.yml').write_text('name: MC01\n')
+        self.assertFalse(self.errs())
+    def test_allowed_mc01_exact_verifier(self):
+        (self.mc01_dir() / 'mc01_probe.py').write_text('# candidate\n')
+        self.assertFalse(self.errs())
+    def test_mc01_other_python_rejected(self):
+        (self.mc01_dir() / 'other.py').write_text('# unexpected\n')
+        self.assertTrue(self.errs())
+    def test_mc01_verifier_symlink_rejected(self):
+        (self.mc01_dir() / 'mc01_probe.py').symlink_to(self.root/'README.md')
+        self.assertTrue(self.errs())
+    def test_mc01_verifier_token_rejected(self):
+        (self.mc01_dir() / 'mc01_probe.py').write_text('ghp_'+'a'*36)
+        self.assertTrue(self.errs())
+    def test_mc01_unknown_workflow_rejected(self):
+        (self.ci_dir() / 'mc01-attribution-v2.yml').write_text('name: Unexpected\n')
+        self.assertTrue(self.errs())
