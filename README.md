@@ -35,7 +35,7 @@ Tutte le attività aperte, ordinate per priorità, progetto e ID. UNVERIFIED ind
 | Priorità | Stato | ID / scheda | Progetto | Prossimo responsabile | Effort | Prossima azione |
 |---|---|---|---|---|---|---|
 | HIGH | In pausa | [BRIDGE-003](PROJECTS/bridge/NEXT-STEPS.md) | [Bridge](PROJECTS/bridge/STATUS.md) | MATTE / ECHO | — | Diritti e decisione di distribuzione |
-| MEDIUM | Pronto per Codex | [BRIDGE-010](PROJECTS/bridge/NEXT-STEPS.md) | [Bridge](PROJECTS/bridge/STATUS.md) | CODEX | UNVERIFIED | Qualificare controlli discreti e colore su FX API v2 |
+| MEDIUM | Pronto per Codex | [BRIDGE-011](PROJECTS/bridge/NEXT-STEPS.md) | [Bridge](PROJECTS/bridge/STATUS.md) | CODEX | UNVERIFIED | Qualificare history per istanza con Feedback e Melt |
 | MEDIUM | Da preparare | [INDEX-002](PROJECTS/index-html/NEXT-STEPS.md) | [INDEX HTML](PROJECTS/index-html/STATUS.md) | MATTE → CODEX | S | Valutare il mandato CF-001 |
 | LOW | Da preparare | [WR-001](PROJECTS/window-recorder/NEXT-STEPS.md) | [Window Recorder](PROJECTS/window-recorder/STATUS.md) | MATTE | S | Definizione del prossimo mandato winREC |
 | UNVERIFIED | Da preparare | [BENCH-001](PROJECTS/benchmark-performance-tools/NEXT-STEPS.md) | [Benchmark & Performance Tools](PROJECTS/benchmark-performance-tools/STATUS.md) | MATTE / ECHO | UNVERIFIED | progettazione P2-C2 A/B guidata dentro Observer |
@@ -49,7 +49,7 @@ Sintesi leggibile senza troncature; apri la scheda del progetto per build, evide
 
 | Progetto | Baseline / build in corso | Fase · Owner |
 |---|---|---|
-| [**Bridge**](PROJECTS/bridge/STATUS.md) | **FINAL:** Nessuna release FINAL<br>**In corso:** 1.3 Testing · Mirror v1.0 (M5) | CANDIDATE · CODEX |
+| [**Bridge**](PROJECTS/bridge/STATUS.md) | **FINAL:** Nessuna release FINAL<br>**In corso:** 1.3 Testing · Stateless Controls & Color (M5) | CANDIDATE · CODEX |
 | [**Firme email**](PROJECTS/email-signatures/STATUS.md) | **FINAL:** Release 0.1.2<br>**In corso:** 0.1.2 FINAL | FINAL · MATTE |
 | [**INDEX HTML**](PROJECTS/index-html/STATUS.md) | **FINAL:** Release 0.25.0<br>**In corso:** 0.25.0 FINAL + INDEX Benchmark 0.4.0 FINAL | FINAL · MATTE |
 | [**B4~M4L**](PROJECTS/b4-m4l/STATUS.md) | **FINAL:** Release 0.13.3<br>**In corso:** 0.13.3 FINAL | FINAL · MATTE |
@@ -64,7 +64,7 @@ Sintesi leggibile senza troncature; apri la scheda del progetto per build, evide
 
 Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordinati cronologicamente tra loro.
 
-- **2026-12-11 · [Bridge](PROJECTS/bridge/CHANGELOG.md)** — BRIDGE-009 Mirror v1.0 OWNER ACCEPTED su M5 Testing; nuova baseline di sviluppo, Project Resources preservata per rollback.
+- **2026-12-11 · [Bridge](PROJECTS/bridge/CHANGELOG.md)** — BRIDGE-010 Stateless Controls & Color OWNER ACCEPTED su M5 Testing; nuova baseline di sviluppo, Mirror v1.0 preservato per r…
 - **2026-12-11 · [DataBrag](PROJECTS/databrag/CHANGELOG.md)** — MC01-A studio coordinato accettato; MC01-P consegnato, direzione GitHub-first e attribuzione OWNER/OWNER_DELEGATED per COMMI…
 - **2026-12-11 · [DiGEST](PROJECTS/digest/CHANGELOG.md)** — MC01-A Consumer Readiness accettata: 5/5 supportati da code review, renderer invariato; matrice MC-C01–MC-C07 da qualificare…
 - **2026-12-10 · [B4~M4L](PROJECTS/b4-m4l/CHANGELOG.md)** — PR #9 integrata: HELP Bridge allineata ai checkpoint M5 di dicembre; Pages SUCCESS e H4 documentale accettato.
@@ -79,7 +79,7 @@ Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordi
 
 build_ref valorizzato è un indicatore documentale esistente, non un conteggio di build verificate. La definizione di artefatto identificato resta da approvare.
 
-**Impronta fonti dashboard (SHA-256):** 737ea7289ef7. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
+**Impronta fonti dashboard (SHA-256):** 57b2014108a0. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
 
 Cicli di feedback, tempo di sviluppo e token: **non misurati**. Nessun dato privato viene esportato su profili pubblici.
 
