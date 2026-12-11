@@ -1,10 +1,16 @@
 # Bridge — Prossimi passi
 
-## Azione immediata — BRIDGE-009 / Qualificare Mirror v1.0 su FX API v2
+## Azione immediata — BRIDGE-010 / Qualificare controlli discreti e colore su FX API v2
 
 - **Owner:** CODEX · **Stato:** READY_FOR_CODEX · **Priorità:** MEDIUM.
 
-Partire dalla derivata Project Resources accettata il 10 dicembre. Come prima prova, salvare su M5 un Set aperto senza nome e verificare che la revisione provvisoria venga archiviata nel progetto. Per Mirror v1.0 usare l’export INDEX di riferimento e un adattatore single-pass stateless. Confrontare l’output grafico di Bridge e INDEX a parità di input e parametri. Verificare che LOAD, libreria, archivio del progetto e identità dei controlli Live conservino i comportamenti accettati. Il mandato è pronto per l’esecuzione. INDEX 0.25.0 FINAL è il nuovo riferimento documentale; non sostituire l'export Mirror v1.0 qualificando implicitamente nuovi byte. Background e Dual FX di INDEX non modificano il perimetro del pilot. L'allocazione dinamica condivisa dei controlli per il futuro Dual FX Bridge è un indirizzo approvato, non un mandato esecutivo.
+Partire dalla derivata Mirror accettata l’11 dicembre. Qualificare Channel Split v1.0 (choice), Grain v1.0 (toggle/choice e tempo) e Duotone v1.0 (due colori) con adapter single-pass stateless, pin esatti e parity INDEX 0.23.0. I tre blob sono identici in INDEX 0.25.0 secondo la riconciliazione Bridge. Preservare identità Live, preflight B1, archivio creativo e rollback. Nessuna estensione automatica al catalogo, history, multipass, serial FX, Dual FX o BG. Mandato pronto.
+
+## Azione in coda — BRIDGE-009 / Qualificare Mirror v1.0 su FX API v2
+
+- **Owner:** CODEX · **Stato:** DONE · **Priorità:** MEDIUM.
+
+Mirror v1.0 OWNER ACCEPTED su M5 Testing. Primo salvataggio Set senza nome qualificato; LOAD con RENDER in primo piano. Vedere [changelog](CHANGELOG.md) per prove e limiti; Intel e altri FX non qualificati. Project Resources preservata per rollback.
 
 ## Azione in pausa — BRIDGE-003 / Diritti e decisione di distribuzione
 

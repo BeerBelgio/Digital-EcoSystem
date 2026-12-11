@@ -3,7 +3,7 @@
 | Percorso | Stato / prossima condizione |
 |---|---|
 | INDEX | 0.25.0 FINAL e Benchmark 0.4.0 FINAL; Background e Dual FX accettati in INDEX; ottimizzazione A/B, CF-001 separato |
-| Bridge | 1.3 Testing / Project Resources M5 accettata; B0/B1 conclusi, Intel PENDING; BRIDGE-009 Mirror v1.0, BG e allocazione dinamica come direzioni host; diritti BRIDGE-003 separati |
+| Bridge | 1.3 Testing / Mirror v1.0 M5 OWNER ACCEPTED (BRIDGE-009 DONE); BRIDGE-010 READY_FOR_CODEX, Intel PENDING; BG/Dual FX host differiti, allocazione dinamica approvata; diritti BRIDGE-003 separati |
 | DataBrag | FC08 pre-release 0.9.0; MO01 CLOSED, MERGES LIVE 125 al checkpoint #20, cinque FROZEN e due FULL; MC01 GitHub-first in preparazione |
 | [DiGEST](../PROJECTS/digest/STATUS.md) | FC08 pre-release 0.15.0; MO01 automatic LIVE accettato; consumer MC01 5/5 da code review, gate futuro; Evolution/Workbench/labor limae HOLD |
 | DES storico | Recovery #119 chiuso, checkpoint congelato, Actions disabilitate; Garden storico preservato come rollback, sostituito dall'edizione FC08 |

@@ -2,6 +2,14 @@
 
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
 
+## 2026-12-11
+
+- BRIDGE-009 Mirror v1.0 OWNER ACCEPTED su M5 Testing; nuova baseline di sviluppo, Project Resources preservata per rollback.
+- Handoff Bridge: riapertura ZIP CRC PASS e 46/46 hash runtime corrispondenti; tre script modificati + HTML Mirror originale, 42 file invariati, AMXD byte-identico e 89 voci registro preservate. Diff forward/reverse verificati. Review Echo precedente: 119/119 completo, 30/30 review, forward/reverse 46/46 e 45/45, 18 gruppi B1 e cinque Project Resources, tre coppie PNG.
+- Parity Chromium riferita da Codex: 14/14 confronti a 320x180 e 640x360 con INDEX 0.23.0, zero pixel differenti RGBA8 nelle condizioni provate. Matrice Codex 16 PASS / 1 INCONCLUSIVE / 3 NOT_RUN; smoke creativo Matte 5/5 PASS riferito. Le prove Echo, Chromium e Live hanno perimetri distinti; nessuna certificazione generale API v2/GPU.
+- Live: primo salvataggio Set senza nome PROVISIONAL→ARCHIVED (Linking Nodes), dedup due istanze, cold recall Mirror da archivio copiato senza sorgente/pin locali con RENDER chiuso; automazione Amount, MIDI CC1, sostituzione, CLEAR, rifiuto shader invalido e isolamento RENDER. Timeout iniziale background INCONCLUSIVE; retry foreground PASS, stato attivo preservato. Limitazione Testing: LOAD con RENDER in primo piano.
+- Solo Mirror ammesso; 37 altri FX API v2 respinti. Intel PENDING; UPDATE/UPDATE ALL nativi verso byte diversi e recall con rete di sistema disattivata NOT_RUN. Wet, history, multipass, serial FX, Dual FX e BG non qualificati. BRIDGE-003 PAUSED. Prossimo gate BRIDGE-010 Channel Split/Grain/Duotone v1.0. Nessuna nuova FINAL.
+
 ## 2026-12-10
 
 - Project Resources accettata su M5 Testing come baseline di sviluppo.
