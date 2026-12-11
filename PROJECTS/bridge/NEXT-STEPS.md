@@ -1,10 +1,16 @@
 # Bridge — Prossimi passi
 
-## Azione immediata — BRIDGE-010 / Qualificare controlli discreti e colore su FX API v2
+## Azione immediata — BRIDGE-011 / Qualificare history per istanza con Feedback e Melt
 
 - **Owner:** CODEX · **Stato:** READY_FOR_CODEX · **Priorità:** MEDIUM.
 
-Partire dalla derivata Mirror accettata l’11 dicembre. Qualificare Channel Split v1.0 (choice), Grain v1.0 (toggle/choice e tempo) e Duotone v1.0 (due colori) con adapter single-pass stateless, pin esatti e parity INDEX 0.23.0. I tre blob sono identici in INDEX 0.25.0 secondo la riconciliazione Bridge. Preservare identità Live, preflight B1, archivio creativo e rollback. Nessuna estensione automatica al catalogo, history, multipass, serial FX, Dual FX o BG. Mandato pronto.
+Partire dalla derivata BRIDGE-010 accettata l’11 dicembre. Sottogate A Feedback v1.0, poi B Melt v1.0 soltanto dopo A PASS. Pin esatti e parity temporale INDEX 0.23.0; history per istanza e lifecycle secondo [roadmap Bridge](ROADMAP.md). Preservare identità Live, preflight transazionale, archivio creativo e rollback. Se occorre cambiare AMXD o contratto controlli, STOP e proposta owner; non dichiarare qualificati casi non eseguiti. Considerare isolamento errori; nessun porting di altri FX, multipass, serial FX generale, Dual FX, BG o Wet completo. Mandato pronto.
+
+## Azione in coda — BRIDGE-010 / Qualificare controlli discreti e colore su FX API v2
+
+- **Owner:** CODEX · **Stato:** DONE · **Priorità:** MEDIUM.
+
+Stateless Controls & Color OWNER ACCEPTED su M5 Testing. Mirror, Channel Split, Grain e Duotone v1.0 ammessi; parity INDEX 0.23.0 e controlli discreti/colore qualificati nel perimetro riferito. Smoke Matte 5/5 PASS incluso mapping manuale LFO. Mirror preservato per rollback. Vedere [changelog](CHANGELOG.md) per prove e limiti; Intel PENDING.
 
 ## Azione in coda — BRIDGE-009 / Qualificare Mirror v1.0 su FX API v2
 
