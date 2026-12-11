@@ -35,7 +35,7 @@ Tutte le attività aperte, ordinate per priorità, progetto e ID. UNVERIFIED ind
 | Priorità | Stato | ID / scheda | Progetto | Prossimo responsabile | Effort | Prossima azione |
 |---|---|---|---|---|---|---|
 | HIGH | In pausa | [BRIDGE-003](PROJECTS/bridge/NEXT-STEPS.md) | [Bridge](PROJECTS/bridge/STATUS.md) | MATTE / ECHO | — | Diritti e decisione di distribuzione |
-| MEDIUM | Pronto per Codex | [BRIDGE-009](PROJECTS/bridge/NEXT-STEPS.md) | [Bridge](PROJECTS/bridge/STATUS.md) | CODEX | UNVERIFIED | Qualificare Mirror v1.0 su FX API v2 |
+| MEDIUM | Pronto per Codex | [BRIDGE-010](PROJECTS/bridge/NEXT-STEPS.md) | [Bridge](PROJECTS/bridge/STATUS.md) | CODEX | UNVERIFIED | Qualificare controlli discreti e colore su FX API v2 |
 | MEDIUM | Da preparare | [INDEX-002](PROJECTS/index-html/NEXT-STEPS.md) | [INDEX HTML](PROJECTS/index-html/STATUS.md) | MATTE → CODEX | S | Valutare il mandato CF-001 |
 | LOW | Da preparare | [WR-001](PROJECTS/window-recorder/NEXT-STEPS.md) | [Window Recorder](PROJECTS/window-recorder/STATUS.md) | MATTE | S | Definizione del prossimo mandato winREC |
 | UNVERIFIED | Da preparare | [BENCH-001](PROJECTS/benchmark-performance-tools/NEXT-STEPS.md) | [Benchmark & Performance Tools](PROJECTS/benchmark-performance-tools/STATUS.md) | MATTE / ECHO | UNVERIFIED | progettazione P2-C2 A/B guidata dentro Observer |
@@ -49,7 +49,7 @@ Sintesi leggibile senza troncature; apri la scheda del progetto per build, evide
 
 | Progetto | Baseline / build in corso | Fase · Owner |
 |---|---|---|
-| [**Bridge**](PROJECTS/bridge/STATUS.md) | **FINAL:** Nessuna release FINAL<br>**In corso:** 1.3 Testing · Project Resources (M5) | CANDIDATE · CODEX |
+| [**Bridge**](PROJECTS/bridge/STATUS.md) | **FINAL:** Nessuna release FINAL<br>**In corso:** 1.3 Testing · Mirror v1.0 (M5) | CANDIDATE · CODEX |
 | [**Firme email**](PROJECTS/email-signatures/STATUS.md) | **FINAL:** Release 0.1.2<br>**In corso:** 0.1.2 FINAL | FINAL · MATTE |
 | [**INDEX HTML**](PROJECTS/index-html/STATUS.md) | **FINAL:** Release 0.25.0<br>**In corso:** 0.25.0 FINAL + INDEX Benchmark 0.4.0 FINAL | FINAL · MATTE |
 | [**B4~M4L**](PROJECTS/b4-m4l/STATUS.md) | **FINAL:** Release 0.13.3<br>**In corso:** 0.13.3 FINAL | FINAL · MATTE |
@@ -64,10 +64,10 @@ Sintesi leggibile senza troncature; apri la scheda del progetto per build, evide
 
 Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordinati cronologicamente tra loro.
 
+- **2026-12-11 · [Bridge](PROJECTS/bridge/CHANGELOG.md)** — BRIDGE-009 Mirror v1.0 OWNER ACCEPTED su M5 Testing; nuova baseline di sviluppo, Project Resources preservata per rollback.
 - **2026-12-11 · [DataBrag](PROJECTS/databrag/CHANGELOG.md)** — MC01-A studio coordinato accettato; MC01-P consegnato, direzione GitHub-first e attribuzione OWNER/OWNER_DELEGATED per COMMI…
 - **2026-12-11 · [DiGEST](PROJECTS/digest/CHANGELOG.md)** — MC01-A Consumer Readiness accettata: 5/5 supportati da code review, renderer invariato; matrice MC-C01–MC-C07 da qualificare…
 - **2026-12-10 · [B4~M4L](PROJECTS/b4-m4l/CHANGELOG.md)** — PR #9 integrata: HELP Bridge allineata ai checkpoint M5 di dicembre; Pages SUCCESS e H4 documentale accettato.
-- **2026-12-10 · [Bridge](PROJECTS/bridge/CHANGELOG.md)** — Project Resources accettata su M5 Testing come baseline di sviluppo.
 - **2026-12-10 · [INDEX HTML](PROJECTS/index-html/CHANGELOG.md)** — [Release 0.25.0](https://github.com/BeerBelgio/index-html/releases/tag/0.25.0) FINAL / OWNER ACCEPTED, PR #21–#25 integrate;…
 - **2026-12-01 · [CONSEQUENCE OF TIME](PROJECTS/consequence-of-time/CHANGELOG.md)** — Indipendenza implementativa approvata: mapper originale come percorso principale, COT-003 rimane aperta e R0 audit da prepar…
 - **2026-11-24 · [Window Recorder](PROJECTS/window-recorder/CHANGELOG.md)** — G1-TIME-MARKERS-01 MARKERS_INCONCLUSIVE: WAV 4ch all-zero e RIFF incoerente; non prova timing. Prossimo gate cattura nota →…
@@ -79,7 +79,7 @@ Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordi
 
 build_ref valorizzato è un indicatore documentale esistente, non un conteggio di build verificate. La definizione di artefatto identificato resta da approvare.
 
-**Impronta fonti dashboard (SHA-256):** 9d8ecd341620. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
+**Impronta fonti dashboard (SHA-256):** 737ea7289ef7. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
 
 Cicli di feedback, tempo di sviluppo e token: **non misurati**. Nessun dato privato viene esportato su profili pubblici.
 
