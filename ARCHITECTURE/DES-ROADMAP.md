@@ -2,20 +2,24 @@
 
 | Percorso | Stato / prossima condizione |
 |---|---|
-| INDEX | 0.23.0 FINAL e Benchmark 0.4.0 FINAL, #16–#20 integrate; handoff Bridge; CF-001 separato |
-| Bridge | 1.3 Testing sigillata; B0 ricognizione documentale, audit stock integrato e verifica locale prima di B1; FX v2, multipass/history e diritti separati |
-| DataBrag | FC08 primo snapshot produttivo DES ACCEPTED; 0.9.0 proposta; Counter Activation in studio, sei FROZEN e due FULL; secondo ciclo e automazione da qualificare |
-| [DiGEST](../PROJECTS/digest/STATUS.md) | FC08 FIRST LIVE / owner accepted, A Stateless; 0.15.0 proposta; secondo ciclo e labor limae, B/C e oltre n12 differiti |
+| INDEX | 0.25.0 FINAL e Benchmark 0.4.0 FINAL; Background e Dual FX accettati in INDEX; ottimizzazione A/B, CF-001 separato |
+| Bridge | 1.3 Testing / Project Resources M5 accettata; B0/B1 conclusi, Intel PENDING; BRIDGE-009 Mirror v1.0, BG e allocazione dinamica come direzioni host; diritti BRIDGE-003 separati |
+| DataBrag | FC08 pre-release 0.9.0; MO01 CLOSED, MERGES LIVE 125 al checkpoint #20, cinque FROZEN e due FULL; MC01 GitHub-first in preparazione |
+| [DiGEST](../PROJECTS/digest/STATUS.md) | FC08 pre-release 0.15.0; MO01 automatic LIVE accettato; consumer MC01 5/5 da code review, gate futuro; Evolution/Workbench/labor limae HOLD |
 | DES storico | Recovery #119 chiuso, checkpoint congelato, Actions disabilitate; Garden storico preservato come rollback, sostituito dall'edizione FC08 |
-| DES/DESp | Release DES 0.4.0; edizione documentale 0.5.0 proposta; primo cutover assistito accettato, automazione non attiva; AG-04 preservato |
+| DES/DESp | Release DES 0.4.0; edizione documentale 0.5.0 proposta; MO01 automatic LIVE e ciclo ordinario #20 qualificati; Standing 03 MERGES/DES fino al 09/01/2027 16:47:24 UTC; AG-04 preservato |
 | Licenze / pipeline | Studio 05, AG-01/02/03 CLOSED/PASS; Policy 1.0 attiva; [AG-04 continuità](../RESEARCH/CONTINUITY-CUTOFF.md) ACCEPTED_PRIVATE nel perimetro approvato; revisione Foundation 0.4.1 (efficace dopo merge owner), Attribution Policy 1.0 invariata |
 | Research | Creative Chronicle solo dopo Bridge; integrazione INDEX/DiGEST dopo DiGEST pubblico e LIVE; R3 differito |
 
-Ordine post-LIVE: consolidamento delle release, Counter Activation, secondo ciclo produttivo, automazione; labor limae separato. Non costituisce nuove attività censite, release o date obbligatorie. Ciascuna accettazione mantiene il proprio perimetro.
+Ordine corrente: completare MC01 e ripristino Garden, preservando il servizio MERGES e la normale evoluzione INDEX/Bridge. MC01-P studio consegnato; verifica storica e contratto attributivo comune prima del GO applicativo. Semantic Flow/ATLAS HOLD fino a conclusione del ripristino Garden; labor limae separato. Non costituisce nuove attività censite, release o date obbligatorie. Ciascuna accettazione mantiene il proprio perimetro.
 
 ## Ricerca interna — Semantic Flow
 
-[Semantic Flow](../RESEARCH/SEMANTIC-FLOW.md) è il futuro portale consultivo interno al DES pubblico, non un progetto censito separato. SF-A0 concluso; LAB 0.1–0.4.1 OWNER ACCEPTED nei rispettivi perimetri, SF-A3 chiuso sperimentale. SF-A4 / LAB 0.5 candidata: refresh controllato e replay verificati nativamente Intel sullo snapshot pubblico originale; nuovo pin reale, browser senza cache e difetto intermittente mobile simple-layout da verificare. A4 integrazione, revisione UI/UX, QA e pubblicazione richiedono i gate successivi. Percorso parallelo alla convergenza Garden, senza modifiche a Control Room, metriche o governance.
+[Semantic Flow](../RESEARCH/SEMANTIC-FLOW.md) è il futuro portale consultivo interno al DES pubblico, non un progetto censito separato. SF-A0 concluso; LAB 0.1–0.4.1 OWNER ACCEPTED nei rispettivi perimetri, SF-A3 chiuso sperimentale. SF-A4 / LAB 0.5 candidata: refresh controllato e replay verificati nativamente Intel sullo snapshot pubblico originale; nuovo pin reale, browser senza cache e difetto intermittente mobile simple-layout da verificare. A4 integrazione, revisione UI/UX, QA e pubblicazione richiedono i gate successivi. Decisione owner 11/12: Semantic Flow e ATLAS in HOLD fino alla conclusione del ripristino Garden. Nessun nuovo cantiere o modifica a Control Room, metriche o governance per questo filone.
+
+## Consolidamento operativo — 11/12/2026
+
+MO01 e ciclo ordinario #20 qualificati. Audit delle 20 notifiche GitHub Actions del 10/12: quattro CI DES su README non sincronizzato, cinque startup failure relay su pull_request_target, quattro run diagnostici FIX01, un relay #16 con private-key assente, una CI FIX01 con test contratto sorgente falliti, cinque run INDEX su candidate antecedenti alla FINAL o retry FIX01. I gate successivi hanno superato le anomalie bloccanti; intermittenza software INDEX e causa degli eventi grafici restano aperte. I cinque startup failure sono coerenti con policy relay push-only, ma la causa amministrativa puntuale non è verificata dal connettore. Esempio #20: [push SUCCESS](https://github.com/BeerBelgio/Digital-EcoSystem/actions/runs/48618738442), [pull_request_target startup_failure](https://github.com/BeerBelgio/Digital-EcoSystem/actions/runs/48618741537), pubblicazione LIVE SUCCESS. Preparare Control Room prima dell'apertura PR per ridurre i fallimenti prevedibili. Allineamento trigger relay da qualificare separatamente: non modificare AG03, policy amministrative, secret o configurazione LIVE in questo consolidamento. Non disabilitare globalmente notifiche né test.
 
 ## Studio 03 — checkpoint candidata 02
 

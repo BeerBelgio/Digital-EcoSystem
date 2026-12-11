@@ -2,7 +2,12 @@
 
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
 
+## 2026-12-11
+- MC01-A studio coordinato accettato; MC01-P consegnato, direzione GitHub-first e attribuzione OWNER/OWNER_DELEGATED per COMMITS/BUILDS da qualificare. Continuità baseline 1370 e trattamento di merge wrapper e commit infrastrutturali da verificare su originali storici. Native Evidence Receipt HOLD; corsie locali differibili, sessioni FAIL verificate subordinatamente alla continuità storica. Nessun GO implementativo o credito implicito.
+
 ## 2026-12-10
+- MO01 CLOSED / DES ACCEPTED / OWNER ACCEPTED: [#19](https://github.com/BeerBelgio/Digital-EcoSystem/pull/19), Intake 48613024023, MERGES 124, baseline 119 +5, pubblicazione in 114 s; readback pubblico M5 PASS e accettazione artistica owner. [Replay 48614343267](https://github.com/BeerBelgio/DataBrag/actions/runs/48614343267) SUCCESS, snapshot identico e cinque crediti preservati.
+- [#20](https://github.com/BeerBelgio/Digital-EcoSystem/pull/20) esercizio ordinario PASS, [Intake 48618772596](https://github.com/BeerBelgio/DataBrag/actions/runs/48618772596) SUCCESS; MERGES 125 / BASELINE_DELTA, sei crediti, review MERGES 12, COMMITS 48, BUILDS 215, RELEASES 17; altri sette valori invariati. Storage `8bd303e47e93f96f9b0ed4dab0becdfe48922345`, snapshot-output `fe408d3084abdaff80eeee4fb53c313692ae6fab`, Standing 03 invariata. Main applicativo invariato.
 - MERGES automatico shadow qualificato; recupero #18 e Standing 03 accettati, MERGES 123, FC08 pubblico invariato.
 - DES #17 relay automatico SUCCESS; #18 riconciliata tramite owner, [Intake 48594937996](https://github.com/BeerBelgio/DataBrag/actions/runs/48594937996). Standing 03 riconciliata con [run 48597163050](https://github.com/BeerBelgio/DataBrag/actions/runs/48597163050); quattro crediti, dodici review MERGES, altri aggregati invariati. Nuove osservazioni in review per BUILDS/COMMITS non costituiscono crediti. Primo ciclo LIVE NOT_RUN; GPR HOLD.
 

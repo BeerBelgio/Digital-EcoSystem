@@ -2,7 +2,12 @@
 
 Cronologia consolidata; non costituisce nuove release o eventi attribuiti.
 
+## 2026-12-11
+- MC01-A Consumer Readiness accettata: 5/5 supportati da code review, renderer invariato; matrice MC-C01–MC-C07 da qualificare con candidato DataBrag, NOT_RUN. Evolution, Workbench e labor limae HOLD.
+
 ## 2026-12-10
+- MO01 CLOSED / DES ACCEPTED / OWNER ACCEPTED: [run 48613190236](https://github.com/BeerBelgio/DiGEST/actions/runs/48613190236) SUCCESS, MERGES 124, profilo aggiornato in 114 s; readback M5 PASS, accettazione artistica owner. [Replay 48614536912](https://github.com/BeerBelgio/DiGEST/actions/runs/48614536912) SUCCESS, REPLAY / SVG_NOOP.
+- [Ciclo ordinario #20](https://github.com/BeerBelgio/DiGEST/actions/runs/48618954938) SUCCESS, MERGES 125, pubblicazione in 119 s, processed/represented coerenti; shadow `205af324120c6de0c032aeacc6cd4ffb42258399`, profilo `76793d5ca6ae1628438327332223b53769087859`, SVG identico via Git readback. Main invariato, rollback reale NOT_RUN.
 - Shadow automatico qualificato, MERGES 123 rappresentato; Standing 03 riconciliata e publisher predisposto.
 - [Rendering #18](https://github.com/BeerBelgio/DiGEST/actions/runs/48595148600) e [riconciliazione Standing 03](https://github.com/BeerBelgio/DiGEST/actions/runs/48597347481) SUCCESS. Rotazione senza modifica SVG. MO01-C1 configurazione amministrativa accettata; FC08 pubblico invariato, promozione automatica e rollback reale NOT_RUN. Evolution / Workbench HOLD.
 
@@ -35,4 +40,4 @@ Cronologia consolidata; non costituisce nuove release o eventi attribuiti.
 - [#8](https://github.com/BeerBelgio/DiGEST/pull/8): 0.7.0, Genesis Origin.
 - [#7](https://github.com/BeerBelgio/DiGEST/pull/7): 0.6.0, Public Readiness, diritti software/output/font distinti. Pubblicazione della repository distinta dalla release e dal cutover.
 
-Nessuna release FINAL o Garden LIVE; nessun intake produttivo o integrazione applicativa completa dei dati reali. DiGEST censito come progetto autonomo con decisione owner del 30/11; l’attività F0 è una nuova scheda di lavoro, non un evento di crescita o credito storico.
+Al checkpoint del 30/11: nessuna release FINAL o Garden LIVE; nessun intake produttivo o integrazione applicativa completa dei dati reali. Superato dai checkpoint successivi per il solo perimetro qualificato. DiGEST censito come progetto autonomo con decisione owner del 30/11; l’attività F0 è una nuova scheda di lavoro, non un evento di crescita o credito storico.

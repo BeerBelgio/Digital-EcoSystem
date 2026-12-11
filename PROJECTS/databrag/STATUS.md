@@ -5,14 +5,20 @@ work_state: "TO_PREPARE"
 next_owner: "ECHO"
 priority: "UNVERIFIED"
 effort: "UNVERIFIED"
-observed_at: "2026-12-10"
-build_ref: "FC08 · pre-release 0.9.0"
-next_action: "DATABRAG-001 — Verificare il primo ciclo automatico MERGES LIVE"
+observed_at: "2026-12-11"
+build_ref: "FC08 · pre-release 0.9.0 / MO01 LIVE"
+next_action: "DATABRAG-002 — MC01 compatibilità storica e attribuzione GitHub-first"
 ---
 
 # DataBrag — Stato
 
-**Stato corrente — 10/12/2026.** Relay automatico reale qualificato in shadow con DES #17; recupero owner #18 SUCCESS ([run 48594937996](https://github.com/BeerBelgio/DataBrag/actions/runs/48594937996)). Standing 03 autorizzata per MERGES / DES dal 10/12/2026 16:47:24 UTC al 09/01/2027 16:47:24 UTC e riconciliata ([run 48597163050](https://github.com/BeerBelgio/DataBrag/actions/runs/48597163050)). [Storage qualificato](https://github.com/BeerBelgio/DataBrag/tree/6a87cef3ddf344597eb5fa234e56a934f79d201a): MERGES 123 / BASELINE_DELTA, baseline 119, quattro crediti distinti e dodici review MERGES preservate. Altri sette aggregati invariati; FC08 pubblico ancora a 119. Readiness relay accettata, modalità shadow e relay sospeso al checkpoint; primo ciclo automatico LIVE ancora NOT_RUN e subordinato a GO owner. GPR in HOLD.
+**Stato corrente — 11/12/2026. MO01 CLOSED / DES ACCEPTED / OWNER ACCEPTED.** Standing 03 attiva per MERGES / DES dal 10/12/2026 16:47:24 UTC al 09/01/2027 16:47:24 UTC; relay automatico e Intake LIVE. Primo ciclo automatico [DES #19](https://github.com/BeerBelgio/Digital-EcoSystem/pull/19), [Intake 48613024023](https://github.com/BeerBelgio/DataBrag/actions/runs/48613024023) SUCCESS, MERGES 124, readback pubblico indipendente M5 PASS e accettazione artistica owner. [Replay 48614343267](https://github.com/BeerBelgio/DataBrag/actions/runs/48614343267) SUCCESS, snapshot e crediti invariati. [DES #20](https://github.com/BeerBelgio/Digital-EcoSystem/pull/20) esercizio ordinario, [Intake 48618772596](https://github.com/BeerBelgio/DataBrag/actions/runs/48618772596) SUCCESS, MERGES 125 / BASELINE_DELTA, baseline 119, sei crediti distinti e dodici review MERGES. [Storage](https://github.com/BeerBelgio/DataBrag/tree/8bd303e47e93f96f9b0ed4dab0becdfe48922345) e [snapshot pubblico](https://github.com/BeerBelgio/DataBrag/blob/fe408d3084abdaff80eeee4fb53c313692ae6fab/snapshots/current.json) corrispondenti; SHA-256 `b40cba8e95173bd91f29d982fd42b52e325058208f05d9272fc4216a02715c5c`. Main applicativo `ee89597e7dda21b25ca00eb6d56e7cf0c05151d7` invariato. Valori riferiti al checkpoint #20, non pin immutabili dell'esercizio futuro. PROJECTS 10 e ACTIVITIES 8 FULL; RELEASES 19, COMMITS 1370, BUILDS 201, REVISIONS 27, TEST SESSIONS 33 FROZEN.
+
+MC01-A studio accettato; MC-D01 approvata. MC01-P consegnato: direzione owner GitHub-first, attribuzione personale/delegata distinta, provenienza comune COMMITS/BUILDS da qualificare. Compatibilità quantitativa e semantica dei 1370 commit storici ancora da verificare sugli originali; nessun credito delegato anticipato. Native Evidence Receipt HOLD, corsie locali differibili; sessioni FAIL verificate ammissibili come direzione owner subordinata alla verifica storica. Nessun GO implementativo o nuova authority. GPR HOLD.
+
+## Checkpoint Recovery del 10/12/2026 — prima di MO01
+
+Relay #17 qualificato in shadow, recupero owner #18 SUCCESS ([run 48594937996](https://github.com/BeerBelgio/DataBrag/actions/runs/48594937996)); Standing 03 riconciliata ([run 48597163050](https://github.com/BeerBelgio/DataBrag/actions/runs/48597163050)), storage `6a87cef3ddf344597eb5fa234e56a934f79d201a`, MERGES 123, FC08 pubblico ancora 119 a quel checkpoint. Superato da MO01.
 
 ## Checkpoint Recovery del 09/12/2026
 

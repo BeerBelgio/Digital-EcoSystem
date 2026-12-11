@@ -1,18 +1,24 @@
 ---
 project: "DiGEST"
 phase: "STAGING"
-work_state: "TO_PREPARE"
+work_state: "PAUSED"
 next_owner: "MATTE / ECHO"
 priority: "UNVERIFIED"
 effort: "UNVERIFIED"
-observed_at: "2026-12-10"
-build_ref: "FC08 · pre-release 0.15.0"
-next_action: "DIGEST-001 — Verificare la prima promozione automatica SVG LIVE"
+observed_at: "2026-12-11"
+build_ref: "FC08 · pre-release 0.15.0 / MO01 LIVE"
+next_action: "DIGEST-002 — Qualificare consumer MC01 sul candidato provider"
 ---
 
 # DiGEST — Stato
 
-**Stato corrente — 10/12/2026.** Rendering automatico shadow qualificato con DES #17 e recupero #18 ([run 48595148600](https://github.com/BeerBelgio/DiGEST/actions/runs/48595148600)); MERGES 123. Rotazione Standing 03 riconciliata ([run 48597347481](https://github.com/BeerBelgio/DiGEST/actions/runs/48597347481)) senza modifica dello snapshot o SVG. [Recovery-shadow](https://github.com/BeerBelgio/DiGEST/tree/7fe525ed56dca2848817d19f4cca346adb76ed58) qualificato. MO01-C1: environment e Publisher App configurati secondo audit amministrativo owner/Echo; protezione profilo attiva verificata. FC08 pubblico invariato. Pubblicazione automatica e rollback reale NOT_RUN; LIVE da autorizzare separatamente. Evolution e Workbench HOLD.
+**Stato corrente — 11/12/2026. MO01 CLOSED / DES ACCEPTED / OWNER ACCEPTED.** [Primo ciclo automatico LIVE](https://github.com/BeerBelgio/DiGEST/actions/runs/48613190236) SUCCESS su DES #19, MERGES 124, pubblicazione in 114 s; readback indipendente M5 PASS e accettazione artistica owner. [Replay LIVE](https://github.com/BeerBelgio/DiGEST/actions/runs/48614536912) SUCCESS, REPLAY / SVG_NOOP. [Ciclo ordinario #20](https://github.com/BeerBelgio/DiGEST/actions/runs/48618954938) SUCCESS, MERGES 125, pubblicazione in 119 s; SVG pubblico e shadow identici via Git readback, processed/represented corrispondenti. [Recovery-shadow](https://github.com/BeerBelgio/DiGEST/tree/205af324120c6de0c032aeacc6cd4ffb42258399) e [profilo](https://github.com/BeerBelgio/BeerBelgio/commit/76793d5ca6ae1628438327332223b53769087859) al checkpoint #20, SVG SHA-256 `1e6b62adf6e04cb7514205e55fb52931d132fd630ecac5a7b2c142be12acd743`. Main applicativo `f55273913da028ba6ca73cf6c4097ddd21c66b1c` invariato. Standing 03 e protezione profilo preservate. Rollback reale NOT_RUN.
+
+MC01-A Consumer Readiness accettata come code review: 5/5 aggregati compatibili, rimozione F anche a delta zero, nessuna modifica renderer indispensabile rilevata. Sette gate MC-C01–MC-C07 proposti, NOT_RUN; attendere candidato DataBrag e fixture condivise. Preservare geometria, contratto snapshot, inventario coperture, baseline, cutoff, checkpoint e compatibilità del pin provider. Evolution, Workbench e labor limae HOLD; nessuna nuova pubblicazione sperimentale.
+
+## Checkpoint Recovery del 10/12/2026 — prima di MO01
+
+Shadow #17 e recupero #18 ([run 48595148600](https://github.com/BeerBelgio/DiGEST/actions/runs/48595148600)) qualificati, MERGES 123. Standing 03 riconciliata ([run 48597347481](https://github.com/BeerBelgio/DiGEST/actions/runs/48597347481)); MO01-C1 environment e Publisher App predisposti secondo audit owner/Echo. FC08 pubblico invariato a quel checkpoint; superato da MO01.
 
 ## Checkpoint Recovery del 09/12/2026
 
