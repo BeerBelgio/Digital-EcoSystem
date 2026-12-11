@@ -25,19 +25,50 @@ def step_script(name):
 
 
 class Source(unittest.TestCase):
-    def exercise(self, name, event, script):
+    def exercise(self, name, event, script, source=SOURCE):
         with tempfile.TemporaryDirectory() as path:
             work = Path(path)
             event_file = work / 'event.json'
             event_file.write_text(json.dumps(event))
             build = subprocess.run(
                 ['bash', '-c', script], check=True, capture_output=True, text=True,
-                env=dict(os.environ, GITHUB_EVENT_NAME=name, GITHUB_REPOSITORY_ID=SOURCE,
+                env=dict(os.environ, GITHUB_EVENT_NAME=name, GITHUB_REPOSITORY_ID=source,
                          GITHUB_SHA=SHA, GITHUB_RUN_ID='993', GITHUB_EVENT_PATH=str(event_file),
                          SOURCE_PAGES='177', RUNNER_TEMP=path, GITHUB_OUTPUT=str(work / 'out')))
             notice_file = work / 'recovery-notice.json'
             return build.stdout, json.loads(notice_file.read_text()) if (
                 notice_file.exists() and notice_file.stat().st_size) else None
+
+    def test_des_caller_push_only(self):
+        caller = (ROOT / '.github/workflows/recovery-notification.yml').read_text()
+        trigger = caller.split('\non:\n', 1)[1].split('\npermissions:', 1)[0]
+        self.assertEqual(trigger, '  push:\n    branches: [main]')
+        self.assertIn("github.event_name == 'push' && github.ref == 'refs/heads/main'", caller)
+        self.assertIn("github.repository_id == '1478953693' && vars.RECOVERY_SOURCE_ENABLED == 'yes'", caller)
+        self.assertIn('permissions: {}', caller)
+        self.assertIn('uses: ./.github/workflows/recovery-source.yml', caller)
+        self.assertIn('RECOVERY_INTAKE_PRIVATE_KEY: ${{ secrets.RECOVERY_INTAKE_PRIVATE_KEY }}', caller)
+
+    def test_des_push_locator(self):
+        notify = step_script('Reduce the original event to a typed locator')
+        des = '1478953693'
+        event = dict(repository={'id': int(des)}, ref='refs/heads/main',
+                     deleted=False, forced=False, after=SHA)
+        self.assertEqual(self.exercise('push', event, notify, des)[1],
+                         dict(ref='main', inputs=dict(source=des, kind='commit', native=SHA)))
+        for change in (dict(ref='refs/heads/topic'), dict(deleted=True),
+                       dict(forced=True), dict(repository={'id': int(SOURCE)}),
+                       dict(after='not-a-sha')):
+            with self.subTest(change=change):
+                self.assertIsNone(self.exercise('push', dict(event, **change), notify, des)[1])
+
+    def test_reusable_pr_close_route_preserved(self):
+        notify = step_script('Reduce the original event to a typed locator')
+        for source, kind in (('1478953693', 'pr'), (SOURCE, 'collaboration')):
+            event = dict(repository={'id': int(source)}, action='closed',
+                         pull_request=dict(id=19, merged=True, base={'ref': 'main'}))
+            self.assertEqual(self.exercise('pull_request_target', event, notify, source)[1],
+                             dict(ref='main', inputs=dict(source=source, kind=kind, native='19')))
 
     def test_release_evidence_precedes_notification(self):
         proof_script = step_script('Record minimal public native evidence before dispatch')
