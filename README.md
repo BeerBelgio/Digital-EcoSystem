@@ -27,7 +27,7 @@ Il DES coordina la conoscenza, gli standard e l'evoluzione dei progetti indipend
 <!-- DES:DASHBOARD:START -->
 ## 01 / WORK QUEUE
 
-**Ready for Codex: 1 · Echo review: 0 · Matte testing: 0 · In pausa: 1**
+**Ready for Codex: 1 · Echo review: 0 · Matte testing: 0 · In pausa: 2**
 
 Tutte le attività aperte, ordinate per priorità, progetto e ID. UNVERIFIED indica una priorità non ancora assegnata; non viene ereditata dal progetto.
 **DONE riguarda il perimetro chiuso; FINAL riguarda una build. I gate tecnici rimangono distinti.**
@@ -40,8 +40,8 @@ Tutte le attività aperte, ordinate per priorità, progetto e ID. UNVERIFIED ind
 | LOW | Da preparare | [WR-001](PROJECTS/window-recorder/NEXT-STEPS.md) | [Window Recorder](PROJECTS/window-recorder/STATUS.md) | MATTE | S | Definizione del prossimo mandato winREC |
 | UNVERIFIED | Da preparare | [BENCH-001](PROJECTS/benchmark-performance-tools/NEXT-STEPS.md) | [Benchmark & Performance Tools](PROJECTS/benchmark-performance-tools/STATUS.md) | MATTE / ECHO | UNVERIFIED | progettazione P2-C2 A/B guidata dentro Observer |
 | UNVERIFIED | Da preparare | [COT-003](PROJECTS/consequence-of-time/NEXT-STEPS.md) | [CONSEQUENCE OF TIME](PROJECTS/consequence-of-time/STATUS.md) | MATTE / ECHO | UNVERIFIED | Preparare R0 audit stock e percorso originale |
-| UNVERIFIED | Da preparare | [DATABRAG-001](PROJECTS/databrag/NEXT-STEPS.md) | [DataBrag](PROJECTS/databrag/STATUS.md) | ECHO | UNVERIFIED | Verificare il primo ciclo automatico MERGES LIVE |
-| UNVERIFIED | Da preparare | [DIGEST-001](PROJECTS/digest/NEXT-STEPS.md) | [DiGEST](PROJECTS/digest/STATUS.md) | MATTE / ECHO | UNVERIFIED | Verificare la prima promozione automatica SVG LIVE |
+| UNVERIFIED | Da preparare | [DATABRAG-002](PROJECTS/databrag/NEXT-STEPS.md) | [DataBrag](PROJECTS/databrag/STATUS.md) | ECHO | UNVERIFIED | MC01 compatibilità storica e attribuzione GitHub-first |
+| UNVERIFIED | In pausa | [DIGEST-002](PROJECTS/digest/NEXT-STEPS.md) | [DiGEST](PROJECTS/digest/STATUS.md) | MATTE / ECHO | UNVERIFIED | Qualificare consumer MC01 sul candidato provider |
 
 ## 02 / PROJECT STATUS
 
@@ -57,17 +57,17 @@ Sintesi leggibile senza troncature; apri la scheda del progetto per build, evide
 | [**Window Recorder**](PROJECTS/window-recorder/STATUS.md) | **FINAL:** Da verificare<br>**In corso:** Ricerca Gate B REV2 LAB | UNVERIFIED · MATTE |
 | [**Benchmark & Performance Tools**](PROJECTS/benchmark-performance-tools/STATUS.md) | **FINAL:** Nessuna release FINAL<br>**In corso:** 0.4.4 CANDIDATE | CANDIDATE · MATTE / ECHO |
 | [**CONSEQUENCE OF TIME**](PROJECTS/consequence-of-time/STATUS.md) | **FINAL:** Nessuna release FINAL<br>**In corso:** 0.1.7 CANDIDATE | CANDIDATE · MATTE / ECHO |
-| [**DataBrag**](PROJECTS/databrag/STATUS.md) | **FINAL:** Nessuna release FINAL pubblicata<br>**In corso:** FC08 · pre-release 0.9.0 | CANDIDATE · ECHO |
-| [**DiGEST**](PROJECTS/digest/STATUS.md) | **FINAL:** Nessuna release FINAL pubblicata<br>**In corso:** FC08 · pre-release 0.15.0 | STAGING · MATTE / ECHO |
+| [**DataBrag**](PROJECTS/databrag/STATUS.md) | **FINAL:** Nessuna release FINAL pubblicata<br>**In corso:** FC08 · pre-release 0.9.0 / MO01 LIVE | CANDIDATE · ECHO |
+| [**DiGEST**](PROJECTS/digest/STATUS.md) | **FINAL:** Nessuna release FINAL pubblicata<br>**In corso:** FC08 · pre-release 0.15.0 / MO01 LIVE | STAGING · MATTE / ECHO |
 
 ## 03 / RECENT ACTIVITY
 
 Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordinati cronologicamente tra loro.
 
+- **2026-12-11 · [DataBrag](PROJECTS/databrag/CHANGELOG.md)** — MC01-A studio coordinato accettato; MC01-P consegnato, direzione GitHub-first e attribuzione OWNER/OWNER_DELEGATED per COMMI…
+- **2026-12-11 · [DiGEST](PROJECTS/digest/CHANGELOG.md)** — MC01-A Consumer Readiness accettata: 5/5 supportati da code review, renderer invariato; matrice MC-C01–MC-C07 da qualificare…
 - **2026-12-10 · [B4~M4L](PROJECTS/b4-m4l/CHANGELOG.md)** — PR #9 integrata: HELP Bridge allineata ai checkpoint M5 di dicembre; Pages SUCCESS e H4 documentale accettato.
 - **2026-12-10 · [Bridge](PROJECTS/bridge/CHANGELOG.md)** — Project Resources accettata su M5 Testing come baseline di sviluppo.
-- **2026-12-10 · [DataBrag](PROJECTS/databrag/CHANGELOG.md)** — MERGES automatico shadow qualificato; recupero #18 e Standing 03 accettati, MERGES 123, FC08 pubblico invariato.
-- **2026-12-10 · [DiGEST](PROJECTS/digest/CHANGELOG.md)** — Shadow automatico qualificato, MERGES 123 rappresentato; Standing 03 riconciliata e publisher predisposto.
 - **2026-12-10 · [INDEX HTML](PROJECTS/index-html/CHANGELOG.md)** — [Release 0.25.0](https://github.com/BeerBelgio/index-html/releases/tag/0.25.0) FINAL / OWNER ACCEPTED, PR #21–#25 integrate;…
 - **2026-12-01 · [CONSEQUENCE OF TIME](PROJECTS/consequence-of-time/CHANGELOG.md)** — Indipendenza implementativa approvata: mapper originale come percorso principale, COT-003 rimane aperta e R0 audit da prepar…
 - **2026-11-24 · [Window Recorder](PROJECTS/window-recorder/CHANGELOG.md)** — G1-TIME-MARKERS-01 MARKERS_INCONCLUSIVE: WAV 4ch all-zero e RIFF incoerente; non prova timing. Prossimo gate cattura nota →…
@@ -79,15 +79,15 @@ Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordi
 
 build_ref valorizzato è un indicatore documentale esistente, non un conteggio di build verificate. La definizione di artefatto identificato resta da approvare.
 
-**Impronta fonti dashboard (SHA-256):** 8834cb41f008. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
+**Impronta fonti dashboard (SHA-256):** 9d8ecd341620. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
 
 Cicli di feedback, tempo di sviluppo e token: **non misurati**. Nessun dato privato viene esportato su profili pubblici.
 
-> Dashboard derivata da PROJECTS/*/{STATUS,NEXT-STEPS,CHANGELOG}.md. Ultima data delle osservazioni: **2026-12-10**. Una data di osservazione non è una verifica runtime.
+> Dashboard derivata da PROJECTS/*/{STATUS,NEXT-STEPS,CHANGELOG}.md. Ultima data delle osservazioni: **2026-12-11**. Una data di osservazione non è una verifica runtime.
 
 <!-- DES:DASHBOARD:END -->
 
 ## Publication status
 The repository has been public since 1 December 2026. DataBrag and DiGEST have independent source pre-releases; their build phases remain unchanged. The dashboard release counter uses the FINAL reference in each diary, not all published pre-releases. The historical repository remains private. Its recovery has been completed and verified; it is temporarily frozen, with automatic workflows disabled by the owner and Garden publishing paused. The [profile description](https://github.com/BeerBelgio/beerbelgio/blob/main/ABOUT-GARDEN.md) now explains the current artwork and the intended ecosystem.
 
-This documentary edition is independent of the DataBrag/DiGEST production cutover. The historical system retains its unmigrated responsibilities and recovery capability until the owner explicitly approves the transition; its current public artwork remains unchanged. The read-only attribution verification is separate from adoption, collection and Garden publication. The scoped MERGES recovery pilot and owner reconciliation are qualified in shadow (123 at the 10 December checkpoint); the prospective Standing 03 is limited to DES MERGES. Public FC08 remains the last accepted publication until a separately authorized automatic LIVE cycle is verified. See the [DataBrag](PROJECTS/databrag/STATUS.md) and [DiGEST](PROJECTS/digest/STATUS.md) diaries. See [licensing scope](LICENSE.md) for the applicable rights and exclusions.
+This documentary edition is independent of the DataBrag/DiGEST production cutover. The historical system retains its unmigrated responsibilities and recovery capability. The read-only attribution verification is separate from adoption, collection and Garden publication. MO01 automatic LIVE publication and the subsequent ordinary DES #20 cycle are qualified (MERGES 125 at the 10 December checkpoint); Standing 03 is limited to DES MERGES. Other historical counters remain frozen until individually qualified. MC01 studies the remaining counters without extending authority or interrupting the qualified service. See the [DataBrag](PROJECTS/databrag/STATUS.md) and [DiGEST](PROJECTS/digest/STATUS.md) diaries. See [licensing scope](LICENSE.md) for the applicable rights and exclusions.

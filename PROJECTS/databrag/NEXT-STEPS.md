@@ -1,12 +1,15 @@
 # DataBrag — Prossimi passi
 
-## Azione immediata — DATABRAG-001 / Verificare il primo ciclo automatico MERGES LIVE
+## Azione immediata — DATABRAG-002 / MC01 compatibilità storica e attribuzione GitHub-first
 - **Owner:** ECHO · **Stato:** TO_PREPARE · **Priorità:** UNVERIFIED.
 
-Pilot automatico shadow, recupero #18 e Standing 03 conclusi. Dopo GO owner distinto, verificare il primo merge DES qualificato in esercizio LIVE: un solo nuovo gruppo MERGES (123 → 124 atteso), snapshot-output esatto, handoff DiGEST, readback e replay senza nuovo credito. In caso di esito parziale sospendere e riconciliare. Gli altri contatori storici e GPR conservano i perimetri già registrati.
+MC01-A accettato; MC01-P consegnato il 11/12. Verificare selettivamente gli originali AG-04/B2 e la proiezione owner-only sigillata: semantica storica COMMITS 1370, OWNER/OWNER_DELEGATED, merge wrapper, commit infrastrutturali, sessioni FAIL e confini. Preparare contratto attributivo comune COMMITS/BUILDS, esplicito per sorgente, preservando la Policy 1.0 solo DES. GitHub-first, riuso delle consegne esistenti, Native Evidence Receipt HOLD; corsie locali differibili se non qualificabili senza nuova burocrazia. Nessuna estensione del credito o dell'autorità implicita. MC01-P è studio, non GO implementativo.
 
-### Riferimento FC08 e perimetro storico
+Mantenere MERGES LIVE, Standing 03 e main applicativi; preservare tutti i crediti maturati, confini, snapshot e last-good. Il futuro cutover richiede gate owner separato, qualificazione provider/consumer e rollback compatibile. GPR HOLD.
 
-FC08 first publication CLOSED / DES ACCEPTED. Studio Counter Activation inviato dall'owner: inventario del codice già qualificato, sorgenti e incrementi recuperabili per Releases, Commits, Merges, Builds, Revisions e Test Sessions; definire baseline, cutoff, attribuzione, coverage, deduplica e prove necessarie. Preservare Projects/Activities, snapshot e last-good pubblico; nessun azzeramento o rimozione cosmetica delle F. La pre-release 0.9.0 pubblicata resta il riferimento FC08. Secondo ciclo e automazione dopo accettazione dello studio e GO distinti. Private Rebinding A chiuso; B06-D e studi storici non riaperti implicitamente.
+## Azione in coda — DATABRAG-001 / Verificare il primo ciclo automatico MERGES LIVE
+- **Owner:** ECHO · **Stato:** DONE · **Priorità:** UNVERIFIED.
 
-Non costituisce GO esecutivo. Nessuna nuova acquisizione, scrittura produttiva, credito o secret da questo diario. Preservare policy e limiti storici.
+MO01 CLOSED: #19 MERGES 124, readback M5 e replay PASS; #20 ciclo ordinario 125 PASS. Nessuna nuova attività censita per la sola osservazione. Conservare checkpoint e prove nel [changelog](CHANGELOG.md).
+
+Non costituisce GO esecutivo. Nessuna nuova acquisizione, scrittura produttiva, credito o secret da questo diario.

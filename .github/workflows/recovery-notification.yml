@@ -1,18 +1,15 @@
+# DES MERGES standing: push-only. Release and PR-close routes remain available
+# in the reusable workflow for future separately qualified source policies.
 name: Signal DataBrag from DES
 on:
   push:
     branches: [main]
-  release:
-    types: [published, edited, deleted]
-  pull_request_target:
-    branches: [main]
-    types: [closed]
 permissions: {}
 jobs:
   notify:
     if: >-
       github.repository_id == '1478953693' && vars.RECOVERY_SOURCE_ENABLED == 'yes' &&
-      (github.event_name != 'pull_request_target' || github.event.pull_request.merged)
+      github.event_name == 'push' && github.ref == 'refs/heads/main'
     uses: ./.github/workflows/recovery-source.yml
     secrets:
       RECOVERY_INTAKE_PRIVATE_KEY: ${{ secrets.RECOVERY_INTAKE_PRIVATE_KEY }}

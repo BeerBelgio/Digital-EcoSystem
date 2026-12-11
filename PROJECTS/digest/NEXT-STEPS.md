@@ -1,12 +1,15 @@
 # DiGEST — Prossimi passi
 
-## Azione immediata — DIGEST-001 / Verificare la prima promozione automatica SVG LIVE
-- **Owner:** MATTE / ECHO · **Stato:** TO_PREPARE · **Priorità:** UNVERIFIED.
+## Azione in pausa — DIGEST-002 / Qualificare consumer MC01 sul candidato provider
+- **Owner:** MATTE / ECHO · **Stato:** PAUSED · **Priorità:** UNVERIFIED.
 
-Shadow qualificato, Standing 03 riconciliata e publisher amministrativamente predisposto. Dopo GO owner distinto, verificare il primo successore LIVE: binding exact-pin, snapshot pubblico, SVG già renderizzato, promozione fast-forward e readback pubblico. Replay senza nuovo credito o modifica artistica indebita; in caso di esito parziale sospendere e riconciliare. Labor limae, Evolution e Workbench restano separati.
+MC01-A Consumer Readiness accettata (code review 5/5). Attendere DataBrag candidato e fixture; qualificazione consolidata MC-C01–MC-C07: delta zero, attivazione parziale e simultanea, geometria, determinismo, replay/NOOP e limiti. Nessuna modifica renderer prevista; preservare schema, policy, coperture, baseline, cutoff e compatibilità checkpoint. Gate NOT_RUN. Cambio pin provider e promozione LIVE con autorizzazione distinta.
 
-### Riferimento FC08 e perimetro storico
+MERGES LIVE resta attivo. Evolution, Workbench, labor limae e ulteriori sviluppi del renderer HOLD.
 
-FC08 FIRST LIVE CLOSED. Preservare il candidato pubblico, il last-good precedente e il percorso A Stateless. La pre-release sorgente 0.15.0 pubblicata resta distinta dal secondo ciclo produttivo. Attendere lo snapshot successivo DataBrag qualificato; verificare transizione, mapping, NOOP/stale e last-good prima di promozione owner. F indica FROZEN e non va rimossa dal renderer senza corrispondente qualità dei dati. Labor limae grafico separato; B/C, oltre n12 e automazione richiedono gate distinti. WildFlowers Legacy resta direzione separata.
+## Azione in coda — DIGEST-001 / Verificare la prima promozione automatica SVG LIVE
+- **Owner:** MATTE / ECHO · **Stato:** DONE · **Priorità:** UNVERIFIED.
+
+MO01 CLOSED, #19 pubblicazione automatica e readback M5 PASS, owner artistic accepted, replay REPLAY / SVG_NOOP. #20 ciclo ordinario SUCCESS. Rollback reale NOT_RUN. Conservare prove e last-good; nessuna nuova release FINAL.
 
 Non costituisce GO esecutivo. Nessuna pubblicazione, modifica artistica, schedulazione o acquisizione autorizzata da questo diario.

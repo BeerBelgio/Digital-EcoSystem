@@ -1,8 +1,8 @@
 # DataBrag — Roadmap
 
-## Direzione corrente — 08/12/2026
+## Direzione corrente — 11/12/2026
 
-FC08 first-publication DES ACCEPTED; primo last-good pubblico preservato. Prossima fase: Counter Activation dei sei aggregati FROZEN, studio di sorgenti, delta, cutoff e attribuzione; nessuna modifica a Projects/Activities. Qualificare successore produttivo e poi automazione, senza ripetere il bootstrap né riattivare launcher privato per default. Pre-release 0.9.0 pubblicata.
+MO01 LIVE accettato, MERGES 125 al checkpoint #20; due FULL e cinque FROZEN. MC01-A e MC01-P: campagna comune con prove per aggregato, priorità GitHub-first. RELEASES e COMMITS, provenienza Pages di BUILDS; l'attivazione completa BUILDS richiede trattamento esplicito del dominio locale. REVISIONS e TEST SESSIONS differibili. Verificare continuità storica, confini e attribuzione comune personale/delegata prima del GO applicativo. Tracker locale e GPR HOLD. Riutilizzare Intake, writer, storage, snapshot, renderer e publisher. Conservare schema, crediti e MERGES LIVE; qualificare candidato isolato, cutover e rollback in avanti con decisioni owner distinte.
 
 ## Checkpoint storici precedenti a FC08
 
