@@ -5,12 +5,14 @@ work_state: "TO_PREPARE"
 next_owner: "MATTE"
 priority: "MEDIUM"
 effort: "S"
-observed_at: "2026-12-10"
+observed_at: "2026-12-13"
 build_ref: "0.25.0 FINAL + INDEX Benchmark 0.4.0 FINAL"
 next_action: "INDEX-002 — Valutare il mandato CF-001"
 ---
 
 # INDEX HTML — Stato
+
+**Checkpoint 13/12/2026 — MC02 producer.** [PR #29](https://github.com/BeerBelgio/index-html/pull/29) integrata dall'owner, AG-04 accettato; merge `d4a4159863f3e9b2c230a2d0245cac5a2c772e4e`, [Pages](https://github.com/BeerBelgio/index-html/actions/runs/49108744399) SUCCESS. Runner locale A/B opzionale e additivo, distinto dal benchmark pubblicato; admission REV3 e cross-check sintetico con DataBrag accettati per esiti conclusivi alternativi PASS/FAIL, replay senza duplicati. Preflight filesystem/toolchain Intel e M5 accettato, non prova una nuova sessione WebGL2. Nessuna nuova sessione autentica, epoch o credito MC02. OPT-014 e sviluppo creativo ordinario NO_CREDIT; nessuna attesa dell'epoch per il lavoro INDEX. La release 0.25.0 FINAL e Benchmark 0.4.0 FINAL rimangono i riferimenti di rilascio, non una nuova promozione.
 
 **Baseline documentale:** 10/12/2026. **Build:** 0.25.0 FINAL; INDEX Benchmark 0.4.0 FINAL. **Stato lavoro:** TO_PREPARE.
 
