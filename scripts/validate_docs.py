@@ -2,6 +2,7 @@
 """Conservative local structural check, not a privacy or legal clearance."""
 from pathlib import Path
 import os
+import json
 import re
 import sys
 import xml.etree.ElementTree as ET
@@ -19,6 +20,7 @@ CI_FILES = {
     '.github/workflows/mc01-attribution-v1.yml',
 }
 MC01_SOFTWARE = {'SYSTEM/ATTRIBUTION/MC01/v1/mc01_probe.py'}
+MC01_FRONTIER = 'SYSTEM/ATTRIBUTION/MC01/commits-frontier.json'
 MANDATE_DIR = 'SYSTEM/ATTRIBUTION/mandates'
 MANDATE_FILE = re.compile(r'SYSTEM/ATTRIBUTION/mandates/pr-[1-9][0-9]*\.json')
 OPTIONAL_ROOT = {"LICENSE.md", "LICENSE-MIT.txt"}
@@ -48,6 +50,21 @@ def passive_svg(s):
         if any(re.search(r'url\s*\(|javascript:|https?:|data:',v,re.I) for v in e.attrib.values()): return False
         if any(e.get(k) not in {None,'none','#000000','#ffffff'} for k in ('fill','stroke')): return False
     return True
+
+def valid_frontier(raw):
+    # Only the canonical public marker is admitted, never the private seal or approval.
+    try:
+        d = json.loads(raw)
+    except (ValueError, UnicodeError):
+        return False
+    return (isinstance(d, dict)
+            and set(d) == {'challenge', 'repository', 'schema', 'scope', 'seal_sha256'}
+            and d['repository'] == '1478953693'
+            and d['schema'] == 'mc01-commits-frontier-marker/1'
+            and d['scope'] == 'TRANSITION_ONLY_NO_CREDIT'
+            and all(isinstance(d[k], str) and re.fullmatch(r'[a-f0-9]{64}', d[k])
+                    for k in ('challenge', 'seal_sha256'))
+            and raw == (json.dumps(d, sort_keys=True, separators=(',', ':'), ensure_ascii=False) + '\n').encode('utf-8'))
 
 def check(root):
     root = Path(root).resolve()
@@ -79,12 +96,15 @@ def check(root):
             mandate = MANDATE_FILE.fullmatch(rel.as_posix())
             if rel.as_posix().startswith(MANDATE_DIR + '/') and not mandate:
                 errors.append(f"unexpected mandate file: {rel}"); continue
-            if not mandate and rel.as_posix() not in CI_FILES | {'LICENSE-MIT.txt', 'SYSTEM/RECOVERY-SOURCES.json'} | BRAND_FILES | MC01_SOFTWARE and p.suffix not in ({'.py'} if rel.parts[0] in {'scripts','tests'} else {'.md'}):
+            if not mandate and rel.as_posix() not in CI_FILES | {'LICENSE-MIT.txt', 'SYSTEM/RECOVERY-SOURCES.json'} | BRAND_FILES | MC01_SOFTWARE | {MC01_FRONTIER} and p.suffix not in ({'.py'} if rel.parts[0] in {'scripts','tests'} else {'.md'}):
                 errors.append(f"unexpected extension: {rel}"); continue
             try: s = p.read_text(encoding='utf-8')
             except UnicodeError: errors.append(f"not UTF-8: {rel}"); continue
             files += 1
             if TOKEN.search(s): errors.append(f"token-like pattern: {rel}")
+            if rel.as_posix() == MC01_FRONTIER:
+                if not valid_frontier(p.read_bytes()): errors.append(f"invalid MC01 frontier marker: {rel}")
+                continue
             if rel.as_posix() in BRAND_FILES:
                 if not passive_svg(s): errors.append(f"nonpassive SVG: {rel}")
                 continue
