@@ -2,6 +2,10 @@
 
 Cronologia consolidata; non costituisce nuove release o eventi attribuiti.
 
+## 2026-12-13
+- MC01-C: matrice sintetica MC-C01–MC-C07 7/7 PASS; renderer sufficiente, provider integrato e cutover separati.
+- [Run sintetico 48769721490](https://github.com/BeerBelgio/DiGEST/actions/runs/48769721490) SUCCESS; sei rendering e replay ARTISTIC_NOOP. [Ciclo ordinario #25](https://github.com/BeerBelgio/DiGEST/actions/runs/49093970210) SUCCESS, MERGES 130. Main renderer invariato; provider integrato e promozione LIVE HOLD.
+
 ## 2026-12-11
 - MC01-A Consumer Readiness accettata: 5/5 supportati da code review, renderer invariato; matrice MC-C01–MC-C07 da qualificare con candidato DataBrag, NOT_RUN. Evolution, Workbench e labor limae HOLD.
 

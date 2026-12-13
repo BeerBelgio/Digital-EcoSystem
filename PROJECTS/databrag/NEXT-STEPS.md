@@ -1,11 +1,11 @@
 # DataBrag — Prossimi passi
 
-## Azione immediata — DATABRAG-002 / MC01 compatibilità storica e attribuzione GitHub-first
+## Azione immediata — DATABRAG-002 / MC01 true forward fallback e gate residui
 - **Owner:** ECHO · **Stato:** TO_PREPARE · **Priorità:** UNVERIFIED.
 
-MC01-A accettato; MC01-P consegnato il 11/12. Verificare selettivamente gli originali AG-04/B2 e la proiezione owner-only sigillata: semantica storica COMMITS 1370, OWNER/OWNER_DELEGATED, merge wrapper, commit infrastrutturali, sessioni FAIL e confini. Preparare contratto attributivo comune COMMITS/BUILDS, esplicito per sorgente, preservando la Policy 1.0 solo DES. GitHub-first, riuso delle consegne esistenti, Native Evidence Receipt HOLD; corsie locali differibili se non qualificabili senza nuova burocrazia. Nessuna estensione del credito o dell'autorità implicita. MC01-P è studio, non GO implementativo.
+Preservare lo Shadow COMMITS accettato (1373, +3). Dopo il prossimo normale merge DES con AG-03/AG-04 e readback LIVE MERGES, qualificare true forward fallback con COMMITS disabilitato, preservando il delta, le altre corsie, autorità e last-good. Non usare eventi artificiali, retrocrediti o modifiche produttive per la prova isolata.
 
-Mantenere MERGES LIVE, Standing 03 e main applicativi; preservare tutti i crediti maturati, confini, snapshot e last-good. Il futuro cutover richiede gate owner separato, qualificazione provider/consumer e rollback compatibile. GPR HOLD.
+RELEASES: preservare pubblicazione M3, receipt, journal e replay; qualificare separatamente il recovery da interruzione integrale senza ripubblicare la release. Nessun nuovo pilot o modifica di authority impliciti. MC02: chiudere disgiunzione storica ed epoch prima di ammettere eventi autentici; integrazione INDEX non è enrollment. Consumer DiGEST sintetico accettato; qualificazione integrata, rollback e GO owner separati. GPR HOLD.
 
 ## Azione in coda — DATABRAG-001 / Verificare il primo ciclo automatico MERGES LIVE
 - **Owner:** ECHO · **Stato:** DONE · **Priorità:** UNVERIFIED.

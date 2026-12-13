@@ -3,7 +3,7 @@
 ## Azione in pausa — DIGEST-002 / Qualificare consumer MC01 sul candidato provider
 - **Owner:** MATTE / ECHO · **Stato:** PAUSED · **Priorità:** UNVERIFIED.
 
-MC01-A Consumer Readiness accettata (code review 5/5). Attendere DataBrag candidato e fixture; qualificazione consolidata MC-C01–MC-C07: delta zero, attivazione parziale e simultanea, geometria, determinismo, replay/NOOP e limiti. Nessuna modifica renderer prevista; preservare schema, policy, coperture, baseline, cutoff e compatibilità checkpoint. Gate NOT_RUN. Cambio pin provider e promozione LIVE con autorizzazione distinta.
+MC01-C matrice sintetica 7/7 PASS / DES ACCEPTED. Renderer sufficiente; preservare harness, schema, policy, coperture, baseline, cutoff e compatibilità checkpoint. Attendere provider integrato DataBrag per qualificazione congiunta; nessuna implementazione renderer richiesta. Cambio pin provider e promozione LIVE con autorizzazione distinta.
 
 MERGES LIVE resta attivo. Evolution, Workbench, labor limae e ulteriori sviluppi del renderer HOLD.
 

@@ -2,6 +2,10 @@
 
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
 
+## 2026-12-13
+- MC02: producer INDEX opzionale integrato (#29); admission REV3 e cross-check sintetico accettati, epoch autentica HOLD.
+- [PR #29](https://github.com/BeerBelgio/index-html/pull/29) owner merge, AG-04 accettato, Pages SUCCESS; preflight filesystem/toolchain Intel/M5 e cross-check sintetico PASS/FAIL alternativi accettati. Nessun credito MC02, nuova release o sessione autentica. L'evento reale #29 è usato esclusivamente per il pilot COMMITS isolato; OPT-014 NO_CREDIT.
+
 ## 2026-12-10
 - [Release 0.25.0](https://github.com/BeerBelgio/index-html/releases/tag/0.25.0) FINAL / OWNER ACCEPTED, PR #21–#25 integrate; main/tag `81cf40aa1195c562eef03cb6e01339b526c81cdc`, tree `fe1ba809bbb1be11250c006ac6c0c324a49edb45`, head qualificato `a9b41df8c36b0f0a52b66015fdcf7c7e67453dc7`. [CI finale](https://github.com/BeerBelgio/index-html/actions/runs/48612237934) e [Pages](https://github.com/BeerBelgio/index-html/actions/runs/48612400962) SUCCESS. Candidata 0.24.0 superata senza release intermedia.
 - Editorial #22: overlay separato, documentazione inglese 58 tool / 393 controlli, nessuna modifica creativa. Background #21: sotto i cinque layer, input reale per FX, OFF iniziale, stato di sessione; nove verifiche LIVE Intel accettate secondo owner; M5 manuale NOT_RUN e overhead nativo non misurato.

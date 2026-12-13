@@ -89,3 +89,11 @@ Ricostruzione del nucleo DES pubblico: Foundation e governance comuni, diari con
 
 - Contratto per il passaggio prospettico una tantum da DESp, senza cambiare la semantica degli aggregati o acquisire nuovi crediti.
 - Autorizzazione normativa distinta per il ref pubblico DataBrag e separazione dagli originali privati. Registrate le pre-release pubblicate DataBrag 0.9.0 e DiGEST 0.15.0. Perimetro di autorità preventiva. FC08, policy e originali preservati. Attivazione separata.
+
+## Consolidamento documentale — MC01 / MC02, 13/12/2026
+
+- MERGES LIVE: DES #25, baseline 119 +11 = 130; Standing 03 resta limitata a MERGES/DES. [DataBrag Intake](https://github.com/BeerBelgio/DataBrag/actions/runs/49093899494) e [DiGEST render/publish](https://github.com/BeerBelgio/DiGEST/actions/runs/49093970210) SUCCESS.
+- COMMITS: frontiere prospettiche DES, B4~M4L, HUB e INDEX integrate con autorità produttiva esterna disabilitata. Shadow Zero e incremento autentico INDEX #29 (+3, 1373) accettati; replay e disabled fallback same-domain NOOP. True forward fallback da qualificare sul prossimo normale avanzamento DES.
+- RELEASES: sandbox M3, publisher autentico e receipt nativa qualificati; una sola pubblicazione, journal PUBLISHED, due replay NOOP. Cancellazione integrale prima di reconcile NOT_RUN, non sostituita da replay; preservare la release e le prove, nessun credito.
+- MC02: preparazione comune e producer INDEX opzionale #29 integrato, admission REV3 e cross-check sintetico accettati. Disgiunzione storica, epoch e enrollment HOLD. OPT-014 NO_CREDIT. Consumer DiGEST MC01-C 7/7 PASS sintetico, renderer sufficiente; gate integrato separato.
+- Aggiornamento ordinario dei diari [DataBrag](PROJECTS/databrag/STATUS.md), [INDEX](PROJECTS/index-html/STATUS.md), [DiGEST](PROJECTS/digest/STATUS.md) e Control Room. Nessun bump normativo, nuova attività censita, release, grant, modifica workflow, acquisizione o cutover implicito. Originali riservati conservati nelle sedi private. Il merge ordinario resta soggetto alla Standing 03 già vigente.

@@ -2,6 +2,12 @@
 
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
 
+## 2026-12-13
+- MC01 COMMITS: incremento autentico isolato 1370 → 1373, replay e fallback a dominio invariato accettati; LIVE invariato.
+- MERGES 130 / BASELINE_DELTA, baseline 119, Standing 03 invariata; [Intake](https://github.com/BeerBelgio/DataBrag/actions/runs/49093899494) SUCCESS. COMMITS [acquisizione autentica](https://github.com/BeerBelgio/DataBrag/actions/runs/49110518795) e riproduzione isolata accettate; true forward fallback NOT_RUN.
+- RELEASES M3: una pubblicazione sandbox, receipt nativa, risoluzione e due replay NOOP accettati; recovery dopo cancellazione integrale NOT_RUN. Nessun credito produttivo.
+- MC02: preparazione comune e admission INDEX REV3 qualificate; disgiunzione storica, epoch, enrollment e cutover HOLD. Vedi [stato](STATUS.md).
+
 ## 2026-12-11
 - MC01-A studio coordinato accettato; MC01-P consegnato, direzione GitHub-first e attribuzione OWNER/OWNER_DELEGATED per COMMITS/BUILDS da qualificare. Continuità baseline 1370 e trattamento di merge wrapper e commit infrastrutturali da verificare su originali storici. Native Evidence Receipt HOLD; corsie locali differibili, sessioni FAIL verificate subordinatamente alla continuità storica. Nessun GO implementativo o credito implicito.
 
