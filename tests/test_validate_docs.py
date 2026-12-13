@@ -119,3 +119,35 @@ class DocumentValidationTests(unittest.TestCase):
     def test_mc01_unknown_workflow_rejected(self):
         (self.ci_dir() / 'mc01-attribution-v2.yml').write_text('name: Unexpected\n')
         self.assertTrue(self.errs())
+
+    def frontier(self, **overrides):
+        import json
+        d = dict(challenge='a'*64, repository='1478953693',
+                 schema='mc01-commits-frontier-marker/1',
+                 scope='TRANSITION_ONLY_NO_CREDIT', seal_sha256='b'*64)
+        d.update(overrides)
+        p = self.mc01_dir().parent / 'commits-frontier.json'
+        p.write_bytes((json.dumps(d, sort_keys=True, separators=(',', ':')) + '\n').encode())
+        return p
+    def test_allowed_canonical_frontier(self):
+        self.frontier()
+        self.assertFalse(self.errs())
+    def test_frontier_private_field_rejected(self):
+        self.frontier(archive_sha256='c'*64)
+        self.assertTrue(self.errs())
+    def test_frontier_wrong_scope_rejected(self):
+        self.frontier(scope='LIVE')
+        self.assertTrue(self.errs())
+    def test_frontier_wrong_repository_rejected(self):
+        self.frontier(repository='1')
+        self.assertTrue(self.errs())
+    def test_frontier_invalid_digest_rejected(self):
+        self.frontier(challenge='x'*64)
+        self.assertTrue(self.errs())
+    def test_frontier_noncanonical_rejected(self):
+        p = self.frontier()
+        p.write_bytes(p.read_bytes() + b'\n')
+        self.assertTrue(self.errs())
+    def test_other_mc01_json_rejected(self):
+        (self.mc01_dir().parent / 'private-seal.json').write_text('{}')
+        self.assertTrue(self.errs())
