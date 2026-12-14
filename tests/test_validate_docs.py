@@ -104,6 +104,13 @@ class DocumentValidationTests(unittest.TestCase):
     def test_allowed_mc01_workflow(self):
         (self.ci_dir() / 'mc01-attribution-v1.yml').write_text('name: MC01\n')
         self.assertFalse(self.errs())
+    def test_allowed_mc01_milestone_receipt_paths(self):
+        d = self.ci_dir()
+        for name in ('mc01-controlled-receipt-v1.yml', 'mc01-controlled-receipt.yml'):
+            (d / name).write_text('name: Receipt\n')
+        self.assertFalse(self.errs())
+        (d / 'mc01-controlled-receipt-v2.yml').write_text('name: Unexpected\n')
+        self.assertTrue(self.errs())
     def test_allowed_mc01_exact_verifier(self):
         (self.mc01_dir() / 'mc01_probe.py').write_text('# candidate\n')
         self.assertFalse(self.errs())

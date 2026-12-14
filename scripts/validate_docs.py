@@ -18,6 +18,8 @@ CI_FILES = {
     '.github/workflows/recovery-notification.yml',
     '.github/workflows/recovery-source.yml',
     '.github/workflows/mc01-attribution-v1.yml',
+    '.github/workflows/mc01-controlled-receipt-v1.yml',
+    '.github/workflows/mc01-controlled-receipt.yml',
 }
 MC01_SOFTWARE = {'SYSTEM/ATTRIBUTION/MC01/v1/mc01_probe.py'}
 MC01_FRONTIER = 'SYSTEM/ATTRIBUTION/MC01/commits-frontier.json'
