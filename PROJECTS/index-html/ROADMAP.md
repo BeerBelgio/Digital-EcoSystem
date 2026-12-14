@@ -4,6 +4,7 @@
 
 - Verifica dello scheduler a fronte della cadence M5 intermittente, separata da costi pipeline, creatività e misure valide già accettate.
 - Code Optimization con Experimental A/B per gli FX Relief, Blur e Fiber Displace, preservando provenienza OpenMosh e revisione artistica separata. Le alternative WebGL2 dei generatori restano sperimentali.
+- FX-EXPERIMENTAL: preservare Scan Accumulator FX / OPT-026 come linea creativa autonoma, HOLD fino al completamento delle ottimizzazioni correnti; nessuna integrazione nel catalogo produttivo.
 - Native Audio-Driven Tools con ingresso audio diretto, waveform e FFT, distinti dall’attuale `audio[]`.
 - Porting Bridge con gate indipendenti. Background e Dual FX sono qualificati in INDEX nel perimetro accettato, senza estensione automatica al doppio FX Bridge. 4K resta fuori dai requisiti del sito.
 

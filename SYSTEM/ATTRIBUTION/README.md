@@ -44,6 +44,8 @@ Il [controllo locale](../../scripts/check-git-identity.py) si usa per i soli com
 
 Questa verifica attesta gli header e l’associazione GitHub. Firma, esecuzione materiale, lineage, accettazione owner e credito dipendono dalle rispettive prove e dai gate già previsti. I contributi autentici esterni o misti seguono la review prevista. Lo storico rimane invariato. Nessun hook, workflow o richiesta di credenziali aggiuntivi.
 
+**Incidente storico (14/12/2026).** Il [commit DataBrag `380add9`](https://github.com/BeerBelgio/DataBrag/commit/380add9175bc0eb5e3729d92decb31fd536d2e64) è stato associato impropriamente all’account GitHub ID `58981` per effetto dei metadati author/committer. L’associazione non attesta una collaborazione effettiva. Si preserva lo storico e si adotta il controllo preventivo sopra descritto; l’attribuzione storica non è stata rimossa.
+
 ## Requisiti di attivazione e adozione
 
 AG-02 ha provato metadata e verifica fidata nel perimetro sperimentale; AG-03 vincola anche policy e workflow al base esatto; head, base, policy o verificatore cambiati invalidano la prova. AG-03 richiede decisione normativa, prova di attivazione e merge owner a due genitori (head verificato come secondo genitore); squash/rebase fuori dal percorso automatico. AG-04 riconcilia fatti DataBrag e proiezione DES con cutoff esplicito, lineage, deduplica, replay identico no-op e conflitti bloccati, senza riscrivere il ledger. Nessuna estensione cross-repo, release o deploy implicita. Il controllo locale non dimostra authorship fisica, attore autenticato, tempo pre-merge, assenza di coautori non dichiarati, né accettazione owner.
