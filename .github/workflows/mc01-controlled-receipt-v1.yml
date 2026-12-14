@@ -1,0 +1,35 @@
+# Proposed DES reusable workflow. NOT INSTALLED.
+name: MC01 milestone original receipt reusable
+on:
+  workflow_call:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  receipt:
+    if: github.event_name == 'release' && github.event.action == 'published' && github.run_attempt == '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - name: Require exact current central main before executing provider
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROVIDER: ${{ vars.MC01_MILESTONE_PROVIDER_HEAD }}
+        run: |
+          set -euo pipefail
+          [[ "$PROVIDER" =~ ^[0-9a-f]{40}$ ]]
+          test "$(gh api --method GET repos/BeerBelgio/DataBrag/git/ref/heads/main --jq '.object.sha')" = "$PROVIDER"
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: BeerBelgio/DataBrag
+          ref: ${{ vars.MC01_MILESTONE_PROVIDER_HEAD }}
+          persist-credentials: false
+      - name: Read original publication and emit minimized native receipt
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROVIDER: ${{ vars.MC01_MILESTONE_PROVIDER_HEAD }}
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$PROVIDER"
+          test "$(gh api --method GET repos/BeerBelgio/DataBrag/git/ref/heads/main --jq '.object.sha')" = "$PROVIDER"
+          python3 -B mc01_milestone_hosted.py receipt
