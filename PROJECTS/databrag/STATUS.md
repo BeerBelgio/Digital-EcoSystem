@@ -6,11 +6,17 @@ next_owner: "ECHO"
 priority: "UNVERIFIED"
 effort: "UNVERIFIED"
 observed_at: "2026-12-14"
-build_ref: "FC08 · pre-release 0.9.0 / MO01 LIVE"
-next_action: "DATABRAG-002 — MC01 COMMITS LIVE e gate residui"
+build_ref: "FC08 · pre-release 0.9.0 / MC01 R2 LIVE"
+next_action: "DATABRAG-002 — Preservare R2 LIVE e i gate residui"
 ---
 
 # DataBrag — Stato
+
+## Checkpoint 14/12/2026 — R2 LIVE RESTORED
+
+[DataBrag #28](https://github.com/BeerBelgio/DataBrag/pull/28) integrata sul [main R2](https://github.com/BeerBelgio/DataBrag/tree/8e66cbf01d06360bf3a287e42e761098d02e65cd). Il [primo dispatch owner I3](https://github.com/BeerBelgio/DataBrag/actions/runs/49335472620) è fallito per HTTP 503 al controllo d’identità della repository, prima dell’acquisizione. Checkpoint invariato e journal preservato. Dopo preflight fresco e GO separato, [un nuovo dispatch owner](https://github.com/BeerBelgio/DataBrag/actions/runs/49346599338) ha concluso SUCCESS / QUALIFIED e avviato DiGEST. Readback tecnico DES e verifica artistica owner accettati. Ripristinato soltanto il relay DES.
+
+**Contatori al checkpoint.** MERGES 133 (119 +14), COMMITS 1396 (1370 +26), incremento effettivo del recovery +12. RELEASES 19, BUILDS 201, REVISIONS 27 e TEST SESSIONS 33 FROZEN. PROJECTS 10 e ACTIVITIES 8 FULL. Il rebind tecnico COMMITS generation 2 è durabile. Standing 03 e autorità COMMITS indipendenti e invariate, con scadenza 09/01/2027 16:47:24 UTC. [Storage](https://github.com/BeerBelgio/DataBrag/tree/dc4120ad90dc407c720c5d147388077c83e8d178) e [snapshot pubblico](https://github.com/BeerBelgio/DataBrag/blob/d364c49ced0ff67a3b9cc96104e70de65f8712a3/snapshots/current.json). [Readback DiGEST e Garden](../digest/STATUS.md#checkpoint-14122026--r2-live-restored). RELEASES produttivo, zero seal ed epoch/enrollment MC02 restano HOLD.
 
 ## Checkpoint 14/12/2026 — MC01 COMMITS LIVE
 

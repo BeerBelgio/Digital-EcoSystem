@@ -34,6 +34,18 @@ python3 -B scripts/check_attribution.py --repo . \
 
 Output JSON locale: PASS (exit 0), FAIL (1), INTAKE (2), REVIEW (3). Include coppia base/head, SHA-256 dei byte del manifest quando valido, digest del verificatore, schema e identità dichiarate. Sempre `metadata_authenticated: false`, `credit_authorized: false`. Una nuova verifica su head cambiato può passare, ma non riutilizza la prova precedente. La CI documentale esegue soltanto le regressioni sintetiche, non il gate sui contributi. Nessun manifest retroattivo per le PR già integrate o per questa fase.
 
+## Controllo operativo dell’identità Git
+
+Il [controllo locale](../../scripts/check-git-identity.py) si usa per i soli commit interni che devono collegarsi al profilo owner, anche quando il lavoro è delegato. Si esegue dalla copia DES fidata con `--repo` puntato al clone di lavoro. Indirizzo operativo approvato `310602177+BeerBelgio@users.noreply.github.com`, verificato sul [commit pubblico di riferimento](https://github.com/BeerBelgio/Digital-EcoSystem/commit/d64135f38a4404ed8a35423b49b98e241d3f73c4) contro entrambi gli ID REST `310602177`. Un eventuale cambio d’identità richiede una nuova verifica owner. Il manifest continua a riportare l’esecutore reale, per esempio Codex o Echo.
+
+1. **Pre-commit.** Eseguire `python3 -B scripts/check-git-identity.py --repo <clone>` nello stesso ambiente del commit. Il controllo legge author e committer effettivi con `git var`, compresi gli override di ambiente.
+2. **Pre-push.** Per ogni nuovo commit, ripetere con `--commit <SHA-completo>` e verificare gli header Git raw già persistiti, compresi eventuali override `--author`. Un esito HOLD richiede una verifica dell’identità prima della pubblicazione.
+3. **Pre-merge.** Sul base/head esatto riletto, ripetere per tutti i commit introdotti aggiungendo `--github-repo BeerBelgio/<repo>`. Il readback conferma lo SHA e gli ID account REST di author e committer. Ricontrollare dopo cambi di head. Il perimetro copre Digital-EcoSystem, DataBrag, DiGEST, index-html, beerbelgio.github.io, b4-m4l, email-signatures e beerbelgio. La CI e il gate di attribuzione vigente restano in vigore.
+
+Questa verifica attesta gli header e l’associazione GitHub. Firma, esecuzione materiale, lineage, accettazione owner e credito dipendono dalle rispettive prove e dai gate già previsti. I contributi autentici esterni o misti seguono la review prevista. Lo storico rimane invariato. Nessun hook, workflow o richiesta di credenziali aggiuntivi.
+
+**Incidente storico (14/12/2026).** Il [commit DataBrag `380add9`](https://github.com/BeerBelgio/DataBrag/commit/380add9175bc0eb5e3729d92decb31fd536d2e64) è stato associato impropriamente all’account GitHub ID `58981` per effetto dei metadati author/committer. L’associazione non attesta una collaborazione effettiva. Si preserva lo storico e si adotta il controllo preventivo sopra descritto; l’attribuzione storica non è stata rimossa.
+
 ## Requisiti di attivazione e adozione
 
 AG-02 ha provato metadata e verifica fidata nel perimetro sperimentale; AG-03 vincola anche policy e workflow al base esatto; head, base, policy o verificatore cambiati invalidano la prova. AG-03 richiede decisione normativa, prova di attivazione e merge owner a due genitori (head verificato come secondo genitore); squash/rebase fuori dal percorso automatico. AG-04 riconcilia fatti DataBrag e proiezione DES con cutoff esplicito, lineage, deduplica, replay identico no-op e conflitti bloccati, senza riscrivere il ledger. Nessuna estensione cross-repo, release o deploy implicita. Il controllo locale non dimostra authorship fisica, attore autenticato, tempo pre-merge, assenza di coautori non dichiarati, né accettazione owner.

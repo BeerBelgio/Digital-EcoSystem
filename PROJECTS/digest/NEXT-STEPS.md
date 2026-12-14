@@ -1,9 +1,9 @@
 # DiGEST — Prossimi passi
 
-## Azione in pausa — DIGEST-002 / Verificare il primo incremento prospettico COMMITS LIVE
+## Azione in pausa — DIGEST-002 / Preservare il consumer R2 qualificato
 - **Owner:** MATTE / ECHO · **Stato:** PAUSED · **Priorità:** UNVERIFIED.
 
-Consumer integrato e migrazione iniziale LIVE accettati. Preservare il last-good qualificato. Alla prima variazione prospettica COMMITS LIVE da evento autorizzato, verificare il binding dello snapshot, il risultato del consumer e il readback dell’eventuale pubblicazione. Esito prospettico NOT_RUN.
+Conservare il last-good del consumer R2 e il readback tecnico e artistico I3. Per successivi eventi già autorizzati verificare il binding dello snapshot, il risultato del consumer e il readback dell’eventuale pubblicazione.
 
 Evolution, Workbench e labor limae HOLD. L’etichetta storica `PUBLISHED_SYNTHETIC` rimane debito terminologico.
 

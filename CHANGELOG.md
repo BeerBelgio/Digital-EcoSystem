@@ -104,3 +104,9 @@ Ricostruzione del nucleo DES pubblico: Foundation e governance comuni, diari con
 - MERGES 131 e COMMITS 1373 a BASELINE_DELTA, quattro aggregati FROZEN e due FULL. Standing 03 MERGES/DES ed enrollment COMMITS separati. Primo incremento prospettico COMMITS LIVE NOT_RUN.
 - RELEASES M3 qualificazione funzionale accettata. Cancellazione integrale hosted NOT_RUN come limite; RELEASES produttivo non autorizzato. MC02 epoch ed enrollment HOLD. Etichetta storica del publisher `PUBLISHED_SYNTHETIC` registrata come debito, con snapshot reale `synthetic=false`.
 - Solo diari e Control Room. Fasi, attività, governance e Attribution Policy 1.0 invariate.
+
+## Consolidamento documentale — R2, INDEX e identità Git, 14/12/2026
+
+- [DataBrag R2 e recovery I3](PROJECTS/databrag/STATUS.md#checkpoint-14122026--r2-live-restored), [consumer DiGEST R2](PROJECTS/digest/STATUS.md#checkpoint-14122026--r2-live-restored) e relay DES ripristinato dopo accettazione tecnica e artistica. MERGES 133, COMMITS 1396 generation 2 e RELEASES 19 FROZEN.
+- [INDEX 0.26.0 / Benchmark 0.4.2](PROJECTS/index-html/STATUS.md#checkpoint-14122026--0260-e-benchmark-042), checkpoint accettato con undici generatori ottimizzati, 4.046 osservazioni e 58 revisioni classificate. Release formale separata.
+- [Controllo locale dell’identità Git](SYSTEM/ATTRIBUTION/README.md#controllo-operativo-dellidentità-git) per i commit interni con indirizzo owner approvato. Readback REST sugli otto repository produttivi. Storico, collaborazioni, Attribution Policy 1.0 e gate esistenti preservati.
