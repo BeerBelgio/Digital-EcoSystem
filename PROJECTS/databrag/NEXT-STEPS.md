@@ -1,11 +1,11 @@
 # DataBrag — Prossimi passi
 
-## Azione immediata — DATABRAG-002 / MC01 COMMITS LIVE e gate residui
+## Azione immediata — DATABRAG-002 / Preservare R2 LIVE e i gate residui
 - **Owner:** ECHO · **Stato:** TO_PREPARE · **Priorità:** UNVERIFIED.
 
-True forward fallback, migrazione LIVE e consumer integrato chiusi. Al prossimo evento ordinario autorizzato, verificare separatamente il primo incremento prospettico COMMITS LIVE, oggi NOT_RUN. Confrontare commit introdotti e merge wrapper eleggibili, deduplica, snapshot, readback e preservazione delle esclusioni, senza creare eventi di prova.
+Preservare il checkpoint R2 LIVE, autorità e rebind COMMITS accettati. Il recovery I3 ha già verificato un incremento reale. Osservare i futuri eventi ordinari secondo il perimetro vigente senza ripetere il dispatch I3.
 
-RELEASES M3: conservare qualificazione funzionale, receipt e replay. Cancellazione integrale hosted NOT_RUN come limite della prova. RELEASES produttivo non autorizzato. MC02: epoch ed enrollment HOLD. GPR HOLD.
+RELEASES M3 resta qualificata nel perimetro sandbox, con cancellazione integrale hosted NOT_RUN. Attivazione produttiva RELEASES e zero seal richiedono un GO separato. MC02 epoch ed enrollment e GPR restano HOLD.
 
 ## Azione in coda — DATABRAG-001 / Verificare il primo ciclo automatico MERGES LIVE
 - **Owner:** ECHO · **Stato:** DONE · **Priorità:** UNVERIFIED.

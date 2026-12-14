@@ -6,11 +6,15 @@ next_owner: "MATTE / ECHO"
 priority: "UNVERIFIED"
 effort: "UNVERIFIED"
 observed_at: "2026-12-14"
-build_ref: "FC08 · pre-release 0.15.0 / MO01 LIVE"
-next_action: "DIGEST-002 — Verificare il primo incremento prospettico COMMITS LIVE"
+build_ref: "FC08 · pre-release 0.15.0 / MC01 R2 LIVE"
+next_action: "DIGEST-002 — Preservare il consumer R2 qualificato"
 ---
 
 # DiGEST — Stato
+
+## Checkpoint 14/12/2026 — R2 LIVE RESTORED
+
+[DiGEST #29](https://github.com/BeerBelgio/DiGEST/pull/29) integrata sul [main R2](https://github.com/BeerBelgio/DiGEST/tree/6db6d5b10ee985675ea56e06d2051dbf94044b75). [Consumer I3](https://github.com/BeerBelgio/DiGEST/actions/runs/49347233836) avviato automaticamente da DataBrag, render e publish SUCCESS, rollback SKIPPED. Il readback ha verificato l’identità dell’SVG tra [recovery-shadow](https://github.com/BeerBelgio/DiGEST/tree/f79b196509935b6309b11e741240e42d77672f9a) e [profilo pubblico](https://github.com/BeerBelgio/BeerBelgio/commit/11365e3b23cc72642517e28356cbf67eae444185). SHA-256 SVG `a3688f844556b73f2c64638807715e58d23d319b424095c22a75c65f1fc30d29`. DES ha accettato il readback tecnico e Matte la resa visiva. Il marker storico `PUBLISHED_SYNTHETIC` resta debito terminologico. Lo snapshot è reale e ha `synthetic=false`. [Checkpoint provider](../databrag/STATUS.md#checkpoint-14122026--r2-live-restored). Evolution e Workbench HOLD.
 
 ## Checkpoint 14/12/2026 — MC01 COMMITS LIVE
 

@@ -1,18 +1,24 @@
 ---
 project: "INDEX HTML"
-phase: "FINAL"
+phase: "CANDIDATE"
 work_state: "TO_PREPARE"
 next_owner: "MATTE"
 priority: "MEDIUM"
 effort: "S"
-observed_at: "2026-12-13"
-build_ref: "0.25.0 FINAL + INDEX Benchmark 0.4.0 FINAL"
+observed_at: "2026-12-14"
+build_ref: "0.26.0 CANDIDATE + INDEX Benchmark 0.4.2 · checkpoint accettato"
 next_action: "INDEX-002 — Valutare il mandato CF-001"
 ---
 
 # INDEX HTML — Stato
 
-**Checkpoint 13/12/2026 — MC02 producer.** [PR #29](https://github.com/BeerBelgio/index-html/pull/29) integrata dall'owner, AG-04 accettato; merge `d4a4159863f3e9b2c230a2d0245cac5a2c772e4e`, [Pages](https://github.com/BeerBelgio/index-html/actions/runs/49108744399) SUCCESS. Runner locale A/B opzionale e additivo, distinto dal benchmark pubblicato; admission REV3 e cross-check sintetico con DataBrag accettati per esiti conclusivi alternativi PASS/FAIL, replay senza duplicati. Preflight filesystem/toolchain Intel e M5 accettato, non prova una nuova sessione WebGL2. Nessuna nuova sessione autentica, epoch o credito MC02. OPT-014 e sviluppo creativo ordinario NO_CREDIT; nessuna attesa dell'epoch per il lavoro INDEX. La release 0.25.0 FINAL e Benchmark 0.4.0 FINAL rimangono i riferimenti di rilascio, non una nuova promozione.
+## Checkpoint 14/12/2026 — 0.26.0 e Benchmark 0.4.2
+
+Checkpoint accettato sul [main INDEX](https://github.com/BeerBelgio/index-html/tree/577ceccdf31dc99c8ea8d0d1d546263b117c49d2). [PR #30](https://github.com/BeerBelgio/index-html/pull/30) integra undici generatori ottimizzati accettati dall’owner, dieci WebGL1 e uno Canvas2D. Contratto generatori v1.0, compositor, Dual FX e 38 FX preservati. La qualifica M5 comprende 50/50 blocchi e la conferma Sticky Plants 8/8 a 60 fps, zero slot mancati in quel supplemento. L’intermittenza di cadence nelle successive misure Global resta oggetto di indagine. I risultati valgono nel perimetro qualificato. [Note e identità delle revisioni](https://github.com/BeerBelgio/index-html/blob/577ceccdf31dc99c8ea8d0d1d546263b117c49d2/docs/releases/0.26.0.md).
+
+[PR #32](https://github.com/BeerBelgio/index-html/pull/32) consolida Benchmark 0.4.2 e il [dataset](https://github.com/BeerBelgio/index-html/blob/577ceccdf31dc99c8ea8d0d1d546263b117c49d2/performance/README.md) con **4.046 osservazioni PASS** su sette run e **58 revisioni correnti classificate**. Dei Global LIVE da 8 s, Intel 978/980 con due caricamenti falliti esclusi tramite import parziale esplicito, M5 980/980. Perimetro Legacy / NO_CREDIT, senza nuova epoch o enrollment MC02. L’integrazione su main e la disponibilità Pages sono distinte dalla release formale. Ultima release FINAL 0.25.0. Pubblicazione 0.26.0 separata.
+
+**Checkpoint 13/12/2026 — MC02 producer.** [PR #29](https://github.com/BeerBelgio/index-html/pull/29) integrata dall'owner, AG-04 accettato; merge `d4a4159863f3e9b2c230a2d0245cac5a2c772e4e`, [Pages](https://github.com/BeerBelgio/index-html/actions/runs/49108744399) SUCCESS. Runner locale A/B opzionale e additivo, distinto dal benchmark pubblicato; admission REV3 e cross-check sintetico con DataBrag accettati per esiti conclusivi alternativi PASS/FAIL, replay senza duplicati. Preflight filesystem/toolchain Intel e M5 accettato, non prova una nuova sessione WebGL2. Nessuna nuova sessione autentica, epoch o credito MC02. OPT-014 e sviluppo creativo ordinario NO_CREDIT; nessuna attesa dell'epoch per il lavoro INDEX. Al checkpoint del 13/12 i riferimenti di rilascio erano 0.25.0 FINAL e Benchmark 0.4.0 FINAL.
 
 **Baseline documentale:** 10/12/2026. **Build:** 0.25.0 FINAL; INDEX Benchmark 0.4.0 FINAL. **Stato lavoro:** TO_PREPARE.
 
