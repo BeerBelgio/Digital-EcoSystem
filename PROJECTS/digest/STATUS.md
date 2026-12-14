@@ -5,14 +5,22 @@ work_state: "PAUSED"
 next_owner: "MATTE / ECHO"
 priority: "UNVERIFIED"
 effort: "UNVERIFIED"
-observed_at: "2026-12-13"
+observed_at: "2026-12-14"
 build_ref: "FC08 · pre-release 0.15.0 / MO01 LIVE"
-next_action: "DIGEST-002 — Qualificare consumer MC01 sul candidato provider"
+next_action: "DIGEST-002 — Verificare il primo incremento prospettico COMMITS LIVE"
 ---
 
 # DiGEST — Stato
 
-**Checkpoint 13/12/2026.** [Render/publish ordinario DES #25](https://github.com/BeerBelgio/DiGEST/actions/runs/49093970210) SUCCESS, MERGES 130; [profilo](https://github.com/BeerBelgio/BeerBelgio/commit/6e5f7b6a05cb9be50cabc49e56eff83f31672186) e recovery-shadow al checkpoint, main applicativo invariato. Nessuna attivazione dei cinque aggregati congelati.
+## Checkpoint 14/12/2026 — MC01 COMMITS LIVE
+
+**Consumer integrato qualificato e migrazione iniziale accettata.** [DiGEST #27](https://github.com/BeerBelgio/DiGEST/pull/27) integrata nel [main qualificato](https://github.com/BeerBelgio/DiGEST/tree/290f71220ee17563dd8a86f969b12d2243f3f7bb). [Run produttivo](https://github.com/BeerBelgio/DiGEST/actions/runs/49246988627) SUCCESS / `RENDERED` sullo [snapshot DataBrag accettato](../databrag/STATUS.md#checkpoint-14122026--mc01-commits-live). Pubblicazione end-to-end in 139 s, readback Git e accettazione visiva owner PASS. [Recovery-shadow](https://github.com/BeerBelgio/DiGEST/tree/0c89334cc141de7b1965e401edc19dc63c17d8f1) e [profilo pubblico](https://github.com/BeerBelgio/BeerBelgio/commit/f88364499f19156c3d62e7eb42fda0f3f1a71275) al checkpoint. SHA-256 SVG `4b748a8cf3cdcbfba985060dd99899c6c3135f6178b1acdf4c25d00b47c8191f`.
+
+**Limiti.** Primo incremento prospettico COMMITS LIVE NOT_RUN. `PUBLISHED_SYNTHETIC` è un’etichetta storica del publisher. Lo snapshot di questo ciclo è reale, con `synthetic=false`. Debito terminologico registrato senza modifica applicativa. Evolution e Workbench HOLD.
+
+## Checkpoint storico 13/12/2026 — prima della migrazione COMMITS LIVE
+
+**Stato al 13/12/2026.** [Render/publish ordinario DES #25](https://github.com/BeerBelgio/DiGEST/actions/runs/49093970210) SUCCESS, MERGES 130; [profilo](https://github.com/BeerBelgio/BeerBelgio/commit/6e5f7b6a05cb9be50cabc49e56eff83f31672186) e recovery-shadow al checkpoint, main applicativo invariato. Nessuna attivazione dei cinque aggregati congelati.
 
 **MC01-C SYNTHETIC CONSUMER QUALIFICATION / DES ACCEPTED.** [Run 48769721490](https://github.com/BeerBelgio/DiGEST/actions/runs/48769721490) SUCCESS attempt 1; MC-C01–MC-C07 7/7 PASS, sei rendering, attivazione parziale/simultanea, geometria, determinismo, replay/ARTISTIC_NOOP, limiti e last-good. Renderer sufficiente nel perimetro qualificato. Preservare harness e prove; attesa provider integrato, nessun cambio pin, nuova implementazione renderer o cutover impliciti.
 

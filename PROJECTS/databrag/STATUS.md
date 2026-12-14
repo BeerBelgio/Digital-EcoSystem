@@ -5,14 +5,24 @@ work_state: "TO_PREPARE"
 next_owner: "ECHO"
 priority: "UNVERIFIED"
 effort: "UNVERIFIED"
-observed_at: "2026-12-13"
+observed_at: "2026-12-14"
 build_ref: "FC08 · pre-release 0.9.0 / MO01 LIVE"
-next_action: "DATABRAG-002 — MC01 true forward fallback e gate residui"
+next_action: "DATABRAG-002 — MC01 COMMITS LIVE e gate residui"
 ---
 
 # DataBrag — Stato
 
-## Checkpoint 13/12/2026 — MC01 / MC02
+## Checkpoint 14/12/2026 — MC01 COMMITS LIVE
+
+**Migrazione iniziale accettata tecnicamente e artisticamente dall’owner.** [DataBrag #24](https://github.com/BeerBelgio/DataBrag/pull/24) e [#25](https://github.com/BeerBelgio/DataBrag/pull/25) integrate nel [main qualificato](https://github.com/BeerBelgio/DataBrag/tree/3c2548f4999162a580fd83fd5d20e6c29e67380d). Continuità legacy dopo FIX01 qualificata il 13/12, I7 e I8 accettati e installazione REV2 riuscita. [Run produttivo](https://github.com/BeerBelgio/DataBrag/actions/runs/49246754172) SUCCESS / `MIGRATED_ZERO`. True forward fallback e consumer integrato chiusi. Primo incremento prospettico COMMITS LIVE: NOT_RUN.
+
+**Contatori al checkpoint.** MERGES 131 (119 +12) e COMMITS 1373 (1370 +3) in BASELINE_DELTA. RELEASES 19, BUILDS 201, REVISIONS 27 e TEST SESSIONS 33 FROZEN. PROJECTS 10 e ACTIVITIES 8 FULL. Adottate tre identità COMMITS di INDEX #29, preservate tre esclusioni DES #26. Standing 03 resta limitata a MERGES/DES. Enrollment COMMITS generation 1, OWNER_PR, quattro sorgenti, scadenza 09/01/2027 16:47:24 UTC. Le due autorità sono indipendenti.
+
+**Readback.** [Storage](https://github.com/BeerBelgio/DataBrag/tree/797883492b5343029822d7a8fa13e3c88e82ad29) e [snapshot pubblico](https://github.com/BeerBelgio/DataBrag/blob/70da65a3e74be522d8d9f698cf4d834e96d47ba2/snapshots/current.json). SHA-256 snapshot `3539c80e78e50e77d2eef0ead9cc5f7bba37d499c932d759cbeccfaa284577f7`. Consumo e pubblicazione documentati nel [checkpoint DiGEST](../digest/STATUS.md#checkpoint-14122026--mc01-commits-live).
+
+**RELEASES M3** qualificazione funzionale accettata in sandbox. Cancellazione integrale hosted NOT_RUN, limite della prova. RELEASES produttivo non autorizzato. MC02 mantiene epoch ed enrollment in HOLD. GPR HOLD.
+
+## Checkpoint storico 13/12/2026 — prima della migrazione COMMITS LIVE
 
 MERGES LIVE 130 (119 +11), Standing 03 limitata a DES fino al 09/01/2027 16:47:24 UTC. [Intake #25](https://github.com/BeerBelgio/DataBrag/actions/runs/49093899494) SUCCESS; [snapshot pubblico](https://github.com/BeerBelgio/DataBrag/blob/62b485f3cf94c0fa3e98e286a2ff103a565e27bd/snapshots/current.json). COMMITS 1370, RELEASES 19, BUILDS 201, REVISIONS 27, TEST SESSIONS 33 restano BASELINE_ONLY/FROZEN; PROJECTS 10 e ACTIVITIES 8 FULL.
 

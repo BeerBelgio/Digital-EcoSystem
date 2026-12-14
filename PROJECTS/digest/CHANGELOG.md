@@ -2,6 +2,11 @@
 
 Cronologia consolidata; non costituisce nuove release o eventi attribuiti.
 
+## 2026-12-14
+- COMMITS LIVE: consumer integrato e pubblicazione iniziale accettati dall’owner.
+- DiGEST #27 integrata. Consumer MC01 integrato e [primo rendering post-migrazione COMMITS LIVE](https://github.com/BeerBelgio/DiGEST/actions/runs/49246988627) SUCCESS / `RENDERED`. Pubblicazione end-to-end in 139 s, readback Git e accettazione tecnica e artistica owner PASS. Primo incremento prospettico LIVE NOT_RUN.
+- `PUBLISHED_SYNTHETIC` resta un’etichetta storica del publisher. Snapshot LIVE con `synthetic=false`. Vedi [checkpoint, shadow e SVG](STATUS.md#checkpoint-14122026--mc01-commits-live).
+
 ## 2026-12-13
 - MC01-C: matrice sintetica MC-C01–MC-C07 7/7 PASS; renderer sufficiente, provider integrato e cutover separati.
 - [Run sintetico 48769721490](https://github.com/BeerBelgio/DiGEST/actions/runs/48769721490) SUCCESS; sei rendering e replay ARTISTIC_NOOP. [Ciclo ordinario #25](https://github.com/BeerBelgio/DiGEST/actions/runs/49093970210) SUCCESS, MERGES 130. Main renderer invariato; provider integrato e promozione LIVE HOLD.

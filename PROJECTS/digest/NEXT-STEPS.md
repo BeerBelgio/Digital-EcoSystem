@@ -1,11 +1,11 @@
 # DiGEST — Prossimi passi
 
-## Azione in pausa — DIGEST-002 / Qualificare consumer MC01 sul candidato provider
+## Azione in pausa — DIGEST-002 / Verificare il primo incremento prospettico COMMITS LIVE
 - **Owner:** MATTE / ECHO · **Stato:** PAUSED · **Priorità:** UNVERIFIED.
 
-MC01-C matrice sintetica 7/7 PASS / DES ACCEPTED. Renderer sufficiente; preservare harness, schema, policy, coperture, baseline, cutoff e compatibilità checkpoint. Attendere provider integrato DataBrag per qualificazione congiunta; nessuna implementazione renderer richiesta. Cambio pin provider e promozione LIVE con autorizzazione distinta.
+Consumer integrato e migrazione iniziale LIVE accettati. Preservare il last-good qualificato. Alla prima variazione prospettica COMMITS LIVE da evento autorizzato, verificare il binding dello snapshot, il risultato del consumer e il readback dell’eventuale pubblicazione. Esito prospettico NOT_RUN.
 
-MERGES LIVE resta attivo. Evolution, Workbench, labor limae e ulteriori sviluppi del renderer HOLD.
+Evolution, Workbench e labor limae HOLD. L’etichetta storica `PUBLISHED_SYNTHETIC` rimane debito terminologico.
 
 ## Azione in coda — DIGEST-001 / Verificare la prima promozione automatica SVG LIVE
 - **Owner:** MATTE / ECHO · **Stato:** DONE · **Priorità:** UNVERIFIED.

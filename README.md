@@ -21,7 +21,7 @@ Il DES coordina la conoscenza, gli standard e l'evoluzione dei progetti indipend
 - [Research](RESEARCH/README.md): conoscenza acquisita, studi aperti.
 - [Changelog](CHANGELOG.md): evoluzione del sistema.
 
-**Edizione documentale 0.5.0 · governance 0.4.1 vigente, revisione 0.4.2 candidata.** [Release DES 0.4.0](https://github.com/BeerBelgio/Digital-EcoSystem/releases/tag/0.4.0) pubblicata il 01/12/2026; Attribution Policy 1.0 attiva e primo gate ordinario verificato. Continuità storica e prima adozione circoscritta accettate in privato; nessun trasferimento delle evidenze. La Control Room deriva dai diari dei progetti, non da una nuova acquisizione produttiva. DESp resta congelato e le Actions storiche disabilitate. Dal 08/12/2026 [Spatophillium è LIVE](https://github.com/BeerBelgio/BeerBelgio/commit/a5fdf5efb481cafb630a893384ae0e2f883727a7): primo ciclo produttivo assistito DES / DataBrag / DiGEST; dal 10/12 MO01 automatico LIVE per MERGES. Al checkpoint #25 MERGES 130, cinque aggregati FROZEN e due FULL; le altre corsie restano gate separati. La release documentale 0.5.0 è proposta, non pubblicata. La [M4L Foundation](FOUNDATION/M4L/M4L-FOUNDATION.md) recepisce la direzione di indipendenza implementativa approvata; nessuna modifica dei device o dei diritti implicita. Per le condizioni applicabili vedere [LICENSE](LICENSE.md) e [NOTICE](NOTICE.md).
+**Edizione documentale 0.5.0 · governance 0.4.1 vigente, revisione 0.4.2 candidata.** [Release DES 0.4.0](https://github.com/BeerBelgio/Digital-EcoSystem/releases/tag/0.4.0) pubblicata il 01/12/2026; Attribution Policy 1.0 attiva e primo gate ordinario verificato. Continuità storica e prima adozione circoscritta accettate in privato; nessun trasferimento delle evidenze. La Control Room deriva dai diari dei progetti, non da una nuova acquisizione produttiva. DESp resta congelato e le Actions storiche disabilitate. Dal 08/12/2026 [Spatophillium è LIVE](https://github.com/BeerBelgio/BeerBelgio/commit/a5fdf5efb481cafb630a893384ae0e2f883727a7): primo ciclo produttivo assistito DES / DataBrag / DiGEST; dal 10/12 MO01 automatico LIVE per MERGES. Al checkpoint del 14/12, [migrazione COMMITS LIVE](PROJECTS/databrag/STATUS.md#checkpoint-14122026--mc01-commits-live) accettata tecnicamente e artisticamente. MERGES 131 e COMMITS 1373 a BASELINE_DELTA, quattro aggregati FROZEN e due FULL. Primo incremento prospettico COMMITS LIVE NOT_RUN. La release documentale 0.5.0 è proposta, non pubblicata. La [M4L Foundation](FOUNDATION/M4L/M4L-FOUNDATION.md) recepisce la direzione di indipendenza implementativa approvata; nessuna modifica dei device o dei diritti implicita. Per le condizioni applicabili vedere [LICENSE](LICENSE.md) e [NOTICE](NOTICE.md).
 
 
 <!-- DES:DASHBOARD:START -->
@@ -40,8 +40,8 @@ Tutte le attività aperte, ordinate per priorità, progetto e ID. UNVERIFIED ind
 | LOW | Da preparare | [WR-001](PROJECTS/window-recorder/NEXT-STEPS.md) | [Window Recorder](PROJECTS/window-recorder/STATUS.md) | MATTE | S | Definizione del prossimo mandato winREC |
 | UNVERIFIED | Da preparare | [BENCH-001](PROJECTS/benchmark-performance-tools/NEXT-STEPS.md) | [Benchmark & Performance Tools](PROJECTS/benchmark-performance-tools/STATUS.md) | MATTE / ECHO | UNVERIFIED | progettazione P2-C2 A/B guidata dentro Observer |
 | UNVERIFIED | Da preparare | [COT-003](PROJECTS/consequence-of-time/NEXT-STEPS.md) | [CONSEQUENCE OF TIME](PROJECTS/consequence-of-time/STATUS.md) | MATTE / ECHO | UNVERIFIED | Preparare R0 audit stock e percorso originale |
-| UNVERIFIED | Da preparare | [DATABRAG-002](PROJECTS/databrag/NEXT-STEPS.md) | [DataBrag](PROJECTS/databrag/STATUS.md) | ECHO | UNVERIFIED | MC01 true forward fallback e gate residui |
-| UNVERIFIED | In pausa | [DIGEST-002](PROJECTS/digest/NEXT-STEPS.md) | [DiGEST](PROJECTS/digest/STATUS.md) | MATTE / ECHO | UNVERIFIED | Qualificare consumer MC01 sul candidato provider |
+| UNVERIFIED | Da preparare | [DATABRAG-002](PROJECTS/databrag/NEXT-STEPS.md) | [DataBrag](PROJECTS/databrag/STATUS.md) | ECHO | UNVERIFIED | MC01 COMMITS LIVE e gate residui |
+| UNVERIFIED | In pausa | [DIGEST-002](PROJECTS/digest/NEXT-STEPS.md) | [DiGEST](PROJECTS/digest/STATUS.md) | MATTE / ECHO | UNVERIFIED | Verificare il primo incremento prospettico COMMITS LIVE |
 
 ## 02 / PROJECT STATUS
 
@@ -64,8 +64,8 @@ Sintesi leggibile senza troncature; apri la scheda del progetto per build, evide
 
 Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordinati cronologicamente tra loro.
 
-- **2026-12-13 · [DataBrag](PROJECTS/databrag/CHANGELOG.md)** — MC01 COMMITS: incremento autentico isolato 1370 → 1373, replay e fallback a dominio invariato accettati; LIVE invariato.
-- **2026-12-13 · [DiGEST](PROJECTS/digest/CHANGELOG.md)** — MC01-C: matrice sintetica MC-C01–MC-C07 7/7 PASS; renderer sufficiente, provider integrato e cutover separati.
+- **2026-12-14 · [DataBrag](PROJECTS/databrag/CHANGELOG.md)** — COMMITS LIVE: migrazione iniziale accettata, primo incremento prospettico NOT_RUN.
+- **2026-12-14 · [DiGEST](PROJECTS/digest/CHANGELOG.md)** — COMMITS LIVE: consumer integrato e pubblicazione iniziale accettati dall’owner.
 - **2026-12-13 · [INDEX HTML](PROJECTS/index-html/CHANGELOG.md)** — MC02: producer INDEX opzionale integrato (#29); admission REV3 e cross-check sintetico accettati, epoch autentica HOLD.
 - **2026-12-11 · [Bridge](PROJECTS/bridge/CHANGELOG.md)** — BRIDGE-010 Stateless Controls & Color OWNER ACCEPTED su M5 Testing; nuova baseline di sviluppo, Mirror v1.0 preservato per r…
 - **2026-12-10 · [B4~M4L](PROJECTS/b4-m4l/CHANGELOG.md)** — PR #9 integrata: HELP Bridge allineata ai checkpoint M5 di dicembre; Pages SUCCESS e H4 documentale accettato.
@@ -79,15 +79,15 @@ Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordi
 
 build_ref valorizzato è un indicatore documentale esistente, non un conteggio di build verificate. La definizione di artefatto identificato resta da approvare.
 
-**Impronta fonti dashboard (SHA-256):** 88f91d72827d. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
+**Impronta fonti dashboard (SHA-256):** da2daede6521. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
 
 Cicli di feedback, tempo di sviluppo e token: **non misurati**. Nessun dato privato viene esportato su profili pubblici.
 
-> Dashboard derivata da PROJECTS/*/{STATUS,NEXT-STEPS,CHANGELOG}.md. Ultima data delle osservazioni: **2026-12-13**. Una data di osservazione non è una verifica runtime.
+> Dashboard derivata da PROJECTS/*/{STATUS,NEXT-STEPS,CHANGELOG}.md. Ultima data delle osservazioni: **2026-12-14**. Una data di osservazione non è una verifica runtime.
 
 <!-- DES:DASHBOARD:END -->
 
 ## Publication status
 The repository has been public since 1 December 2026. DataBrag and DiGEST have independent source pre-releases; their build phases remain unchanged. The dashboard release counter uses the FINAL reference in each diary, not all published pre-releases. The historical repository remains private. Its recovery has been completed and verified; it is temporarily frozen, with automatic workflows disabled by the owner and Garden publishing paused. The [profile description](https://github.com/BeerBelgio/beerbelgio/blob/main/ABOUT-GARDEN.md) now explains the current artwork and the intended ecosystem.
 
-This documentary edition is independent of the DataBrag/DiGEST production cutover. The historical system retains its unmigrated responsibilities and recovery capability. The read-only attribution verification is separate from adoption, collection and Garden publication. MO01 automatic LIVE publication and ordinary DES cycles are qualified (MERGES 130 at the #25 checkpoint); Standing 03 is limited to DES MERGES. Five historical counters remain frozen. COMMITS authentic isolated increment and RELEASES authentic sandbox publication/replay are accepted in their qualified scopes; the true forward fallback and interrupted-workflow recovery remain separate gates. MC02 INDEX producer is integrated without productive enrollment. No extension of authority or interruption of the qualified service. See the [DataBrag](PROJECTS/databrag/STATUS.md) and [DiGEST](PROJECTS/digest/STATUS.md) diaries. See [licensing scope](LICENSE.md) for the applicable rights and exclusions.
+This documentary edition is independent of the DataBrag/DiGEST production cutover. The historical system retains its unmigrated responsibilities and recovery capability. The read-only attribution verification is separate from adoption, collection and Garden publication. At the 14 December checkpoint, MERGES 131 and COMMITS 1373 are LIVE in BASELINE_DELTA. The initial COMMITS migration, true forward fallback and integrated consumer are accepted. The first prospective COMMITS LIVE increment is NOT_RUN. Standing 03 covers DES MERGES independently of COMMITS enrollment. Four counters remain frozen and two are FULL. RELEASES M3 is functionally accepted in sandbox, with full hosted cancellation NOT_RUN as a test limitation. Productive RELEASES is unauthorized. MC02 epoch and enrollment remain on HOLD. No extension of authority or interruption of the qualified service. See the [DataBrag](PROJECTS/databrag/STATUS.md) and [DiGEST](PROJECTS/digest/STATUS.md) diaries. See [licensing scope](LICENSE.md) for the applicable rights and exclusions.
