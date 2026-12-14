@@ -2,6 +2,11 @@
 
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
 
+## 2026-12-14
+- COMMITS LIVE: migrazione iniziale accettata, primo incremento prospettico NOT_RUN.
+- DataBrag #24 e #25 integrate. Continuità legacy FIX01 qualificata il 13/12, I7 e I8 accettati, installazione REV2 riuscita. [Run LIVE](https://github.com/BeerBelgio/DataBrag/actions/runs/49246754172) SUCCESS / `MIGRATED_ZERO`. True forward fallback chiuso. MERGES 131 e COMMITS 1373; tre identità INDEX #29 adottate e tre esclusioni DES #26 preservate. Primo incremento prospettico LIVE NOT_RUN.
+- RELEASES M3 accettata funzionalmente nel perimetro sandbox. Cancellazione integrale hosted NOT_RUN, limite della prova. RELEASES produttivo non autorizzato. Epoch ed enrollment MC02 HOLD. Vedi [checkpoint e pin](STATUS.md#checkpoint-14122026--mc01-commits-live).
+
 ## 2026-12-13
 - MC01 COMMITS: incremento autentico isolato 1370 → 1373, replay e fallback a dominio invariato accettati; LIVE invariato.
 - MERGES 130 / BASELINE_DELTA, baseline 119, Standing 03 invariata; [Intake](https://github.com/BeerBelgio/DataBrag/actions/runs/49093899494) SUCCESS. COMMITS [acquisizione autentica](https://github.com/BeerBelgio/DataBrag/actions/runs/49110518795) e riproduzione isolata accettate; true forward fallback NOT_RUN.

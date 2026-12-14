@@ -97,3 +97,10 @@ Ricostruzione del nucleo DES pubblico: Foundation e governance comuni, diari con
 - RELEASES: sandbox M3, publisher autentico e receipt nativa qualificati; una sola pubblicazione, journal PUBLISHED, due replay NOOP. Cancellazione integrale prima di reconcile NOT_RUN, non sostituita da replay; preservare la release e le prove, nessun credito.
 - MC02: preparazione comune e producer INDEX opzionale #29 integrato, admission REV3 e cross-check sintetico accettati. Disgiunzione storica, epoch e enrollment HOLD. OPT-014 NO_CREDIT. Consumer DiGEST MC01-C 7/7 PASS sintetico, renderer sufficiente; gate integrato separato.
 - Aggiornamento ordinario dei diari [DataBrag](PROJECTS/databrag/STATUS.md), [INDEX](PROJECTS/index-html/STATUS.md), [DiGEST](PROJECTS/digest/STATUS.md) e Control Room. Nessun bump normativo, nuova attività censita, release, grant, modifica workflow, acquisizione o cutover implicito. Originali riservati conservati nelle sedi private. Il merge ordinario resta soggetto alla Standing 03 già vigente.
+
+## Consolidamento documentale — MC01-PROD-I10, 14/12/2026
+
+- Prima migrazione COMMITS LIVE accettata tecnicamente e artisticamente dall’owner. DataBrag #24 e #25 e DiGEST #27 integrate. Continuità legacy FIX01, true forward fallback e consumer integrato qualificati. [DataBrag](PROJECTS/databrag/STATUS.md#checkpoint-14122026--mc01-commits-live) SUCCESS / `MIGRATED_ZERO`; [DiGEST](PROJECTS/digest/STATUS.md#checkpoint-14122026--mc01-commits-live) SUCCESS / `RENDERED`. Pubblicazione in 139 s, readback Git e accettazione visiva PASS.
+- MERGES 131 e COMMITS 1373 a BASELINE_DELTA, quattro aggregati FROZEN e due FULL. Standing 03 MERGES/DES ed enrollment COMMITS separati. Primo incremento prospettico COMMITS LIVE NOT_RUN.
+- RELEASES M3 qualificazione funzionale accettata. Cancellazione integrale hosted NOT_RUN come limite; RELEASES produttivo non autorizzato. MC02 epoch ed enrollment HOLD. Etichetta storica del publisher `PUBLISHED_SYNTHETIC` registrata come debito, con snapshot reale `synthetic=false`.
+- Solo diari e Control Room. Fasi, attività, governance e Attribution Policy 1.0 invariate.
