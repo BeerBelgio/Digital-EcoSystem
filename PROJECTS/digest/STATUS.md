@@ -5,12 +5,20 @@ work_state: "PAUSED"
 next_owner: "MATTE / ECHO"
 priority: "UNVERIFIED"
 effort: "UNVERIFIED"
-observed_at: "2026-12-14"
-build_ref: "FC08 · pre-release 0.15.0 / MC01 R2 LIVE"
+observed_at: "2026-12-16"
+build_ref: "FC08 · pre-release 0.15.0 / MC01 R2 Garden CURRENT"
 next_action: "DIGEST-002 — Preservare il consumer R2 qualificato"
 ---
 
 # DiGEST — Stato
+
+## Checkpoint 16/12/2026 — rebind publisher zero
+
+[Consumer R2](https://github.com/BeerBelgio/DiGEST/tree/6db6d5b10ee985675ea56e06d2051dbf94044b75) invariato. [Run DiGEST](https://github.com/BeerBelgio/DiGEST/actions/runs/49869313798) SUCCESS, render REPLAY e publish SVG_NOOP, rollback SKIPPED. Il [nuovo checkpoint DataBrag](../databrag/STATUS.md#checkpoint-16122026--publisher-r2-multi-repository) cambia i control, non lo snapshot pubblico o il cutoff. Receipt processed/represented e SVG precedente restano quindi validi: Garden CURRENT per equivalenza esatta dello snapshot, non per una nuova generazione grafica. Il primo checker owner ha restituito HOLD richiedendo erroneamente un nuovo riferimento storage nella receipt; la chiusura read-only ha confermato il replay esatto, e il solo relay DES è stato ripristinato. Nessun nuovo rendering o credito. Pre-release 0.16.0 pianificata, non pubblicata; supporto MC02 e readiness 8/8 da verificare dopo le milestone sorgente, senza riaprire Evolution, Workbench o labor limae.
+
+## Checkpoint 16/12/2026 — MC01 RELEASES LIVE
+
+**Consumer R2 e Garden CURRENT, readback tecnico PASS.** [Main consumer](https://github.com/BeerBelgio/DiGEST/tree/6db6d5b10ee985675ea56e06d2051dbf94044b75) invariato; il [checkpoint recovery-shadow](https://github.com/BeerBelgio/DiGEST/tree/0d333dbe2179416a6bcb133bc6edc1dc0f6a4c06) rappresenta il [nuovo checkpoint DataBrag](../databrag/STATUS.md#checkpoint-16122026--mc01-releases-live). Receipt processed/represented vincolata allo stesso snapshot, cutoff 17:08:47 UTC. SVG SHA-256 `257ba5e341df15807ef136ba57f6d1fa14420140c20e016d89cc2ddd144f5e1e`; stesso blob Git del [profilo pubblico](https://github.com/BeerBelgio/BeerBelgio/commit/5fae9569c6480b8e7933f6f91de3f9ebf06c231b). RELEASES 23, COMMITS 1405 e MERGES 134 LIVE, tre BASELINE_ONLY/FROZEN e due FULL. Relay ripristinato dopo readback owner. Renderer invariato; nessun nuovo test artistico generale o promozione FINAL implicita. Il marker PUBLISHED_SYNTHETIC rimane debito terminologico. Evolution, Workbench e labor limae HOLD; pre-release 0.15.0 preservata.
 
 ## Checkpoint 14/12/2026 — R2 LIVE RESTORED
 

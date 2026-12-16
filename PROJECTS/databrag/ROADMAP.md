@@ -1,6 +1,10 @@
 # DataBrag — Roadmap
 
-## Direzione corrente — 11/12/2026
+## Direzione corrente — 16/12/2026
+
+[Checkpoint MC01 R2 LIVE](STATUS.md#checkpoint-16122026--mc01-releases-live): MERGES, COMMITS e RELEASES produttivi; BUILDS, REVISIONS e TEST SESSIONS ancora BASELINE_ONLY. Publisher multi-repository #36 integrato, rebind zero qualificato; grant e prova autentica per le nuove destinazioni ancora distinti. Dopo le milestone sorgente pianificate, completare MC02, inclusi confine storico, epoch, enrollment e prove locali/native, mantenendo last-good, replay e separazione dei ruoli. Live readiness 8/8 prima dello Shiny Cleanup. Nessun nuovo GO o release da questa nota.
+
+## Direzione storica — 11/12/2026
 
 MO01 LIVE accettato, MERGES 125 al checkpoint #20; due FULL e cinque FROZEN. MC01-A e MC01-P: campagna comune con prove per aggregato, priorità GitHub-first. RELEASES e COMMITS, provenienza Pages di BUILDS; l'attivazione completa BUILDS richiede trattamento esplicito del dominio locale. REVISIONS e TEST SESSIONS differibili. Verificare continuità storica, confini e attribuzione comune personale/delegata prima del GO applicativo. Tracker locale e GPR HOLD. Riutilizzare Intake, writer, storage, snapshot, renderer e publisher. Conservare schema, crediti e MERGES LIVE; qualificare candidato isolato, cutover e rollback in avanti con decisioni owner distinte.
 

@@ -2,6 +2,11 @@
 
 Cronologia consolidata; non costituisce nuove release o eventi attribuiti.
 
+## 2026-12-16
+- Rebind publisher a delta zero: REPLAY / SVG_NOOP; Garden CURRENT, snapshot e SVG invariati.
+- Garden CURRENT su RELEASES 23, COMMITS 1405, MERGES 134; snapshot e SVG pubblico verificati.
+- Vedere il [checkpoint corrente](STATUS.md).
+
 ## 2026-12-14
 - Consumer R2 e Garden I3 accettati da DES e Matte.
 - COMMITS LIVE: consumer integrato e pubblicazione iniziale accettati dall’owner.

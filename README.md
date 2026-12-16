@@ -21,7 +21,7 @@ Il DES coordina la conoscenza, gli standard e l'evoluzione dei progetti indipend
 - [Research](RESEARCH/README.md): conoscenza acquisita, studi aperti.
 - [Changelog](CHANGELOG.md): evoluzione del sistema.
 
-**Edizione documentale 0.5.0 · governance 0.4.1 vigente, revisione 0.4.2 candidata.** [Release DES 0.4.0](https://github.com/BeerBelgio/Digital-EcoSystem/releases/tag/0.4.0) pubblicata il 01/12/2026; Attribution Policy 1.0 attiva e primo gate ordinario verificato. Continuità storica e prima adozione circoscritta accettate in privato; nessun trasferimento delle evidenze. La Control Room deriva dai diari dei progetti, non da una nuova acquisizione produttiva. DESp resta congelato e le Actions storiche disabilitate. Dal 08/12/2026 [Spatophillium è LIVE](https://github.com/BeerBelgio/BeerBelgio/commit/a5fdf5efb481cafb630a893384ae0e2f883727a7): primo ciclo produttivo assistito DES / DataBrag / DiGEST; dal 10/12 MO01 automatico LIVE per MERGES. Al [checkpoint R2 del 14/12](PROJECTS/databrag/STATUS.md#checkpoint-14122026--r2-live-restored), MERGES 133 e COMMITS 1396 sono in BASELINE_DELTA. COMMITS generation 2, quattro aggregati FROZEN e due FULL. Il Garden aggiornato è stato accettato e il relay DES ripristinato. RELEASES 19 FROZEN. La release documentale 0.5.0 è proposta, non pubblicata. La [M4L Foundation](FOUNDATION/M4L/M4L-FOUNDATION.md) recepisce la direzione di indipendenza implementativa approvata; nessuna modifica dei device o dei diritti implicita. Per le condizioni applicabili vedere [LICENSE](LICENSE.md) e [NOTICE](NOTICE.md).
+**Edizione documentale 0.5.0 · governance 0.4.1 vigente, revisione 0.4.2 candidata.** [Release DES 0.4.0](https://github.com/BeerBelgio/Digital-EcoSystem/releases/tag/0.4.0) pubblicata il 01/12/2026; Attribution Policy 1.0 attiva. DESp resta congelato e le Actions storiche disabilitate. Spatophillium LIVE dall'08/12/2026; al [checkpoint MC01 R2 del 16/12](PROJECTS/databrag/STATUS.md#checkpoint-16122026--mc01-releases-live), MERGES 134, COMMITS 1405 e RELEASES 23 sono in BASELINE_DELTA; BUILDS, REVISIONS e TEST SESSIONS BASELINE_ONLY; PROJECTS e ACTIVITIES FULL. [Publisher multi-repository](PROJECTS/databrag/STATUS.md#checkpoint-16122026--publisher-r2-multi-repository) integrato con rebind a delta zero; Garden CURRENT, relay DES ripristinato. La release documentale 0.5.0 è candidata, non pubblicata. La [M4L Foundation](FOUNDATION/M4L/M4L-FOUNDATION.md) recepisce la direzione di indipendenza implementativa approvata; nessuna modifica dei device o dei diritti implicita. Vedere [LICENSE](LICENSE.md) e [NOTICE](NOTICE.md).
 
 
 <!-- DES:DASHBOARD:START -->
@@ -51,22 +51,22 @@ Sintesi leggibile senza troncature; apri la scheda del progetto per build, evide
 |---|---|---|
 | [**Bridge**](PROJECTS/bridge/STATUS.md) | **FINAL:** Nessuna release FINAL<br>**In corso:** 1.3 Testing · Stateless Controls & Color (M5) | CANDIDATE · CODEX |
 | [**Firme email**](PROJECTS/email-signatures/STATUS.md) | **FINAL:** Release 0.1.2<br>**In corso:** 0.1.2 FINAL | FINAL · MATTE |
-| [**INDEX HTML**](PROJECTS/index-html/STATUS.md) | **FINAL:** Release 0.25.0<br>**In corso:** 0.26.0 CANDIDATE + INDEX Benchmark 0.4.2 · checkpoint accettato | CANDIDATE · MATTE |
+| [**INDEX HTML**](PROJECTS/index-html/STATUS.md) | **FINAL:** Release 0.27.0<br>**In corso:** 0.27.0 FINAL / Benchmark 0.4.2 (58 tool) | FINAL · MATTE |
 | [**B4~M4L**](PROJECTS/b4-m4l/STATUS.md) | **FINAL:** Release 0.13.3<br>**In corso:** 0.13.3 FINAL | FINAL · MATTE |
 | [**HUB / sonoDGTL**](PROJECTS/hub-sonodgtl/STATUS.md) | **FINAL:** Release 1.4.0<br>**In corso:** 1.4.0 FINAL | FINAL · MATTE |
 | [**Window Recorder**](PROJECTS/window-recorder/STATUS.md) | **FINAL:** Da verificare<br>**In corso:** Ricerca Gate B REV2 LAB | UNVERIFIED · MATTE |
 | [**Benchmark & Performance Tools**](PROJECTS/benchmark-performance-tools/STATUS.md) | **FINAL:** Nessuna release FINAL<br>**In corso:** 0.4.4 CANDIDATE | CANDIDATE · MATTE / ECHO |
 | [**CONSEQUENCE OF TIME**](PROJECTS/consequence-of-time/STATUS.md) | **FINAL:** Nessuna release FINAL<br>**In corso:** 0.1.7 CANDIDATE | CANDIDATE · MATTE / ECHO |
-| [**DataBrag**](PROJECTS/databrag/STATUS.md) | **FINAL:** Nessuna release FINAL pubblicata<br>**In corso:** FC08 · pre-release 0.9.0 / MC01 R2 LIVE | CANDIDATE · ECHO |
-| [**DiGEST**](PROJECTS/digest/STATUS.md) | **FINAL:** Nessuna release FINAL pubblicata<br>**In corso:** FC08 · pre-release 0.15.0 / MC01 R2 LIVE | STAGING · MATTE / ECHO |
+| [**DataBrag**](PROJECTS/databrag/STATUS.md) | **FINAL:** Nessuna release FINAL pubblicata<br>**In corso:** FC08 · pre-release 0.9.0 / MC01 R2 recovery accepted | CANDIDATE · ECHO |
+| [**DiGEST**](PROJECTS/digest/STATUS.md) | **FINAL:** Nessuna release FINAL pubblicata<br>**In corso:** FC08 · pre-release 0.15.0 / MC01 R2 Garden CURRENT | STAGING · MATTE / ECHO |
 
 ## 03 / RECENT ACTIVITY
 
 Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordinati cronologicamente tra loro.
 
-- **2026-12-14 · [DataBrag](PROJECTS/databrag/CHANGELOG.md)** — R2 LIVE ripristinato dopo recovery I3 / HTTP 503. COMMITS 1396, generation 2.
-- **2026-12-14 · [DiGEST](PROJECTS/digest/CHANGELOG.md)** — Consumer R2 e Garden I3 accettati da DES e Matte.
-- **2026-12-14 · [INDEX HTML](PROJECTS/index-html/CHANGELOG.md)** — Checkpoint 0.26.0 / Benchmark 0.4.2 accettato. 11 generatori ottimizzati, 4.046 osservazioni PASS e 58 revisioni classificat…
+- **2026-12-16 · [DataBrag](PROJECTS/databrag/CHANGELOG.md)** — R2 publisher multi-repository: CI 40/40, rebind zero 14/14, RELEASES 23 e tutti gli altri contatori preservati.
+- **2026-12-16 · [DiGEST](PROJECTS/digest/CHANGELOG.md)** — Rebind publisher a delta zero: REPLAY / SVG_NOOP; Garden CURRENT, snapshot e SVG invariati.
+- **2026-12-16 · [INDEX HTML](PROJECTS/index-html/CHANGELOG.md)** — 0.27.0 Advanced FX Engine pubblicata; 20 GEN + 42 FX; Benchmark 0.4.2 preservato.
 - **2026-12-11 · [Bridge](PROJECTS/bridge/CHANGELOG.md)** — BRIDGE-010 Stateless Controls & Color OWNER ACCEPTED su M5 Testing; nuova baseline di sviluppo, Mirror v1.0 preservato per r…
 - **2026-12-10 · [B4~M4L](PROJECTS/b4-m4l/CHANGELOG.md)** — PR #9 integrata: HELP Bridge allineata ai checkpoint M5 di dicembre; Pages SUCCESS e H4 documentale accettato.
 - **2026-12-01 · [CONSEQUENCE OF TIME](PROJECTS/consequence-of-time/CHANGELOG.md)** — Indipendenza implementativa approvata: mapper originale come percorso principale, COT-003 rimane aperta e R0 audit da prepar…
@@ -79,15 +79,15 @@ Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordi
 
 build_ref valorizzato è un indicatore documentale esistente, non un conteggio di build verificate. La definizione di artefatto identificato resta da approvare.
 
-**Impronta fonti dashboard (SHA-256):** 55992167494d. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
+**Impronta fonti dashboard (SHA-256):** b04d974ab235. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
 
 Cicli di feedback, tempo di sviluppo e token: **non misurati**. Nessun dato privato viene esportato su profili pubblici.
 
-> Dashboard derivata da PROJECTS/*/{STATUS,NEXT-STEPS,CHANGELOG}.md. Ultima data delle osservazioni: **2026-12-14**. Una data di osservazione non è una verifica runtime.
+> Dashboard derivata da PROJECTS/*/{STATUS,NEXT-STEPS,CHANGELOG}.md. Ultima data delle osservazioni: **2026-12-16**. Una data di osservazione non è una verifica runtime.
 
 <!-- DES:DASHBOARD:END -->
 
 ## Publication status
-The repository has been public since 1 December 2026. DataBrag and DiGEST have independent source pre-releases; their build phases remain unchanged. The dashboard release counter uses the FINAL reference in each diary, not all published pre-releases. The historical repository remains private. Its recovery has been completed and verified; it is temporarily frozen, with automatic workflows disabled by the owner and Garden publishing paused. The [profile description](https://github.com/BeerBelgio/beerbelgio/blob/main/ABOUT-GARDEN.md) now explains the current artwork and the intended ecosystem.
+The repository has been public since 1 December 2026. DataBrag and DiGEST have independent source pre-releases; their build phases remain unchanged. The dashboard release counter uses the FINAL reference in each diary, not all published pre-releases. The historical repository remains private. Its recovery has been completed and verified; the historical repository and its former publishing path remain frozen, with automatic workflows disabled by the owner. The current R2 Garden is live. The [profile description](https://github.com/BeerBelgio/beerbelgio/blob/main/ABOUT-GARDEN.md) now explains the current artwork and the intended ecosystem.
 
-This documentary edition is independent of the DataBrag/DiGEST production cutover. The historical system retains its unmigrated responsibilities and recovery capability. The read-only attribution verification is separate from adoption, collection and Garden publication. At the 14 December R2 checkpoint, MERGES 133 and COMMITS 1396 are LIVE in BASELINE_DELTA. The first R2 owner dispatch stopped before acquisition on HTTP 503. A separately authorized cycle qualified COMMITS generation 2, rendered the Garden and passed technical and artistic review before the DES relay was restored. Standing 03 covers DES MERGES independently of COMMITS enrollment. Four counters remain frozen and two are FULL. RELEASES M3 is functionally accepted in sandbox, with full hosted cancellation NOT_RUN as a test limitation. Productive RELEASES is unauthorized. MC02 epoch and enrollment remain on HOLD. No extension of authority or interruption of the qualified service. See the [DataBrag](PROJECTS/databrag/STATUS.md) and [DiGEST](PROJECTS/digest/STATUS.md) diaries. See [licensing scope](LICENSE.md) for the applicable rights and exclusions.
+This documentary edition is independent of the DataBrag/DiGEST production cutover. The historical system retains its unmigrated responsibilities and recovery capability. At the 16 December R2 checkpoint, MERGES 134, COMMITS 1405 and RELEASES 23 are LIVE in BASELINE_DELTA; three counters remain BASELINE_ONLY and two are FULL. INDEX 0.27.0 is adopted once from its original native receipt. The Garden is CURRENT and the DES relay is restored. Standing 03 covers DES MERGES independently of COMMITS and RELEASES enrollment. Multi-repository publisher code is installed; each new source still requires its own effective App grant, single-source arming and authentic publication. MC02 is the next counter-readiness workstream, with epoch and enrollment gated. Full eight-counter readiness precedes Shiny Cleanup. See the [DataBrag](PROJECTS/databrag/STATUS.md) and [DiGEST](PROJECTS/digest/STATUS.md) diaries and [licensing scope](LICENSE.md).

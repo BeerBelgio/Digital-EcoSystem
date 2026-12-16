@@ -2,16 +2,16 @@
 
 | Percorso | Stato / prossima condizione |
 |---|---|
-| INDEX | 0.25.0 FINAL e Benchmark 0.4.0 FINAL; Background e Dual FX accettati in INDEX; ottimizzazione A/B, CF-001 separato |
+| INDEX | 0.27.0 FINAL / AFE, Benchmark 0.4.2 (58 tool) preservato; porting e CF-001 separati |
 | Bridge | 1.3 Testing / Stateless Controls & Color M5 OWNER ACCEPTED (BRIDGE-010 DONE); BRIDGE-011 History READY_FOR_CODEX, Intel PENDING; BG/Dual FX host differiti, allocazione dinamica approvata; diritti BRIDGE-003 separati |
-| DataBrag | FC08 pre-release 0.9.0; MO01 CLOSED, MERGES LIVE 125 al checkpoint #20, cinque FROZEN e due FULL; MC01 GitHub-first in preparazione |
-| [DiGEST](../PROJECTS/digest/STATUS.md) | FC08 pre-release 0.15.0; MO01 automatic LIVE accettato; consumer MC01 5/5 da code review, gate futuro; Evolution/Workbench/labor limae HOLD |
+| DataBrag | FC08 pre-release 0.9.0; MC01 R2 LIVE e publisher multi-repository integrato; 0.10.0 pre-release pianificata; MC02 prossimo cantiere |
+| [DiGEST](../PROJECTS/digest/STATUS.md) | FC08 pre-release 0.15.0; consumer R2 qualificato, Garden CURRENT; 0.16.0 pre-release pianificata, readiness MC02; Evolution/Workbench/labor limae HOLD |
 | DES storico | Recovery #119 chiuso, checkpoint congelato, Actions disabilitate; Garden storico preservato come rollback, sostituito dall'edizione FC08 |
-| DES/DESp | Release DES 0.4.0; edizione documentale 0.5.0 proposta; MO01 automatic LIVE e ciclo ordinario #20 qualificati; Standing 03 MERGES/DES fino al 09/01/2027 16:47:24 UTC; AG-04 preservato |
+| DES/DESp | Release DES 0.4.0; edizione documentale 0.5.0 candidata al consolidamento MC01 R2 LIVE; Standing 03 MERGES/DES fino al 09/01/2027 16:47:24 UTC; AG-04 preservato |
 | Licenze / pipeline | Studio 05, AG-01/02/03 CLOSED/PASS; Policy 1.0 attiva; [AG-04 continuità](../RESEARCH/CONTINUITY-CUTOFF.md) ACCEPTED_PRIVATE nel perimetro approvato; revisione Foundation 0.4.1 (efficace dopo merge owner), Attribution Policy 1.0 invariata |
 | Research | Creative Chronicle solo dopo Bridge; integrazione INDEX/DiGEST dopo DiGEST pubblico e LIVE; R3 differito |
 
-Ordine corrente: completare MC01 e ripristino Garden, preservando il servizio MERGES e la normale evoluzione INDEX/Bridge. MC01-P studio consegnato; verifica storica e contratto attributivo comune prima del GO applicativo. Semantic Flow/ATLAS HOLD fino a conclusione del ripristino Garden; labor limae separato. Non costituisce nuove attività censite, release o date obbligatorie. Ciascuna accettazione mantiene il proprio perimetro.
+Ordine corrente concordato con owner: [publisher R2 multi-repository](../PROJECTS/databrag/STATUS.md#checkpoint-16122026--publisher-r2-multi-repository) consolidato; 0.5.0 documentale, poi milestone controllate DES 0.5.0, DataBrag 0.10.0 e DiGEST 0.16.0 (le ultime due pre-release), una sorgente armata alla volta e readback del Garden per ciascuna. Completare MC02 BUILDS / REVISIONS / TEST SESSIONS e Spatophillium Live Readiness 8/8 prima di un unico DES Shiny Cleanup. Epoch/enrollment, prove autentiche e GO produttivi restano distinti; nessun credito anticipato. Semantic Flow/ATLAS ed Evolution/Workbench/labor limae restano in HOLD fino a nuova decisione owner. Nessuna nuova attività censita, autorizzazione o data obbligatoria.
 
 ## Ricerca interna — Semantic Flow
 

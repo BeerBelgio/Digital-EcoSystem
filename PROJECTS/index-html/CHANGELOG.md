@@ -2,6 +2,10 @@
 
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
 
+## 2026-12-16
+- 0.27.0 Advanced FX Engine pubblicata; 20 GEN + 42 FX; Benchmark 0.4.2 preservato.
+- Vedere il [checkpoint corrente](STATUS.md).
+
 ## 2026-12-14
 - Checkpoint 0.26.0 / Benchmark 0.4.2 accettato. 11 generatori ottimizzati, 4.046 osservazioni PASS e 58 revisioni classificate.
 
