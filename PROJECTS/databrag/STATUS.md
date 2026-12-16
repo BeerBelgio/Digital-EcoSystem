@@ -5,12 +5,22 @@ work_state: "TO_PREPARE"
 next_owner: "ECHO"
 priority: "UNVERIFIED"
 effort: "UNVERIFIED"
-observed_at: "2026-12-14"
-build_ref: "FC08 · pre-release 0.9.0 / MC01 R2 LIVE"
+observed_at: "2026-12-16"
+build_ref: "FC08 · pre-release 0.9.0 / MC01 R2 recovery accepted"
 next_action: "DATABRAG-002 — Preservare R2 LIVE e i gate residui"
 ---
 
 # DataBrag — Stato
+
+## Checkpoint 16/12/2026 — publisher R2 multi-repository
+
+**PUBLISHER REBIND ZERO / GARDEN CURRENT / RELAY RESTORED.** [DataBrag #36](https://github.com/BeerBelgio/DataBrag/pull/36) integrata sul [main qualificato](https://github.com/BeerBelgio/DataBrag/tree/e19e46a6ebd59f3b9f871ab04177dde4290a6668). [CI isolata](https://github.com/BeerBelgio/DataBrag/actions/runs/49865254106) 40/40 PASS: estensione della facade GET delle bozze alle otto sorgenti registrate, token App temporaneo limitato alla sorgente armata, separazione dal Source Reader e da Intake, test negativi cross-repository, nessuna nuova pubblicazione con precedente intent non risolto o non adottato. Il token App sottostante conserva Contents write; non è un token GitHub read-only. Rebind tecnico 14/14 attestato da owner e [Intake](https://github.com/BeerBelgio/DataBrag/actions/runs/49868750710) SUCCESS / QUALIFIED MILESTONES_QUALIFIED; COMMITS generation 6 e RELEASES generation 4 durevoli, solo INDEX ancora armato. [Storage](https://github.com/BeerBelgio/DataBrag/tree/d499e6186c6b77bec432eed6b0ce484a296d128e); snapshot, journal, adozioni, riserve, crediti e otto aggregati invariati rispetto al cutoff 17:08:47 UTC qui sotto. [Replay DiGEST](../digest/STATUS.md#checkpoint-16122026--rebind-publisher-zero) e relay ripristinato dopo verifica owner; nessun ulteriore Intake. Nessuna estensione del grant App, nuova bozza, tag, release o credito da questo consolidamento. Per DES, DataBrag e DiGEST restano da verificare grant effettivo, armamento singolo, accesso alla bozza autentica e ciclo nativo. Pre-release sorgente 0.10.0 pianificata, non pubblicata. MC02 prossimo cantiere; epoch, enrollment e adozione produttiva ancora soggetti a gate dedicati.
+
+## Checkpoint 16/12/2026 — MC01 RELEASES LIVE
+
+**PRODUCTIVE RECOVERY ACCEPTED.** [Main qualificato](https://github.com/BeerBelgio/DataBrag/tree/abdf475c189eb881bc4b5ed845c16d14e66d1846), [#34](https://github.com/BeerBelgio/DataBrag/pull/34) diagnostica e [#35](https://github.com/BeerBelgio/DataBrag/pull/35) fix entrypoint: l'esecuzione come script costruiva una classe Port distinta da quella importata dal journal. La correzione mantiene il controllo di tipo esatto e rende esplicito il recovery pendente. [Recovery hosted isolato](https://github.com/BeerBelgio/DataBrag/actions/runs/49851882988) PASS/NO_CREDIT; [CI fix](https://github.com/BeerBelgio/DataBrag/actions/runs/49852983501) 21/21 PASS; rebind 14/14 e relay restore attestati dal readback owner. [Intake produttivo](https://github.com/BeerBelgio/DataBrag/actions/runs/49855176422) SUCCESS / QUALIFIED MILESTONES_QUALIFIED. Receipt originale INDEX 0.27.0, release ID 483934243, [run originale](https://github.com/BeerBelgio/index-html/actions/runs/49824577133) attempt 1; PUBLISHED, adottata una volta, nessun conflitto. INDEX 0.26.0 resta alternativa NO_CREDIT. Nessuna ripubblicazione.
+
+**Contatori al cutoff 16/12/2026 17:08:47 UTC:** MERGES 134 (119 +15), COMMITS 1405 (1370 +35), RELEASES 23 (22 +1 al seal R2); BUILDS 201, REVISIONS 27, TEST SESSIONS 33 BASELINE_ONLY/FROZEN; PROJECTS 10 e ACTIVITIES 8 FULL. [Storage](https://github.com/BeerBelgio/DataBrag/tree/e2b56a419136098584543241fe5c9ae020599a91), [snapshot-output](https://github.com/BeerBelgio/DataBrag/blob/89df3d2987c6fd0a4cabcbf1731f94e408b0d07d/snapshots/current.json), SHA-256 snapshot `660ca2efbe809cea15f108070f075406d736af6f85e0ea21942389840f02a993`. Snapshot identico tra i due ref; [Garden CURRENT](../digest/STATUS.md#checkpoint-16122026--mc01-releases-live). Standing 03 e autorità COMMITS/RELEASES indipendenti; scadenza 09/01/2027 16:47:24 UTC. Al checkpoint di recovery qui descritto: R2 milestone generation 3, solo INDEX armato; superato dal rebind generation 4 riportato sopra. Nuove sorgenti richiedono gate distinti. MC02 epoch/enrollment e GPR HOLD; nessun credito retroattivo. Release sorgente 0.9.0 resta pre-release.
 
 ## Checkpoint 14/12/2026 — R2 LIVE RESTORED
 

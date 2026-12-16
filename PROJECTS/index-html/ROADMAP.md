@@ -1,5 +1,7 @@
 # INDEX HTML — Roadmap
 
+[0.27.0 FINAL](STATUS.md#checkpoint-16122026--0270-final): AFE integrato e pubblicato nel perimetro accettato. Porting Bridge e ampliamento Benchmark restano distinti; nessun nuovo ID o GO implicito.
+
 [Checkpoint 0.26.0 / Benchmark 0.4.2](STATUS.md#checkpoint-14122026--0260-e-benchmark-042), con qualifica generatori conclusa nel perimetro accettato. Gli undici generatori ottimizzati fanno parte del main. Il benchmark rimane browser-local con export volontari, import maintainer e A/B su copie fidate.
 
 - Verifica dello scheduler a fronte della cadence M5 intermittente, separata da costi pipeline, creatività e misure valide già accettate.

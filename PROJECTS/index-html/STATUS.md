@@ -1,16 +1,22 @@
 ---
 project: "INDEX HTML"
-phase: "CANDIDATE"
+phase: "FINAL"
 work_state: "TO_PREPARE"
 next_owner: "MATTE"
 priority: "MEDIUM"
 effort: "S"
-observed_at: "2026-12-14"
-build_ref: "0.26.0 CANDIDATE + INDEX Benchmark 0.4.2 · checkpoint accettato"
+observed_at: "2026-12-16"
+build_ref: "0.27.0 FINAL / Benchmark 0.4.2 (58 tool)"
 next_action: "INDEX-002 — Valutare il mandato CF-001"
 ---
 
 # INDEX HTML — Stato
+
+## Checkpoint 16/12/2026 — 0.27.0 FINAL
+
+[Release 0.27.0 — Advanced FX Engine](https://github.com/BeerBelgio/index-html/releases/tag/0.27.0) pubblicata il 16/12/2026, tag e main `9fb05db74e4308515f12ff3fe457a9d3240436cf` identici. [Release 0.26.0](https://github.com/BeerBelgio/index-html/releases/tag/0.26.0) pubblicata il 15/12; il nuovo ciclo introduce Ink Fade, Motion Mask, Datamosh e Tracking (massimo 48 target), 20 GEN e 42 FX, editorial v13 (62 tool e 424 controlli). [Note AFE](https://github.com/BeerBelgio/index-html/blob/9fb05db74e4308515f12ff3fe457a9d3240436cf/docs/releases/0.27.0.md) conservano l'intestazione candidata precedente alla promozione. Standalone RC2 12/12 Intel e M5; AFE-MQ-01 408 controlli funzionali PASS, 482/524 confronti pixel PASS e 42 REVIEW (21 duplicati); regressione finale 82/82 exact. Motion Mask I2 con riserva M5 accettata, non parità universale; limite texture 128 MiB, context loss non integralmente qualificato. Generator v1.0, BG e Dual FX preservati. Benchmark 0.4.2 resta a 58 tool e 4.046 osservazioni; i test AFE non sono misure Benchmark. MC02 NO_CREDIT, porting Bridge separato.
+
+La release 0.27.0 è la prima milestone R2 adottata nel [checkpoint DataBrag](../databrag/STATUS.md#checkpoint-16122026--mc01-releases-live), con receipt originale e incremento RELEASES +1; 0.26.0 resta alternativa NO_CREDIT. Nessuna altra release INDEX necessaria per questo checkpoint.
 
 ## Checkpoint 14/12/2026 — 0.26.0 e Benchmark 0.4.2
 
@@ -34,4 +40,4 @@ Benchmark 0.4.0 FINAL, browser-local, export volontari, import maintainer; racco
 
 [Prossimi passi](NEXT-STEPS.md) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md)
 
-**Ultima FINAL/baseline:** GitHub Release 0.25.0.
+**Ultima FINAL/baseline:** GitHub Release 0.27.0.

@@ -1,6 +1,10 @@
 # DiGEST — Roadmap
 
-## Direzione corrente — 11/12/2026
+## Direzione corrente — 16/12/2026
+
+[Checkpoint MC01 R2 LIVE](STATUS.md#checkpoint-16122026--mc01-releases-live): MERGES, COMMITS e RELEASES produttivi; BUILDS, REVISIONS e TEST SESSIONS ancora BASELINE_ONLY. Consumer R2 e Garden CURRENT; renderer sufficiente nel perimetro qualificato, Evolution/Workbench/labor limae HOLD. Pre-release 0.16.0 pianificata; qualificazione MC02 e readiness residua 8/8 prima dello Shiny Cleanup, mantenendo renderer, last-good e gate artistici separati. Nessun nuovo GO o release da questa nota.
+
+## Direzione storica — 11/12/2026
 
 MO01 automatic LIVE accettato, MERGES 125 al checkpoint #20. Pre-release 0.15.0 distinta dalla qualificazione del servizio. MC01 consumer 5/5 compatibile da code review; mantenere renderer, dieci nuclei, Centric A Stateless, snapshot, coperture e last-good. Un gate consolidato con DataBrag candidato; nessuna modifica renderer prevista, test MC-C01–MC-C07 NOT_RUN. Evolution, Workbench, labor limae e B/C HOLD fino a nuova decisione. Nessuna nuova implementazione autorizzata dal diario.
 
