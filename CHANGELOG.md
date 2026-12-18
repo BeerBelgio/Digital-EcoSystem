@@ -118,3 +118,8 @@ Ricostruzione del nucleo DES pubblico: Foundation e governance comuni, diari con
 - [INDEX 0.26.0 e 0.27.0 FINAL](PROJECTS/index-html/STATUS.md#checkpoint-16122026--0270-final); Advanced FX Engine e riserve di qualifica registrate, Benchmark 0.4.2 preservato.
 - [Publisher multi-repository #36](https://github.com/BeerBelgio/DataBrag/pull/36), CI 40/40, rebind 14/14 a delta zero, COMMITS generation 6, RELEASES generation 4. DiGEST REPLAY / SVG_NOOP, relay ripristinato con readback owner, snapshot e crediti invariati. Grant e prova autentica delle altre sorgenti ancora da qualificare.
 - Direzione owner: milestone DES 0.5.0, DataBrag 0.10.0 e DiGEST 0.16.0 (pre-release per i motori), poi MC02 e readiness 8/8 prima dello Shiny Cleanup. Edizione candidata, non nuova release o authority. Governance, Attribution Policy 1.0, gate MC02 e ID dei dieci progetti / otto attività invariati. Nessun nuovo conteggio da questa documentazione.
+
+## 18/12/2026 — MC02 Patrimony
+
+- Attivazione produttiva conclusa. [Otto indicatori LIVE](SYSTEM/METRICS.md) con censimento hosted e conservazione della serie storica.
+- Garden Editorial Alignment attivo. DiGEST ha pubblicato le LOC in formato compatto e la tabella esatta in [un solo commit](https://github.com/BeerBelgio/beerbelgio/commit/595fa0cfc5c69ce00ede24b01a2092cffdd5bb14). Nessuna nuova release o modifica della policy di attribuzione.
