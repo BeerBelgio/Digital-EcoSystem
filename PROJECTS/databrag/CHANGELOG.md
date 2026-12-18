@@ -2,6 +2,10 @@
 
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
 
+## 2026-12-18
+- MC02 Patrimony LIVE su nove repository. Conservata la continuità dei cinque indicatori MC01 e di catalogo.
+- Vedere il [checkpoint corrente](STATUS.md).
+
 ## 2026-12-16
 - R2 publisher multi-repository: CI 40/40, rebind zero 14/14, RELEASES 23 e tutti gli altri contatori preservati.
 - MC01 RELEASES LIVE: 23, COMMITS 1405, MERGES 134. Recovery originale e rebind 14/14 verificati.

@@ -1,16 +1,22 @@
 ---
 project: "DiGEST"
 phase: "STAGING"
-work_state: "PAUSED"
-next_owner: "MATTE / ECHO"
+work_state: "TO_PREPARE"
+next_owner: "MATTE"
 priority: "UNVERIFIED"
 effort: "UNVERIFIED"
-observed_at: "2026-12-16"
-build_ref: "FC08 · pre-release 0.15.0 / MC01 R2 Garden CURRENT"
-next_action: "DIGEST-002 — Preservare il consumer R2 qualificato"
+observed_at: "2026-12-18"
+build_ref: "MC02 Patrimony · Garden 8/8 LIVE"
+next_action: "DIGEST-002 — Verificare SVG e tabella sullo stesso profilo"
 ---
 
 # DiGEST — Stato
+
+## Checkpoint 18/12/2026 — MC02 Patrimony LIVE
+
+[DiGEST #32](https://github.com/BeerBelgio/DiGEST/pull/32) integrata. [Run 50356349477](https://github.com/BeerBelgio/DiGEST/actions/runs/50356349477) completato con successo nei job render e publish. La [ricevuta](https://github.com/BeerBelgio/DiGEST/blob/d6b609fe2d17a26ca597d4177115f00549d6a6fa/processed.json) e il [profilo](https://github.com/BeerBelgio/beerbelgio/blob/5bdd7f658ddca6ad15cd353e9abfc9f4296fbb09/assets/development-garden.svg) condividono il blob SVG `7d9bed37389c8a1050de57a945a4f91534cdc639`.
+
+La [proposta editoriale](https://github.com/BeerBelgio/DiGEST/pull/33) riguarda il formato LOC e la pubblicazione coordinata della tabella. La [qualifica isolata](https://github.com/BeerBelgio/DiGEST/actions/runs/50360739701) ha superato 12 prove, inclusi il primo refresh sul censimento invariato, la modifica della sola tabella e il ripristino in Git temporaneo. Geometria e segnali di collaborazione restano invariati. Attivazione separata.
 
 ## Checkpoint 16/12/2026 — rebind publisher zero
 
