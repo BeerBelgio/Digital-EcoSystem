@@ -1,9 +1,9 @@
 # DiGEST — Prossimi passi
 
-## Azione immediata — DIGEST-002 / Verificare SVG e tabella sullo stesso profilo
+## Azione immediata — DIGEST-002 / Verificare la pubblicazione automatica dopo il merge DES
 - **Owner:** MATTE · **Stato:** TO_PREPARE · **Priorità:** UNVERIFIED.
 
-Conservare il [checkpoint LIVE](STATUS.md). Seguire la [sequenza coordinata](../../SYSTEM/METRICS.md#sequenza-proposta-per-il-rebind) solo dopo verifica degli head e GO owner. Evolution, Workbench e labor limae restano in pausa.
+Osservare il ciclo automatico del merge DES #32. Confrontare la ricevuta con SVG e tabella, verificando che il testo esterno sia invariato. Conservare il [checkpoint LIVE](STATUS.md). Evolution, Workbench e labor limae restano in pausa.
 
 ## Azione in coda — DIGEST-001 / Verificare la prima promozione automatica SVG LIVE
 - **Owner:** MATTE / ECHO · **Stato:** DONE · **Priorità:** UNVERIFIED.

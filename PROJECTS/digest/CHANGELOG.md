@@ -3,6 +3,7 @@
 Cronologia consolidata; non costituisce nuove release o eventi attribuiti.
 
 ## 2026-12-18
+- DiGEST ha pubblicato SVG e tabella nello stesso commit. Formato LOC compatto attivo.
 - Garden 8/8 LIVE. Verificata la corrispondenza tra SVG di DiGEST e profilo pubblico.
 - Vedere il [checkpoint corrente](STATUS.md).
 

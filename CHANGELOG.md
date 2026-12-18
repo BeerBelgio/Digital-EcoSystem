@@ -122,4 +122,4 @@ Ricostruzione del nucleo DES pubblico: Foundation e governance comuni, diari con
 ## 18/12/2026 — MC02 Patrimony
 
 - Attivazione produttiva conclusa. [Otto indicatori LIVE](SYSTEM/METRICS.md) con censimento hosted e conservazione della serie storica.
-- Il formato compatto delle LOC e la tabella esatta del profilo seguono un iter editoriale separato. Nessuna nuova release o modifica della policy di attribuzione.
+- Garden Editorial Alignment attivo. DiGEST ha pubblicato le LOC in formato compatto e la tabella esatta in [un solo commit](https://github.com/BeerBelgio/beerbelgio/commit/595fa0cfc5c69ce00ede24b01a2092cffdd5bb14). Nessuna nuova release o modifica della policy di attribuzione.

@@ -7,7 +7,7 @@ priority: "UNVERIFIED"
 effort: "UNVERIFIED"
 observed_at: "2026-12-18"
 build_ref: "MC02 Patrimony · Garden 8/8 LIVE"
-next_action: "DIGEST-002 — Verificare SVG e tabella sullo stesso profilo"
+next_action: "DIGEST-002 — Verificare la pubblicazione automatica dopo il merge DES"
 ---
 
 # DiGEST — Stato
@@ -16,7 +16,7 @@ next_action: "DIGEST-002 — Verificare SVG e tabella sullo stesso profilo"
 
 [DiGEST #32](https://github.com/BeerBelgio/DiGEST/pull/32) integrata. [Run 50356349477](https://github.com/BeerBelgio/DiGEST/actions/runs/50356349477) completato con successo nei job render e publish. La [ricevuta](https://github.com/BeerBelgio/DiGEST/blob/d6b609fe2d17a26ca597d4177115f00549d6a6fa/processed.json) e il [profilo](https://github.com/BeerBelgio/beerbelgio/blob/5bdd7f658ddca6ad15cd353e9abfc9f4296fbb09/assets/development-garden.svg) condividono il blob SVG `7d9bed37389c8a1050de57a945a4f91534cdc639`.
 
-La [proposta editoriale](https://github.com/BeerBelgio/DiGEST/pull/33) riguarda il formato LOC e la pubblicazione coordinata della tabella. La [qualifica isolata](https://github.com/BeerBelgio/DiGEST/actions/runs/50360739701) ha superato 12 prove, inclusi il primo refresh sul censimento invariato, la modifica della sola tabella e il ripristino in Git temporaneo. Geometria e segnali di collaborazione restano invariati. Attivazione separata.
+[DiGEST #33](https://github.com/BeerBelgio/DiGEST/pull/33) integrata dopo [12 prove isolate](https://github.com/BeerBelgio/DiGEST/actions/runs/50360739701), inclusi il refresh a censimento invariato, la modifica della sola tabella e il rollback in Git temporaneo. [Profile #3](https://github.com/BeerBelgio/beerbelgio/pull/3) ha predisposto la sezione gestita. Il [run 50369895927](https://github.com/BeerBelgio/DiGEST/actions/runs/50369895927) ha prodotto `RENDERED` e `GARDEN_PUBLISHED`. Il nuovo SVG pubblico coincide con quello della [ricevuta DiGEST](https://github.com/BeerBelgio/DiGEST/blob/0abe75131799b85d0a2095bfafd1c13c201d8f1c/processed.json). [Conteggi e regole](../../SYSTEM/METRICS.md#garden-editorial-alignment--live).
 
 ## Checkpoint 16/12/2026 — rebind publisher zero
 

@@ -7,7 +7,7 @@ priority: "UNVERIFIED"
 effort: "UNVERIFIED"
 observed_at: "2026-12-18"
 build_ref: "MC02 Patrimony · Garden 8/8 LIVE"
-next_action: "DATABRAG-002 — Verificare il rebind del censimento Garden"
+next_action: "DATABRAG-002 — Verificare il primo Intake ordinario dopo il rebind"
 ---
 
 # DataBrag — Stato
@@ -16,7 +16,7 @@ next_action: "DATABRAG-002 — Verificare il rebind del censimento Garden"
 
 [DataBrag #40](https://github.com/BeerBelgio/DataBrag/pull/40) integrata. [Intake 50355649578](https://github.com/BeerBelgio/DataBrag/actions/runs/50355649578) completato con successo nei job patrimony e intake. Il lettore isolato alimenta lo stesso ciclo hosted senza dipendenze locali. Il ripristino dei relay è confermato dall’owner. [Criteri e valori al checkpoint](../../SYSTEM/METRICS.md).
 
-[DataBrag #41](https://github.com/BeerBelgio/DataBrag/pull/41) propone l’esclusione mirata del report. [Qualifica isolata](https://github.com/BeerBelgio/DataBrag/actions/runs/50358941835) superata, 35 prove Patrimony e 74 regressioni. Attivazione editoriale separata.
+[DataBrag #41](https://github.com/BeerBelgio/DataBrag/pull/41) integrata dopo la [qualifica isolata](https://github.com/BeerBelgio/DataBrag/actions/runs/50358941835) con 35 prove Patrimony e 74 regressioni superate. Il [run 50369233236](https://github.com/BeerBelgio/DataBrag/actions/runs/50369233236) ha salvato il nuovo censimento con esito `QUALIFIED MILESTONES_QUALIFIED PATRIMONY_STORED`. La verifica sul run originale ha confermato la generazione 11 senza ripetere il dispatch. [Conteggi e regole](../../SYSTEM/METRICS.md#garden-editorial-alignment--live).
 
 ## Checkpoint 16/12/2026 — publisher R2 multi-repository
 

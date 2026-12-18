@@ -21,7 +21,7 @@ Il DES coordina la conoscenza, gli standard e l'evoluzione dei progetti indipend
 - [Research](RESEARCH/README.md): conoscenza acquisita, studi aperti.
 - [Changelog](CHANGELOG.md): evoluzione del sistema.
 
-**Edizione documentale 0.5.0 · governance 0.4.1 vigente, revisione 0.4.2 candidata.** [Release DES 0.4.0](https://github.com/BeerBelgio/Digital-EcoSystem/releases/tag/0.4.0) pubblicata il 01/12/2026; Attribution Policy 1.0 attiva. DESp resta congelato e le Actions storiche disabilitate. Spatophillium LIVE dall'08/12/2026. Dal 18/12 il [Garden segue otto indicatori](SYSTEM/METRICS.md) con un ciclo hosted. SOURCE FILES, LOC e DOCS descrivono il patrimonio corrente di nove repository. La pubblicazione coordinata della tabella è in revisione. La [M4L Foundation](FOUNDATION/M4L/M4L-FOUNDATION.md) recepisce la direzione di indipendenza implementativa approvata; nessuna modifica dei device o dei diritti implicita. Vedere [LICENSE](LICENSE.md) e [NOTICE](NOTICE.md).
+**Edizione documentale 0.5.0 · governance 0.4.1 vigente, revisione 0.4.2 candidata.** [Release DES 0.4.0](https://github.com/BeerBelgio/Digital-EcoSystem/releases/tag/0.4.0) pubblicata il 01/12/2026; Attribution Policy 1.0 attiva. DESp resta congelato e le Actions storiche disabilitate. Spatophillium LIVE dall'08/12/2026. Dal 18/12 il [Garden segue otto indicatori](SYSTEM/METRICS.md) con un ciclo hosted. SOURCE FILES, LOC e DOCS descrivono il patrimonio corrente di nove repository. DiGEST aggiorna insieme il pannello e la [tabella dei valori esatti](https://github.com/BeerBelgio/beerbelgio/blob/main/ABOUT-GARDEN.md). La [M4L Foundation](FOUNDATION/M4L/M4L-FOUNDATION.md) recepisce la direzione di indipendenza implementativa approvata; nessuna modifica dei device o dei diritti implicita. Vedere [LICENSE](LICENSE.md) e [NOTICE](NOTICE.md).
 
 
 <!-- DES:DASHBOARD:START -->
@@ -40,8 +40,8 @@ Tutte le attività aperte, ordinate per priorità, progetto e ID. UNVERIFIED ind
 | LOW | Da preparare | [WR-001](PROJECTS/window-recorder/NEXT-STEPS.md) | [Window Recorder](PROJECTS/window-recorder/STATUS.md) | MATTE | S | Definizione del prossimo mandato winREC |
 | UNVERIFIED | Da preparare | [BENCH-001](PROJECTS/benchmark-performance-tools/NEXT-STEPS.md) | [Benchmark & Performance Tools](PROJECTS/benchmark-performance-tools/STATUS.md) | MATTE / ECHO | UNVERIFIED | progettazione P2-C2 A/B guidata dentro Observer |
 | UNVERIFIED | Da preparare | [COT-003](PROJECTS/consequence-of-time/NEXT-STEPS.md) | [CONSEQUENCE OF TIME](PROJECTS/consequence-of-time/STATUS.md) | MATTE / ECHO | UNVERIFIED | Preparare R0 audit stock e percorso originale |
-| UNVERIFIED | Da preparare | [DATABRAG-002](PROJECTS/databrag/NEXT-STEPS.md) | [DataBrag](PROJECTS/databrag/STATUS.md) | MATTE | UNVERIFIED | Verificare il rebind del censimento Garden |
-| UNVERIFIED | Da preparare | [DIGEST-002](PROJECTS/digest/NEXT-STEPS.md) | [DiGEST](PROJECTS/digest/STATUS.md) | MATTE | UNVERIFIED | Verificare SVG e tabella sullo stesso profilo |
+| UNVERIFIED | Da preparare | [DATABRAG-002](PROJECTS/databrag/NEXT-STEPS.md) | [DataBrag](PROJECTS/databrag/STATUS.md) | MATTE | UNVERIFIED | Verificare il primo Intake ordinario dopo il rebind |
+| UNVERIFIED | Da preparare | [DIGEST-002](PROJECTS/digest/NEXT-STEPS.md) | [DiGEST](PROJECTS/digest/STATUS.md) | MATTE | UNVERIFIED | Verificare la pubblicazione automatica dopo il merge DES |
 
 ## 02 / PROJECT STATUS
 
@@ -64,8 +64,8 @@ Sintesi leggibile senza troncature; apri la scheda del progetto per build, evide
 
 Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordinati cronologicamente tra loro.
 
-- **2026-12-18 · [DataBrag](PROJECTS/databrag/CHANGELOG.md)** — MC02 Patrimony LIVE su nove repository. Conservata la continuità dei cinque indicatori MC01 e di catalogo.
-- **2026-12-18 · [DiGEST](PROJECTS/digest/CHANGELOG.md)** — Garden 8/8 LIVE. Verificata la corrispondenza tra SVG di DiGEST e profilo pubblico.
+- **2026-12-18 · [DataBrag](PROJECTS/databrag/CHANGELOG.md)** — Rebind alla generazione 11 e censimento editoriale verificati. Crediti MC01 invariati.
+- **2026-12-18 · [DiGEST](PROJECTS/digest/CHANGELOG.md)** — DiGEST ha pubblicato SVG e tabella nello stesso commit. Formato LOC compatto attivo.
 - **2026-12-16 · [INDEX HTML](PROJECTS/index-html/CHANGELOG.md)** — 0.27.0 Advanced FX Engine pubblicata; 20 GEN + 42 FX; Benchmark 0.4.2 preservato.
 - **2026-12-11 · [Bridge](PROJECTS/bridge/CHANGELOG.md)** — BRIDGE-010 Stateless Controls & Color OWNER ACCEPTED su M5 Testing; nuova baseline di sviluppo, Mirror v1.0 preservato per r…
 - **2026-12-10 · [B4~M4L](PROJECTS/b4-m4l/CHANGELOG.md)** — PR #9 integrata: HELP Bridge allineata ai checkpoint M5 di dicembre; Pages SUCCESS e H4 documentale accettato.
@@ -79,7 +79,7 @@ Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordi
 
 build_ref valorizzato è un indicatore documentale esistente, non un conteggio di build verificate. La definizione di artefatto identificato resta da approvare.
 
-**Impronta fonti dashboard (SHA-256):** 8908de142efe. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
+**Impronta fonti dashboard (SHA-256):** 25d640c1e098. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
 
 Cicli di feedback, tempo di sviluppo e token: **non misurati**. Nessun dato privato viene esportato su profili pubblici.
 
@@ -88,6 +88,6 @@ Cicli di feedback, tempo di sviluppo e token: **non misurati**. Nessun dato priv
 <!-- DES:DASHBOARD:END -->
 
 ## Publication status
-The repository has been public since 1 December 2026. DataBrag and DiGEST have independent source pre-releases; their build phases remain unchanged. The dashboard release counter uses the FINAL reference in each diary, not all published pre-releases. The historical repository remains private. Its recovery has been completed and verified; the historical repository and its former publishing path remain frozen, with automatic workflows disabled by the owner. The [Development Garden](https://github.com/BeerBelgio/beerbelgio/blob/main/assets/development-garden.svg) now combines verified releases, commits and merges with source files, lines of code, documents, projects and activities. The hosted cycle updates all eight indicators. The proposed editorial update adds exact counts to the [profile description](https://github.com/BeerBelgio/beerbelgio/blob/main/ABOUT-GARDEN.md).
+The repository has been public since 1 December 2026. DataBrag and DiGEST have independent source pre-releases; their build phases remain unchanged. The dashboard release counter uses the FINAL reference in each diary, not all published pre-releases. The historical repository remains private. Its recovery has been completed and verified; the historical repository and its former publishing path remain frozen, with automatic workflows disabled by the owner. The [Development Garden](https://github.com/BeerBelgio/beerbelgio/blob/main/assets/development-garden.svg) now combines verified releases, commits and merges with source files, lines of code, documents, projects and activities. The hosted cycle updates all eight indicators. The [profile description](https://github.com/BeerBelgio/beerbelgio/blob/main/ABOUT-GARDEN.md) lists exact counts and totals before deduplication.
 
 See the [counting rules](SYSTEM/METRICS.md), [DataBrag](PROJECTS/databrag/STATUS.md) and [DiGEST](PROJECTS/digest/STATUS.md) diaries and [licensing scope](LICENSE.md).

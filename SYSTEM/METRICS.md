@@ -18,7 +18,7 @@ Il nuovo DES pubblico dovrà contribuire con attività effettivamente nuove, ver
 
 ## MC02 Patrimony — Garden 8/8 LIVE
 
-Dal 18 dicembre 2026 il Garden usa cinque indicatori dello snapshot /0.1 e tre misure del patrimonio corrente. DataBrag conserva lo snapshot originale e il censimento nello stesso commit di storage. DiGEST controlla entrambe le impronte nella [ricevuta di rendering](https://github.com/BeerBelgio/DiGEST/blob/d6b609fe2d17a26ca597d4177115f00549d6a6fa/processed.json). La proiezione di qualifica `databrag-patrimony-projection/1` resta priva di autorità di pubblicazione.
+Dal 18 dicembre 2026 il Garden usa cinque indicatori dello snapshot /0.1 e tre misure del patrimonio corrente. DataBrag conserva lo snapshot originale e il censimento nello stesso commit di storage. DiGEST controlla entrambe le impronte nella [ricevuta di rendering](https://github.com/BeerBelgio/DiGEST/blob/0abe75131799b85d0a2095bfafd1c13c201d8f1c/processed.json). La proiezione di qualifica `databrag-patrimony-projection/1` resta priva di autorità di pubblicazione.
 
 | Posizione storica | Indicatore LIVE | Criterio |
 |---|---|---|
@@ -28,18 +28,24 @@ Dal 18 dicembre 2026 il Garden usa cinque indicatori dello snapshot /0.1 e tre m
 
 Il censimento verifica due volte nove repository su main per ID immutabile. DESp partecipa solo come inventario aggregato, custody resta esclusa. Le ripetizioni interne a un file contano. Le tre misure FULL possono diminuire. Un’acquisizione incompleta conserva l’ultimo trio valido. I valori storici 201/27/33 restano nella /0.1 senza conversione o credito. Restano invariati RELEASES, COMMITS e MERGES in BASELINE_DELTA, PROJECTS e ACTIVITIES in FULL.
 
-Al [checkpoint del 18 dicembre](https://github.com/BeerBelgio/DataBrag/tree/21e4b4d003658150279dd99998965a703c271681) il Garden mostra 26 release, 1.411 commit, 136 merge, 639 sorgenti, 98.556 LOC, 361 documenti, 10 progetti e 8 attività. Prima della deduplica si contano 756 sorgenti, 108.847 LOC e 410 documenti. Le cifre descrivono quella singola osservazione.
+## Garden Editorial Alignment — LIVE
 
-## Garden Editorial Alignment — proposta separata dal cutover
+Il [censimento del 18 dicembre 2026 alle 19:15:31 UTC](https://github.com/BeerBelgio/DataBrag/tree/77c018f16d97f2739e41c771cc6baf080d963b72) ha alimentato il [pannello](https://github.com/BeerBelgio/beerbelgio/blob/595fa0cfc5c69ce00ede24b01a2092cffdd5bb14/assets/development-garden.svg) e la [tabella pubblica](https://github.com/BeerBelgio/beerbelgio/blob/595fa0cfc5c69ce00ede24b01a2092cffdd5bb14/ABOUT-GARDEN.md). I conteggi descrivono quella singola osservazione.
+
+| Misura | Pannello | Valore esatto | Prima della deduplica |
+|---|---:|---:|---:|
+| SOURCE FILES | 641 | 641 | 758 |
+| LOC | 98.8K | 98.805 | 109.096 |
+| DOCS | 360 | 360 | 409 |
+
+Lo [snapshot pubblico](https://github.com/BeerBelgio/DataBrag/blob/bc0c9016eacf51845d42264900f0951c09417633/snapshots/current.json) è rimasto invariato durante il rebind. Riporta 26 release, 1.411 commit, 136 merge, 10 progetti e 8 attività.
 
 - [DataBrag #41](https://github.com/BeerBelgio/DataBrag/pull/41) aggiunge una sola esclusione alla classificazione esistente. Riguarda esattamente `ABOUT-GARDEN.md` alla radice del profilo con ID 1432354652. File omonimi altrove e varianti di maiuscole conservano la classificazione ordinaria. Una modifica del report può cambiare l’impronta delle sorgenti senza variare i conteggi. La coppia precedente di policy e provider resta leggibile nello storico.
-- [DiGEST #33](https://github.com/BeerBelgio/DiGEST/pull/33) introduce `loc-k/1`. Da 1.000 LOC in su il pannello tronca alle centinaia e mostra un decimale in migliaia (98.556 → `98.5K`). Al primo passaggio rivaluta anche un censimento identico. Il confronto visivo successivo resta indipendente dal confronto dei valori esatti.
+- [DiGEST #33](https://github.com/BeerBelgio/DiGEST/pull/33) introduce `loc-k/1`. Da 1.000 LOC in su il pannello tronca alle centinaia e mostra un decimale in migliaia (98.805 → `98.8K`). Al primo passaggio rivaluta anche un censimento identico. Il confronto visivo successivo resta indipendente dal confronto dei valori esatti.
 - [Profile #3](https://github.com/BeerBelgio/beerbelgio/pull/3) delimita la tabella con `<!-- garden:begin -->` e `<!-- garden:end -->`. Il publisher ricostruisce gli otto valori esatti e i tre totali lordi dallo snapshot e dal censimento verificati. Preserva ogni byte esterno, blocca delimitatori ambigui e promuove le sole differenze in un unico commit sul genitore atteso. Verifica entrambi i file. A parità di tabella e SVG non scrive. Il profilo rimane fuori dalle fonti di credito.
 
-### Sequenza proposta per il rebind
+### Attivazione e ripristino
 
-1. Verificare nuovamente basi, head, prove e tabella del profilo sulla ricevuta corrente. Salvare stato, configurazione e coppia pubblica. Prima dei merge tecnici ottenere il GO owner, sospendere i relay DES e DiGEST interessati, attendere la fine dei run e verificare assenza di intenti pendenti. Nessuna release durante la finestra.
-2. Integrare con merge owner Profile #3, DataBrag #41 e DiGEST #33. Controllare i due genitori e gli alberi risultanti. Conservare il profilo dopo #3 come punto di ripristino con entrambi i marcatori.
-3. Preparare un unico piano sui veri SHA di merge. Confrontare prima della scrittura i due controlli MC01 e relativi digest, gli otto riferimenti al provider, i tre riferimenti di recovery e i due binding Patrimony. Incrementare solo le generazioni tecniche e preservare le autorità, il journal e le identità adottate. Il workflow Intake conserva la stessa impronta. Verificare ogni valore riletto e la coppia `active:<DataBrag>:<DiGEST>`.
-4. Solo con GO produttivo, avviare un Intake owner e verificare censimento completo con la nuova policy, snapshot pubblico, ricevuta DiGEST, tabella e SVG sullo stesso profilo. Riconciliare eventuali delta reali separatamente. Una nuova osservazione del profilo può cambiare le prove, ma a conteggi uguali deve lasciare entrambi i file invariati. Ripristinare e rileggere i relay per ultimi. Integrare il diario DES con relay attivo e ricevuta AG-03 valida per consentire il ciclo ordinario.
-5. Se una verifica fallisce, fermare la promozione e riconciliare gli head. Prima dell’adozione durevole ripristinare solo le configurazioni ancora corrispondenti al piano. Dopo l’adozione usare un successore compatibile con il nuovo checkpoint. Per il profilo gestito, il rollback owner crea un commit in avanti con SHA dei commit e digest di entrambi i file correnti e precedenti. Una modifica del testo esterno richiede riconciliazione. Nessun reset della storia o replay cieco.
+Il [ciclo DataBrag](https://github.com/BeerBelgio/DataBrag/actions/runs/50369233236) ha salvato il censimento dopo il riallineamento dei 17 valori di configurazione. COMMITS e milestone sono passati alla generazione tecnica 11 senza variazioni di credito. [DiGEST](https://github.com/BeerBelgio/DiGEST/actions/runs/50369895927) ha pubblicato entrambi i file nello [stesso commit](https://github.com/BeerBelgio/beerbelgio/commit/595fa0cfc5c69ce00ede24b01a2092cffdd5bb14). L’owner ha confermato il ripristino dei due relay dopo la verifica della pubblicazione.
+
+Un’interruzione nella lettura dei log richiede di riconciliare il run originale prima di procedere. Per il rollback del profilo gestito, verificare gli SHA dei commit e le impronte di entrambi i file correnti e precedenti. Il ripristino autorizzato crea un nuovo commit e preserva il testo esterno alla tabella. Se quel testo è cambiato, riconciliare le modifiche prima di procedere. Il rollback della coppia è stato provato in Git isolato.
