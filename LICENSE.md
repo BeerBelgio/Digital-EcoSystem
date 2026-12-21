@@ -6,7 +6,7 @@ This repository uses a mixed licensing structure. Only rights held and lawfully 
 
 ## Documentation — CC BY-NC-SA 4.0
 
-Original Markdown documentation and templates in the repository root and `FOUNDATION/`, `SYSTEM/`, `PROJECTS/`, `ARCHITECTURE/` and `RESEARCH/` are licensed under **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International** (CC BY-NC-SA 4.0), excluding material identified as subject to separate rights and the license/notice texts themselves.
+Original Markdown documentation and templates in the repository root and `FOUNDATION/`, `SYSTEM/`, `PROJECTS/`, `ARCHITECTURE/` and `RESEARCH/`, including the relocated original documentation in `LICENSING/README.md`, are licensed under **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International** (CC BY-NC-SA 4.0), excluding material identified as subject to separate rights and the license/notice texts themselves.
 
 Canonical legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en
 
@@ -34,4 +34,6 @@ Owner decision of 2 December 2026: original Semantic Flow software is intended f
 
 ## Exclusions and independent projects
 
-`assets/brand/` wordmarks and distinctive identity are reserved, except to the extent otherwise expressly authorized. No trademark license or endorsement is implied. Third-party excerpts, assets and components remain subject to their own terms; no rights are granted for DESp, data or independent products by this document. The license text itself is not a restriction on ideas, facts or legally permitted exceptions. Nothing revokes rights granted elsewhere. See [NOTICE](NOTICE.md) and [Rights & Licensing](SYSTEM/RIGHTS.md).
+The DataBrag-derived MC01 files identified in the [MC01 provenance notice](SYSTEM/ATTRIBUTION/MC01/v1/NOTICE.md) retain their separate PolyForm Noncommercial 1.0.0 terms and Required Notice. They are excluded from the general DES documentation and MIT grants. Other imported material retains its applicable terms.
+
+`assets/brand/` wordmarks and distinctive identity are reserved, except to the extent otherwise expressly authorized. No trademark license or endorsement is implied. Third-party excerpts, assets and components remain subject to their own terms; no rights are granted for DESp, data or independent products by this document. The license text itself is not a restriction on ideas, facts or legally permitted exceptions. Nothing revokes rights granted elsewhere. See [NOTICE](NOTICE.md) and [Rights & Licensing](LICENSING/README.md).

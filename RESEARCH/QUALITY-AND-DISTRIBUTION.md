@@ -17,4 +17,4 @@ Copilot Lab storico: 276 invocazioni registrate in una conversazione, 4B1 tre te
 
 ## Metodo comune per i diritti
 
-Il metodo unico, con licenze distinte per oggetto e prodotto, è raccolto in [Rights & Licensing](../SYSTEM/RIGHTS.md). La direzione owner per la documentazione DES è CC BY-NC-SA 4.0 e per gli script infrastrutturali MIT (scelta approvata); nessuna concessione effettiva in questa candidata.
+Il metodo unico, con licenze distinte per oggetto e prodotto, è raccolto in [Rights & Licensing](../LICENSING/README.md). La direzione owner per la documentazione DES è CC BY-NC-SA 4.0 e per gli script infrastrutturali MIT (scelta approvata); nessuna concessione effettiva in questa candidata.

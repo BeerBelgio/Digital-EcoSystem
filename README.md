@@ -9,19 +9,19 @@ The operating memory of the BeerBelgio digital ecosystem.
 
 Not a place to duplicate everything I do, but a place to preserve everything I cannot afford to forget.
 
-Il DES coordina la conoscenza, gli standard e l'evoluzione dei progetti indipendenti. Non ospita necessariamente il loro codice. La Control Room descrive lo stato; il Garden interpreta la crescita.
+DES coordinates knowledge, standards and the evolution of independent projects. It does not necessarily host their code. The Control Room describes their status; the Garden interprets their growth.
 
-## Orientamento
+## Orientation
 
-- [Foundation](FOUNDATION/README.md): standard creativi e tecnici.
-- [Governance](AGENTS.md): autorità, metodo e limiti.
-- [Rights & Licensing](SYSTEM/RIGHTS.md): metodo comune, registro delle licenze di tutti i prodotti e perimetri di distribuzione.
-- [Projects](PROJECTS/README.md): stato e prossime decisioni.
-- [Architecture](ARCHITECTURE/DES-PUBLIC-ARCHITECTURE.md): responsabilità e confini.
-- [Research](RESEARCH/README.md): conoscenza acquisita, studi aperti.
-- [Changelog](CHANGELOG.md): evoluzione del sistema.
+- [Foundation](FOUNDATION/README.md): creative and technical standards.
+- [Governance](AGENTS.md): authority, method and boundaries.
+- [Rights & Licensing](LICENSING/README.md): ecosystem licensing register and distribution boundaries.
+- [Projects](PROJECTS/README.md): status and next decisions.
+- [Architecture](ARCHITECTURE/DES-PUBLIC-ARCHITECTURE.md): responsibilities and boundaries.
+- [Research](RESEARCH/README.md): knowledge and ongoing studies.
+- [Changelog](CHANGELOG.md): system evolution.
 
-**Edizione documentale 0.5.0 · governance 0.4.1 vigente, revisione 0.4.2 candidata.** [Release DES 0.4.0](https://github.com/BeerBelgio/Digital-EcoSystem/releases/tag/0.4.0) pubblicata il 01/12/2026; Attribution Policy 1.0 attiva. DESp resta congelato e le Actions storiche disabilitate. Spatophillium LIVE dall'08/12/2026. Dal 18/12 il [Garden segue otto indicatori](SYSTEM/METRICS.md) con un ciclo hosted. SOURCE FILES, LOC e DOCS descrivono il patrimonio corrente di nove repository. DiGEST aggiorna insieme il pannello e la [tabella dei valori esatti](https://github.com/BeerBelgio/beerbelgio/blob/main/ABOUT-GARDEN.md). La [M4L Foundation](FOUNDATION/M4L/M4L-FOUNDATION.md) recepisce la direzione di indipendenza implementativa approvata; nessuna modifica dei device o dei diritti implicita. Vedere [LICENSE](LICENSE.md) e [NOTICE](NOTICE.md).
+**Documentary edition 0.5.0 · governance 0.4.1 in force; recovery revision 0.4.2 and communication revision 0.4.3 candidates.** [DES 0.4.0](https://github.com/BeerBelgio/Digital-EcoSystem/releases/tag/0.4.0) was published on 1 December 2026; Attribution Policy 1.0 is active. DESp remains frozen, with historical Actions disabled. Spatophillium has been LIVE since 8 December 2026. Since 18 December, the [Garden has eight indicators](SYSTEM/METRICS.md) on a hosted cycle. SOURCE FILES, LOC and DOCS describe the current patrimony of nine repositories. DiGEST updates the panel and the [canonical profile report](https://github.com/BeerBelgio/beerbelgio/blob/main/ABOUT-GARDEN.md). The [M4L Foundation](FOUNDATION/M4L/M4L-FOUNDATION.md) records the approved direction of implementation independence; no device or rights change is implied. See [LICENSE](LICENSE.md) and [NOTICE](NOTICE.md).
 
 
 <!-- DES:DASHBOARD:START -->
@@ -40,8 +40,8 @@ Tutte le attività aperte, ordinate per priorità, progetto e ID. UNVERIFIED ind
 | LOW | Da preparare | [WR-001](PROJECTS/window-recorder/NEXT-STEPS.md) | [Window Recorder](PROJECTS/window-recorder/STATUS.md) | MATTE | S | Definizione del prossimo mandato winREC |
 | UNVERIFIED | Da preparare | [BENCH-001](PROJECTS/benchmark-performance-tools/NEXT-STEPS.md) | [Benchmark & Performance Tools](PROJECTS/benchmark-performance-tools/STATUS.md) | MATTE / ECHO | UNVERIFIED | progettazione P2-C2 A/B guidata dentro Observer |
 | UNVERIFIED | Da preparare | [COT-003](PROJECTS/consequence-of-time/NEXT-STEPS.md) | [CONSEQUENCE OF TIME](PROJECTS/consequence-of-time/STATUS.md) | MATTE / ECHO | UNVERIFIED | Preparare R0 audit stock e percorso originale |
-| UNVERIFIED | Da preparare | [DATABRAG-002](PROJECTS/databrag/NEXT-STEPS.md) | [DataBrag](PROJECTS/databrag/STATUS.md) | MATTE | UNVERIFIED | Verificare il primo Intake ordinario dopo il rebind |
-| UNVERIFIED | Da preparare | [DIGEST-002](PROJECTS/digest/NEXT-STEPS.md) | [DiGEST](PROJECTS/digest/STATUS.md) | MATTE | UNVERIFIED | Verificare la pubblicazione automatica dopo il merge DES |
+| UNVERIFIED | Da preparare | [DATABRAG-002](PROJECTS/databrag/NEXT-STEPS.md) | [DataBrag](PROJECTS/databrag/STATUS.md) | MATTE | UNVERIFIED | Prendere atto del primo Intake ordinario verificato |
+| UNVERIFIED | Da preparare | [DIGEST-002](PROJECTS/digest/NEXT-STEPS.md) | [DiGEST](PROJECTS/digest/STATUS.md) | MATTE | UNVERIFIED | Prendere atto della pubblicazione automatica verificata |
 
 ## 02 / PROJECT STATUS
 
@@ -64,8 +64,8 @@ Sintesi leggibile senza troncature; apri la scheda del progetto per build, evide
 
 Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordinati cronologicamente tra loro.
 
-- **2026-12-18 · [DataBrag](PROJECTS/databrag/CHANGELOG.md)** — Rebind alla generazione 11 e censimento editoriale verificati. Crediti MC01 invariati.
-- **2026-12-18 · [DiGEST](PROJECTS/digest/CHANGELOG.md)** — DiGEST ha pubblicato SVG e tabella nello stesso commit. Formato LOC compatto attivo.
+- **2026-12-21 · [DataBrag](PROJECTS/databrag/CHANGELOG.md)** — Ciclo ordinario DES #32 verificato con prove originali; vedere il [riscontro](STATUS.md#verifica-21122026--ciclo-ordinario-d…
+- **2026-12-21 · [DiGEST](PROJECTS/digest/CHANGELOG.md)** — Ciclo ordinario DES #32 verificato con prove originali; vedere il [riscontro](STATUS.md#verifica-21122026--ciclo-ordinario-d…
 - **2026-12-16 · [INDEX HTML](PROJECTS/index-html/CHANGELOG.md)** — 0.27.0 Advanced FX Engine pubblicata; 20 GEN + 42 FX; Benchmark 0.4.2 preservato.
 - **2026-12-11 · [Bridge](PROJECTS/bridge/CHANGELOG.md)** — BRIDGE-010 Stateless Controls & Color OWNER ACCEPTED su M5 Testing; nuova baseline di sviluppo, Mirror v1.0 preservato per r…
 - **2026-12-10 · [B4~M4L](PROJECTS/b4-m4l/CHANGELOG.md)** — PR #9 integrata: HELP Bridge allineata ai checkpoint M5 di dicembre; Pages SUCCESS e H4 documentale accettato.
@@ -79,11 +79,11 @@ Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordi
 
 build_ref valorizzato è un indicatore documentale esistente, non un conteggio di build verificate. La definizione di artefatto identificato resta da approvare.
 
-**Impronta fonti dashboard (SHA-256):** 25d640c1e098. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
+**Impronta fonti dashboard (SHA-256):** 0faa6e481da1. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
 
 Cicli di feedback, tempo di sviluppo e token: **non misurati**. Nessun dato privato viene esportato su profili pubblici.
 
-> Dashboard derivata da PROJECTS/*/{STATUS,NEXT-STEPS,CHANGELOG}.md. Ultima data delle osservazioni: **2026-12-18**. Una data di osservazione non è una verifica runtime.
+> Dashboard derivata da PROJECTS/*/{STATUS,NEXT-STEPS,CHANGELOG}.md. Ultima data delle osservazioni: **2026-12-21**. Una data di osservazione non è una verifica runtime.
 
 <!-- DES:DASHBOARD:END -->
 

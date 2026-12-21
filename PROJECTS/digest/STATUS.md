@@ -5,12 +5,16 @@ work_state: "TO_PREPARE"
 next_owner: "MATTE"
 priority: "UNVERIFIED"
 effort: "UNVERIFIED"
-observed_at: "2026-12-18"
+observed_at: "2026-12-21"
 build_ref: "MC02 Patrimony · Garden 8/8 LIVE"
-next_action: "DIGEST-002 — Verificare la pubblicazione automatica dopo il merge DES"
+next_action: "DIGEST-002 — Prendere atto della pubblicazione automatica verificata"
 ---
 
 # DiGEST — Stato
+
+## Verifica 21/12/2026 — ciclo ordinario DES #32
+
+Il [run DiGEST 50399602227](https://github.com/BeerBelgio/DiGEST/actions/runs/50399602227) segue l’Intake del merge DES #32. Il Markdown del [profilo 77a04db1](https://github.com/BeerBelgio/beerbelgio/commit/77a04db1c8a584b86b7d52ad6d950537c8f7e2b7) è stato riprodotto offline byte per byte dal genitore con la ricevuta originale; identità del blob SVG verificata. Nessun nuovo rendering produttivo. Resta la presa d’atto owner nel diario; fase prodotto invariata.
 
 ## Checkpoint 18/12/2026 — MC02 Patrimony LIVE
 

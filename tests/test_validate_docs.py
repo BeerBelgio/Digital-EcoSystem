@@ -55,6 +55,18 @@ class DocumentValidationTests(unittest.TestCase):
 
     def brand(self):
         p=self.root/'assets'/'brand'; p.mkdir(parents=True); return p
+    def test_relocated_licensing(self):
+        (self.root/'LICENSING').mkdir()
+        self.write('LICENSING/README.md', '# Rights')
+        self.assertFalse(self.errs())
+    def test_unexpected_licensing_file(self):
+        (self.root/'LICENSING').mkdir()
+        self.write('LICENSING/README.md', '# Rights')
+        self.write('LICENSING/extra.md', '# Unexpected')
+        self.assertTrue(self.errs())
+    def test_unexpected_licensing_subdirectory(self):
+        (self.root/'LICENSING'/'extra').mkdir(parents=True)
+        self.assertTrue(self.errs())
     def test_allowed_license(self):
         self.write('LICENSE.md','# draft'); self.write('LICENSE-MIT.txt','MIT'); self.assertFalse(self.errs())
     def test_allowed_brand(self):

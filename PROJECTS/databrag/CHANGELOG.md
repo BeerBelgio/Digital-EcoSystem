@@ -2,6 +2,9 @@
 
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
 
+## 2026-12-21
+- Ciclo ordinario DES #32 verificato con prove originali; vedere il [riscontro](STATUS.md#verifica-21122026--ciclo-ordinario-des-32). Nessun nuovo dispatch o release.
+
 ## 2026-12-18
 - Rebind alla generazione 11 e censimento editoriale verificati. Crediti MC01 invariati.
 - MC02 Patrimony LIVE su nove repository. Conservata la continuità dei cinque indicatori MC01 e di catalogo.

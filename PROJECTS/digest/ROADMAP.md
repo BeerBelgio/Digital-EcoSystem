@@ -1,6 +1,10 @@
 # DiGEST — Roadmap
 
-## Direzione corrente — 16/12/2026
+## Direzione corrente — 21/12/2026
+
+Shiny Cleanup: conservare otto indicatori nello SVG e generare soltanto Source files, Lines of code e Docs nel [documento canonico](https://github.com/BeerBelgio/beerbelgio/blob/main/ABOUT-GARDEN.md). Decisione owner: eliminare dalla sola resa pubblica LIVE il footer diagnostico sotto il claim (incluse le diciture SNAPSHOT/FROZEN); conservare il claim, i valori, metadati, prove, stato tecnico e le legende necessarie nelle preview di laboratorio. Qualificare in isolamento con il rebind coordinato S3, senza modifica manuale dello SVG live o dispatch di prova.
+
+## Direzione precedente — 16/12/2026
 
 [Checkpoint MC01 R2 LIVE](STATUS.md#checkpoint-16122026--mc01-releases-live): MERGES, COMMITS e RELEASES produttivi; BUILDS, REVISIONS e TEST SESSIONS ancora BASELINE_ONLY. Consumer R2 e Garden CURRENT; renderer sufficiente nel perimetro qualificato, Evolution/Workbench/labor limae HOLD. Pre-release 0.16.0 pianificata; qualificazione MC02 e readiness residua 8/8 prima dello Shiny Cleanup, mantenendo renderer, last-good e gate artistici separati. Nessun nuovo GO o release da questa nota.
 

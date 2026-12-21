@@ -11,4 +11,6 @@ Uno studio concluso conserva risultati, limiti, decisioni e riferimenti probator
 - [Semantic Flow](SEMANTIC-FLOW.md): portale semantico interno al DES, SF-A3 chiuso nel perimetro sperimentale; SF-A4 contratto refresh verificato sul pin originale, candidata locale.
 
 
+**DES Starter — fattibilità futura.** Valutare intorno a giugno 2027, secondo priorità, il riuso del metodo, dei diari e dei template con una guida minima per un ecosistema indipendente. Separare identità personale, dati, permessi, segreti e automazioni produttive. Nessun nuovo progetto, attività, sviluppo o distribuzione autorizzati.
+
 Dossier probatori e riferimenti originali restano disponibili per review autorizzata; non vengono ricopiati nel DES pubblico.
