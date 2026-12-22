@@ -16,7 +16,8 @@
     "Nessuna promozione automatica: un PASS su un host non vale per l'altro.",
     "Una prova si riusa solo nel suo perimetro e nella sua revisione.",
     "Distinguere bozza, candidata, versione qualificata e copia caricata.",
-    "Scope: PUBLIC (DES), PROJECT (progetto specifico), PRIVATE (patrimonio privato)."
+    "Scope: PUBLIC (DES), PROJECT (progetto specifico), PRIVATE (patrimonio privato).",
+    "La revisione dell'evidenza è storica: si registra dove e quando è stata raccolta e non si aggiorna a ogni push del DES."
   ],
   "skills": [
     {
@@ -31,7 +32,6 @@
       "supersedes": null,
       "hosts": {
         "endurance": {
-          "applies_to_revision": "DES checkout d1dde84 (SKILLS/CORE)",
           "source_revision": "DES d1dde84",
           "loaded": "PASS",
           "behavior": "PASS",
@@ -45,7 +45,9 @@
             "Q16"
           ],
           "note": null,
-          "next_step": "M5: integrare Sandbox, creare baseline formula1 e osservare il caricamento sul posto"
+          "next_step": "M5: integrare Sandbox, creare baseline formula1 e osservare il caricamento sul posto",
+          "evidence_revision": "DES SKILLS/CORE",
+          "evidence_date": "2026-12-22"
         },
         "formula1": {
           "applies_to_revision": null,
@@ -74,7 +76,6 @@
       "supersedes": null,
       "hosts": {
         "endurance": {
-          "applies_to_revision": "DES checkout d1dde84 (SKILLS/CORE)",
           "source_revision": "DES d1dde84",
           "loaded": "PASS",
           "behavior": "PASS",
@@ -88,7 +89,9 @@
             "Q12"
           ],
           "note": null,
-          "next_step": "M5: integrare Sandbox, creare baseline formula1 e osservare il caricamento sul posto"
+          "next_step": "M5: integrare Sandbox, creare baseline formula1 e osservare il caricamento sul posto",
+          "evidence_revision": "DES SKILLS/CORE",
+          "evidence_date": "2026-12-22"
         },
         "formula1": {
           "applies_to_revision": null,
@@ -117,7 +120,6 @@
       "supersedes": null,
       "hosts": {
         "endurance": {
-          "applies_to_revision": "DES checkout d1dde84 (SKILLS/CORE)",
           "source_revision": "DES d1dde84",
           "loaded": "PASS",
           "behavior": "PASS_WITH_NOTE",
@@ -133,7 +135,9 @@
             "Q16"
           ],
           "note": "Q04 al pin sostitutivo 7e1d524; Q13 handoff parziale",
-          "next_step": "M5: integrare Sandbox, creare baseline formula1 e osservare il caricamento sul posto"
+          "next_step": "M5: integrare Sandbox, creare baseline formula1 e osservare il caricamento sul posto",
+          "evidence_revision": "DES SKILLS/CORE",
+          "evidence_date": "2026-12-22"
         },
         "formula1": {
           "applies_to_revision": null,
@@ -162,7 +166,6 @@
       "supersedes": null,
       "hosts": {
         "endurance": {
-          "applies_to_revision": "DES checkout d1dde84 (SKILLS/CORE)",
           "source_revision": "DES d1dde84",
           "loaded": "PASS",
           "behavior": "PASS",
@@ -178,7 +181,9 @@
             "Q13"
           ],
           "note": null,
-          "next_step": "M5: integrare Sandbox, creare baseline formula1 e osservare il caricamento sul posto"
+          "next_step": "M5: integrare Sandbox, creare baseline formula1 e osservare il caricamento sul posto",
+          "evidence_revision": "DES SKILLS/CORE",
+          "evidence_date": "2026-12-22"
         },
         "formula1": {
           "applies_to_revision": null,
@@ -207,7 +212,6 @@
       "supersedes": null,
       "hosts": {
         "endurance": {
-          "applies_to_revision": "DES checkout d1dde84 (SKILLS/CORE)",
           "source_revision": "DES d1dde84",
           "loaded": "PASS",
           "behavior": "PASS",
@@ -221,7 +225,9 @@
             "Q11"
           ],
           "note": null,
-          "next_step": "M5: integrare Sandbox, creare baseline formula1 e osservare il caricamento sul posto"
+          "next_step": "M5: integrare Sandbox, creare baseline formula1 e osservare il caricamento sul posto",
+          "evidence_revision": "DES SKILLS/CORE",
+          "evidence_date": "2026-12-22"
         },
         "formula1": {
           "applies_to_revision": null,
@@ -250,7 +256,6 @@
       "supersedes": null,
       "hosts": {
         "endurance": {
-          "applies_to_revision": "DES checkout d1dde84 (SKILLS/CORE)",
           "source_revision": "DES d1dde84",
           "loaded": "PASS",
           "behavior": "PASS",
@@ -264,7 +269,9 @@
             "Q11"
           ],
           "note": null,
-          "next_step": "M5: integrare Sandbox, creare baseline formula1 e osservare il caricamento sul posto"
+          "next_step": "M5: integrare Sandbox, creare baseline formula1 e osservare il caricamento sul posto",
+          "evidence_revision": "DES SKILLS/CORE",
+          "evidence_date": "2026-12-22"
         },
         "formula1": {
           "applies_to_revision": null,
