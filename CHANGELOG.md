@@ -137,3 +137,5 @@ Ricostruzione del nucleo DES pubblico: Foundation e governance comuni, diari con
 - CORE skills: sei testi e catalogo su DES #35; prove host distinte, nessuna migrazione o attivazione automatica.
 - Archiviate quattro azioni già DONE (Bridge 009/010, DataBrag 001, DiGEST 001), senza modificare le prove. Il parser autorevole contava già otto attività aperte; conteggio invariato.
 - Preparazione coordinata DataBrag 0.11.0 e DiGEST 0.17.0 come pre-release sorgente; B4~M4L 0.13.4 come PATCH del solo sito. Pubblicazione owner separata dopo verifica produttiva e dei rispettivi gate. Governance 0.4.1 in vigore, candidate 0.4.2/0.4.3 e policy di attribuzione invariate.
+
+- DATABRAG-002 e DIGEST-002: presa d’atto esplicita di Matte il 22/12/2026, OWNER ACCEPTED / DONE sulle prove originali. Fasi CANDIDATE/STAGING preservate; validatore Control Room corretto per il perimetro di lavoro DONE senza attività aperte, requisito FINAL per COMPLETED invariato. Nessun nuovo stato o task. Roadmap riallineata alle release già pubblicate e alle quattro revisioni integrate; rilascio e rebind ancora HOLD.

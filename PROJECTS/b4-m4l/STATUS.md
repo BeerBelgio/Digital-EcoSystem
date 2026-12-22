@@ -14,7 +14,7 @@ next_action: "Nessuna attività aperta nel perimetro documentato."
 
 ## Checkpoint 22/12/2026 — preparazione 0.13.4
 
-Consolidamento documentale e manutenzione del sito successiva alla 0.13.3: Open Graph, navigazione e HELP Bridge/COT già registrati; [PR #14](https://github.com/BeerBelgio/b4-m4l/pull/14) allineamento diritti e README. 0.13.4 proposta come PATCH del solo sito, pubblicazione dopo merge e verifica Pages; nessuna promozione o distribuzione device. La 0.13.3 resta la baseline FINAL pubblicata a questa data.
+Consolidamento documentale e manutenzione del sito successiva alla 0.13.3: Open Graph, navigazione e HELP Bridge/COT già registrati; [PR #14](https://github.com/BeerBelgio/b4-m4l/pull/14) allineamento diritti e README. [PR #15](https://github.com/BeerBelgio/b4-m4l/pull/15) integrata: 0.13.4 PATCH del solo sito, release HOLD fino alla verifica Pages e ai gate coordinati; nessuna promozione o distribuzione device. La 0.13.3 resta la baseline FINAL pubblicata a questa data.
 
 **Baseline documentale:** 10/12/2026. **Build:** 0.13.3 FINAL (release invariata). **Stato lavoro di riferimento:** COMPLETED.
 

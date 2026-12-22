@@ -21,7 +21,7 @@ DES coordinates knowledge, standards and the evolution of independent projects. 
 - [Research](RESEARCH/README.md): knowledge and ongoing studies.
 - [Changelog](CHANGELOG.md): system evolution.
 
-**Documentary edition 0.6.0 (release preparation) · governance 0.4.1 in force; recovery revision 0.4.2 and communication revision 0.4.3 candidates.** [DES 0.4.0](https://github.com/BeerBelgio/Digital-EcoSystem/releases/tag/0.4.0) was published on 1 December 2026; Attribution Policy 1.0 is active. DESp remains frozen, with historical Actions disabled. Spatophillium has been LIVE since 8 December 2026. Since 18 December, the [Garden has eight indicators](SYSTEM/METRICS.md) on a hosted cycle. SOURCE FILES, LOC and DOCS describe the current patrimony of nine repositories. DiGEST updates the panel and the [canonical profile report](https://github.com/BeerBelgio/beerbelgio/blob/main/ABOUT-GARDEN.md). The [M4L Foundation](FOUNDATION/M4L/M4L-FOUNDATION.md) records the approved direction of implementation independence; no device or rights change is implied. See [LICENSE](LICENSE.md) and [NOTICE](NOTICE.md). The [CORE skills catalog](SKILLS/CATALOG.json) records host-specific evidence. Shiny Cleanup consolidated on GitHub; the last published Garden is intact, but post-cleanup technical rebind and publication verification remain separate gates.
+**Documentary edition 0.6.0 (release preparation) · governance 0.4.1 in force; recovery revision 0.4.2 and communication revision 0.4.3 candidates.** The latest published documentary release is [DES 0.5.0](https://github.com/BeerBelgio/Digital-EcoSystem/releases/tag/0.5.0), published on 17 December 2026; Attribution Policy 1.0 is active. DESp remains frozen, with historical Actions disabled. Spatophillium has been LIVE since 8 December 2026. Since 18 December, the [Garden has eight indicators](SYSTEM/METRICS.md) on a hosted cycle. SOURCE FILES, LOC and DOCS describe the current patrimony of nine repositories. DiGEST updates the panel and the [canonical profile report](https://github.com/BeerBelgio/beerbelgio/blob/main/ABOUT-GARDEN.md). The [M4L Foundation](FOUNDATION/M4L/M4L-FOUNDATION.md) records the approved direction of implementation independence; no device or rights change is implied. See [LICENSE](LICENSE.md) and [NOTICE](NOTICE.md). The [CORE skills catalog](SKILLS/CATALOG.json) records host-specific evidence. Shiny Cleanup consolidated on GitHub; the last published Garden is intact, but post-cleanup technical rebind and publication verification remain separate gates.
 
 
 <!-- DES:DASHBOARD:START -->
@@ -40,8 +40,6 @@ Tutte le attività aperte, ordinate per priorità, progetto e ID. UNVERIFIED ind
 | LOW | Da preparare | [WR-001](PROJECTS/window-recorder/NEXT-STEPS.md) | [Window Recorder](PROJECTS/window-recorder/STATUS.md) | MATTE | S | Definizione del prossimo mandato winREC |
 | UNVERIFIED | Da preparare | [BENCH-001](PROJECTS/benchmark-performance-tools/NEXT-STEPS.md) | [Benchmark & Performance Tools](PROJECTS/benchmark-performance-tools/STATUS.md) | MATTE / ECHO | UNVERIFIED | progettazione P2-C2 A/B guidata dentro Observer |
 | UNVERIFIED | Da preparare | [COT-003](PROJECTS/consequence-of-time/NEXT-STEPS.md) | [CONSEQUENCE OF TIME](PROJECTS/consequence-of-time/STATUS.md) | MATTE / ECHO | UNVERIFIED | Preparare R0 audit stock e percorso originale |
-| UNVERIFIED | Da preparare | [DATABRAG-002](PROJECTS/databrag/NEXT-STEPS.md) | [DataBrag](PROJECTS/databrag/STATUS.md) | MATTE | UNVERIFIED | Prendere atto del primo Intake ordinario verificato |
-| UNVERIFIED | Da preparare | [DIGEST-002](PROJECTS/digest/NEXT-STEPS.md) | [DiGEST](PROJECTS/digest/STATUS.md) | MATTE | UNVERIFIED | Prendere atto della pubblicazione automatica verificata |
 
 ## 02 / PROJECT STATUS
 
@@ -65,8 +63,8 @@ Sintesi leggibile senza troncature; apri la scheda del progetto per build, evide
 Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordinati cronologicamente tra loro.
 
 - **2026-12-22 · [B4~M4L](PROJECTS/b4-m4l/CHANGELOG.md)** — Consolidamento documentale e manutenzione del sito successiva alla 0.13.3: Open Graph, navigazione e HELP Bridge/COT già reg…
-- **2026-12-22 · [DataBrag](PROJECTS/databrag/CHANGELOG.md)** — S3 correttivo [Intake 51015044375](https://github.com/BeerBelgio/DataBrag/actions/runs/51015044375) qualificato; COMMITS 12,…
-- **2026-12-22 · [DiGEST](PROJECTS/digest/CHANGELOG.md)** — [PR #34](https://github.com/BeerBelgio/DiGEST/pull/34) leggibilità del Garden; [#35](https://github.com/BeerBelgio/DiGEST/pu…
+- **2026-12-22 · [DataBrag](PROJECTS/databrag/CHANGELOG.md)** — **DATABRAG-002 OWNER ACCEPTED / DONE**, conferma esplicita di Matte il 22/12/2026.
+- **2026-12-22 · [DiGEST](PROJECTS/digest/CHANGELOG.md)** — **DIGEST-002 OWNER ACCEPTED / DONE**, conferma esplicita di Matte il 22/12/2026.
 - **2026-12-16 · [INDEX HTML](PROJECTS/index-html/CHANGELOG.md)** — 0.27.0 Advanced FX Engine pubblicata; 20 GEN + 42 FX; Benchmark 0.4.2 preservato.
 - **2026-12-11 · [Bridge](PROJECTS/bridge/CHANGELOG.md)** — BRIDGE-010 Stateless Controls & Color OWNER ACCEPTED su M5 Testing; nuova baseline di sviluppo, Mirror v1.0 preservato per r…
 - **2026-12-01 · [CONSEQUENCE OF TIME](PROJECTS/consequence-of-time/CHANGELOG.md)** — Indipendenza implementativa approvata: mapper originale come percorso principale, COT-003 rimane aperta e R0 audit da prepar…
@@ -75,11 +73,11 @@ Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordi
 
 ## 04 / DEVELOPMENT ACTIVITY
 
-**10** progetti censiti · **8** attività aperte con ID · **10** schede con build_ref valorizzato · **4** progetti con una GitHub Release esplicita nei diari.
+**10** progetti censiti · **6** attività aperte con ID · **10** schede con build_ref valorizzato · **4** progetti con una GitHub Release esplicita nei diari.
 
 build_ref valorizzato è un indicatore documentale esistente, non un conteggio di build verificate. La definizione di artefatto identificato resta da approvare.
 
-**Impronta fonti dashboard (SHA-256):** f3a7f9bf6098. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
+**Impronta fonti dashboard (SHA-256):** 143980b7dcae. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
 
 Cicli di feedback, tempo di sviluppo e token: **non misurati**. Nessun dato privato viene esportato su profili pubblici.
 

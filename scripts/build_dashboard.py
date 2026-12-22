@@ -91,7 +91,10 @@ def status_data(text, path):
         raise ValueError(f"{path}: invalid priority or empty next owner")
     if data["phase"] not in PHASE or data["work_state"] not in STATE:
         raise ValueError(f"{path}: invalid phase or work state")
-    if data["work_state"] in ("DONE", "COMPLETED") and data["phase"] != "FINAL":
+    # DONE closes the documented work scope, not the build. COMPLETED
+    # retains the FINAL requirement for completion of the entire project.
+    # tasks_data independently rejects any open declaration in either case.
+    if data["work_state"] == "COMPLETED" and data["phase"] != "FINAL":
         raise ValueError(f"{path}: completed project requires FINAL phase")
     final = re.search(r"^\*\*Ultima FINAL/baseline:\*\*\s*(.+)$", text, re.M)
     data["final_ref"] = final.group(1).strip().rstrip(".") if final else "NON VERIFICATA"

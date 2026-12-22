@@ -1,6 +1,10 @@
 # DiGEST — Roadmap
 
-## Direzione corrente — 21/12/2026
+## Direzione corrente — 22/12/2026
+
+Garden 8/8 LIVE; footer diagnostico rimosso dalla sola resa live e report canonico su tre righe. Sorgente 0.17.0 integrata (#36), release HOLD; applicazione 0.14.0 STAGING/PARTIAL, core 0.13.0 congelato. DIGEST-002 chiusa con presa d’atto owner del ciclo originale. Attendere riallineamento coordinato e readback della nuova pubblicazione; Evolution/Workbench/labor limae HOLD. Nessun nuovo cantiere o GO implicito.
+
+## Checkpoint precedente — 21/12/2026
 
 Shiny Cleanup: conservare otto indicatori nello SVG e generare soltanto Source files, Lines of code e Docs nel [documento canonico](https://github.com/BeerBelgio/beerbelgio/blob/main/ABOUT-GARDEN.md). Decisione owner: eliminare dalla sola resa pubblica LIVE il footer diagnostico sotto il claim (incluse le diciture SNAPSHOT/FROZEN); conservare il claim, i valori, metadati, prove, stato tecnico e le legende necessarie nelle preview di laboratorio. Qualificare in isolamento con il rebind coordinato S3, senza modifica manuale dello SVG live o dispatch di prova.
 

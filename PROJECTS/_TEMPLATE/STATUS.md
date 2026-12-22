@@ -14,7 +14,7 @@ blocked_by: Current project inventory
 
 # Stato corrente — PROJECT NAME
 
-**Stati distinti:** work_state riguarda il progetto, phase la specifica build; il DONE di un'attività e gli esiti dei gate non promuovono il prodotto. Vedere [WORKFLOW](../../SYSTEM/WORKFLOW.md).
+**Stati distinti:** work_state riguarda il lavoro documentato del progetto, phase la specifica build; il DONE del perimetro di lavoro senza attività aperte e gli esiti dei gate non promuovono il prodotto. Vedere [WORKFLOW](../../SYSTEM/WORKFLOW.md).
 
 **In breve:** una o due frasi su situazione, problema e prossimo passaggio.
 
