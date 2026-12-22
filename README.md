@@ -21,7 +21,7 @@ DES coordinates knowledge, standards and the evolution of independent projects. 
 - [Research](RESEARCH/README.md): knowledge and ongoing studies.
 - [Changelog](CHANGELOG.md): system evolution.
 
-**Documentary edition 0.5.0 · governance 0.4.1 in force; recovery revision 0.4.2 and communication revision 0.4.3 candidates.** [DES 0.4.0](https://github.com/BeerBelgio/Digital-EcoSystem/releases/tag/0.4.0) was published on 1 December 2026; Attribution Policy 1.0 is active. DESp remains frozen, with historical Actions disabled. Spatophillium has been LIVE since 8 December 2026. Since 18 December, the [Garden has eight indicators](SYSTEM/METRICS.md) on a hosted cycle. SOURCE FILES, LOC and DOCS describe the current patrimony of nine repositories. DiGEST updates the panel and the [canonical profile report](https://github.com/BeerBelgio/beerbelgio/blob/main/ABOUT-GARDEN.md). The [M4L Foundation](FOUNDATION/M4L/M4L-FOUNDATION.md) records the approved direction of implementation independence; no device or rights change is implied. See [LICENSE](LICENSE.md) and [NOTICE](NOTICE.md).
+**Documentary edition 0.6.0 (release preparation) · governance 0.4.1 in force; recovery revision 0.4.2 and communication revision 0.4.3 candidates.** [DES 0.4.0](https://github.com/BeerBelgio/Digital-EcoSystem/releases/tag/0.4.0) was published on 1 December 2026; Attribution Policy 1.0 is active. DESp remains frozen, with historical Actions disabled. Spatophillium has been LIVE since 8 December 2026. Since 18 December, the [Garden has eight indicators](SYSTEM/METRICS.md) on a hosted cycle. SOURCE FILES, LOC and DOCS describe the current patrimony of nine repositories. DiGEST updates the panel and the [canonical profile report](https://github.com/BeerBelgio/beerbelgio/blob/main/ABOUT-GARDEN.md). The [M4L Foundation](FOUNDATION/M4L/M4L-FOUNDATION.md) records the approved direction of implementation independence; no device or rights change is implied. See [LICENSE](LICENSE.md) and [NOTICE](NOTICE.md). The [CORE skills catalog](SKILLS/CATALOG.json) records host-specific evidence. Shiny Cleanup consolidated on GitHub; the last published Garden is intact, but post-cleanup technical rebind and publication verification remain separate gates.
 
 
 <!-- DES:DASHBOARD:START -->
@@ -64,11 +64,11 @@ Sintesi leggibile senza troncature; apri la scheda del progetto per build, evide
 
 Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordinati cronologicamente tra loro.
 
-- **2026-12-21 · [DataBrag](PROJECTS/databrag/CHANGELOG.md)** — Ciclo ordinario DES #32 verificato con prove originali; vedere il [riscontro](STATUS.md#verifica-21122026--ciclo-ordinario-d…
-- **2026-12-21 · [DiGEST](PROJECTS/digest/CHANGELOG.md)** — Ciclo ordinario DES #32 verificato con prove originali; vedere il [riscontro](STATUS.md#verifica-21122026--ciclo-ordinario-d…
+- **2026-12-22 · [B4~M4L](PROJECTS/b4-m4l/CHANGELOG.md)** — Consolidamento documentale e manutenzione del sito successiva alla 0.13.3: Open Graph, navigazione e HELP Bridge/COT già reg…
+- **2026-12-22 · [DataBrag](PROJECTS/databrag/CHANGELOG.md)** — S3 correttivo [Intake 51015044375](https://github.com/BeerBelgio/DataBrag/actions/runs/51015044375) qualificato; COMMITS 12,…
+- **2026-12-22 · [DiGEST](PROJECTS/digest/CHANGELOG.md)** — [PR #34](https://github.com/BeerBelgio/DiGEST/pull/34) leggibilità del Garden; [#35](https://github.com/BeerBelgio/DiGEST/pu…
 - **2026-12-16 · [INDEX HTML](PROJECTS/index-html/CHANGELOG.md)** — 0.27.0 Advanced FX Engine pubblicata; 20 GEN + 42 FX; Benchmark 0.4.2 preservato.
 - **2026-12-11 · [Bridge](PROJECTS/bridge/CHANGELOG.md)** — BRIDGE-010 Stateless Controls & Color OWNER ACCEPTED su M5 Testing; nuova baseline di sviluppo, Mirror v1.0 preservato per r…
-- **2026-12-10 · [B4~M4L](PROJECTS/b4-m4l/CHANGELOG.md)** — PR #9 integrata: HELP Bridge allineata ai checkpoint M5 di dicembre; Pages SUCCESS e H4 documentale accettato.
 - **2026-12-01 · [CONSEQUENCE OF TIME](PROJECTS/consequence-of-time/CHANGELOG.md)** — Indipendenza implementativa approvata: mapper originale come percorso principale, COT-003 rimane aperta e R0 audit da prepar…
 - **2026-11-24 · [Window Recorder](PROJECTS/window-recorder/CHANGELOG.md)** — G1-TIME-MARKERS-01 MARKERS_INCONCLUSIVE: WAV 4ch all-zero e RIFF incoerente; non prova timing. Prossimo gate cattura nota →…
 - **2026-11-22 · [Benchmark & Performance Tools](PROJECTS/benchmark-performance-tools/CHANGELOG.md)** — P2-C2: direzione UX A/B guidata in Observer approvata, implementazione non autorizzata.
@@ -79,11 +79,11 @@ Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordi
 
 build_ref valorizzato è un indicatore documentale esistente, non un conteggio di build verificate. La definizione di artefatto identificato resta da approvare.
 
-**Impronta fonti dashboard (SHA-256):** 6eb69d6063e5. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
+**Impronta fonti dashboard (SHA-256):** f3a7f9bf6098. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
 
 Cicli di feedback, tempo di sviluppo e token: **non misurati**. Nessun dato privato viene esportato su profili pubblici.
 
-> Dashboard derivata da PROJECTS/*/{STATUS,NEXT-STEPS,CHANGELOG}.md. Ultima data delle osservazioni: **2026-12-21**. Una data di osservazione non è una verifica runtime.
+> Dashboard derivata da PROJECTS/*/{STATUS,NEXT-STEPS,CHANGELOG}.md. Ultima data delle osservazioni: **2026-12-22**. Una data di osservazione non è una verifica runtime.
 
 <!-- DES:DASHBOARD:END -->
 

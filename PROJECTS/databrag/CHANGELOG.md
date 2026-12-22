@@ -2,6 +2,9 @@
 
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
 
+## 2026-12-22
+- S3 correttivo [Intake 51015044375](https://github.com/BeerBelgio/DataBrag/actions/runs/51015044375) qualificato; COMMITS 12, milestone 13. Ultimo snapshot pubblicato al cutoff 10:17:28 UTC: COMMITS 1430, MERGES 139, RELEASES 26. [PR #44](https://github.com/BeerBelgio/DataBrag/pull/44) collector portabile, [#45](https://github.com/BeerBelgio/DataBrag/pull/45) ritiro shadow R3, [#46](https://github.com/BeerBelgio/DataBrag/pull/46) correzione compatibilità del checkpoint con [CI](https://github.com/BeerBelgio/DataBrag/actions/runs/51060816596) SUCCESS, merge owner verificato. Preflight owner 22/12 PASS: riferimenti ancora ancorati a PR43; ultimo Garden integro, rebind 12→13 / 13→14 e nuovo Intake HOLD. Pre-release sorgente 0.11.0 in preparazione, distinta dalla qualifica produttiva e dalla fase CANDIDATE.
+
 ## 2026-12-21
 - Ciclo ordinario DES #32 verificato con prove originali; vedere il [riscontro](STATUS.md#verifica-21122026--ciclo-ordinario-des-32). Nessun nuovo dispatch o release.
 

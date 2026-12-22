@@ -129,3 +129,11 @@ Ricostruzione del nucleo DES pubblico: Foundation e governance comuni, diari con
 - D1/D2: ABOUT-GARDEN canonico sul profilo; registro trasferito in LICENSING dopo la pubblicazione dei tre avvisi locali. Nessun nuovo diritto; eccezione MC01 e nove file MIT preservati.
 - D5: comunicazione comprensibile e mandato/dossier cumulativi, con gate e responsabilità owner invariati. Candidata 0.4.3 limitata a questa revisione, soggetta ad accettazione e merge owner; non attiva né modifica la separata candidata recovery 0.4.2. Control Room e schema preservati. Nota DES Starter di sola fattibilità.
 - Riscontri DES #32 nei diari; fasi e ID invariati. D1 e richiesta owner di rimozione footer LIVE pianificate per la finestra DiGEST S3. Nessun cambio del codice dei motori, release, dispatch, nuovo credito o autorizzazione produttiva implicita.
+
+## Edizione documentale 0.6.0 — Patrimony & Shiny Cleanup, 22/12/2026 (preparazione release)
+
+- MC02 Patrimony su otto indicatori; Garden editoriale con leggibilità migliorata e tabella canonica sul profilo.
+- Shiny Cleanup strutturale consolidato; DataBrag #46 qualificata e integrata, ultimo Garden integro. Riferimenti produttivi PR43 ancora da riallineare una sola volta dopo le PR documentali coordinate. Nessun nuovo dispatch autorizzato da questa edizione.
+- CORE skills: sei testi e catalogo su DES #35; prove host distinte, nessuna migrazione o attivazione automatica.
+- Archiviate quattro azioni già DONE (Bridge 009/010, DataBrag 001, DiGEST 001), senza modificare le prove. Il parser autorevole contava già otto attività aperte; conteggio invariato.
+- Preparazione coordinata DataBrag 0.11.0 e DiGEST 0.17.0 come pre-release sorgente; B4~M4L 0.13.4 come PATCH del solo sito. Pubblicazione owner separata dopo verifica produttiva e dei rispettivi gate. Governance 0.4.1 in vigore, candidate 0.4.2/0.4.3 e policy di attribuzione invariate.
