@@ -10,6 +10,14 @@ build_ref: "0.4.4 CANDIDATE"
 next_action: "BENCH-001 — progettazione P2-C2 A/B guidata dentro Observer"
 ---
 
+## Ripresa 22/12/2026
+HOLD rimosso dall'owner. Design P2-C2 pronto (`DESIGN-P2-C2.md`). Decisioni owner confermate:
+1. persistenza A/B: reset a Single a ogni avvio;
+2. tolleranza finestra 60 s: ± 1 campione, motivata e registrata;
+3. formato rapporto: JSON machine-readable + Markdown leggibile; PDF solo su richiesta.
+Prossimo gate: mandato esecutivo con ambito e gate G0–G9. Nessuna implementazione autorizzata da questa nota.
+
+
 # Bench4B — Stato
 
 **Baseline documentale:** 22/11/2026 (checkpoint, non verifica live attuale). **Build:** 0.4.4 CANDIDATE. **Stato lavoro di riferimento:** TO_PREPARE.
