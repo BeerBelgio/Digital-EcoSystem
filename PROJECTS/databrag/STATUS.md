@@ -14,7 +14,7 @@ next_action: "DATABRAG-002 — Prendere atto del primo Intake ordinario verifica
 
 ## Verifica 21/12/2026 — ciclo ordinario DES #32
 
-Il ciclo ordinario del [merge DES #32](https://github.com/BeerBelgio/Digital-EcoSystem/pull/32) è verificato: [notifica](https://github.com/BeerBelgio/Digital-EcoSystem/actions/runs/50399017214), [Intake](https://github.com/BeerBelgio/DataBrag/actions/runs/50399041197). Il log registra il salvataggio del patrimonio; il checkpoint contiene identità native dei tre commit della PR e del merge. COMMITS 1411 → 1415, MERGES 136 → 137. Le prove sono del ciclo originale, non di un nuovo dispatch. Resta la presa d’atto owner nel diario; fase prodotto invariata.
+Il ciclo ordinario del [merge DES #32](https://github.com/BeerBelgio/Digital-EcoSystem/pull/32) è verificato: [notifica](https://github.com/BeerBelgio/Digital-EcoSystem/actions/runs/50399017214), [Intake](https://github.com/BeerBelgio/DataBrag/actions/runs/50399041197). Il log registra il salvataggio del patrimonio; il checkpoint contiene identità native dei tre commit della PR e del merge. COMMITS 1411 → 1415, MERGES 136 → 137. Le prove sono del ciclo originale, non di un nuovo dispatch. Presa d’atto owner nel diario: 22/12/2026; fase prodotto invariata.
 
 ## Checkpoint 18/12/2026 — MC02 Patrimony LIVE
 
