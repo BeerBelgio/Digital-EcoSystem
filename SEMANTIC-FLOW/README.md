@@ -27,8 +27,8 @@ is intended for PolyForm Noncommercial 1.0.0 (owner decision, 2 December 2026);
 original DES documentation is CC BY-NC-SA 4.0; brand assets stay reserved;
 third-party components keep their own licenses (the OFL font notices and
 provenance are included in the page under Options → Information and licenses).
-This package is experimental and this merge is subject to the owner's license
-and perimeter review before publication.
+The owner confirmed this license register on 22 December 2026. The package
+remains experimental; the merge is the owner's decision.
 
 ## Refreshing the snapshot
 
