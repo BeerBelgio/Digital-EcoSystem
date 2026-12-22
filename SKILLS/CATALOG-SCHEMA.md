@@ -40,6 +40,12 @@ skill funzioni ovunque: è lo stesso errore di attribuire a M5 un esito Intel.
 }
 ```
 
+## Regola di revisione
+
+Una voce host vale **solo** per la revisione indicata in `applies_to_revision`.
+Se il testo pubblico della skill è una revisione nuova, gli stati degli host
+restano storici finché non vengono rieseguiti: non si ereditano.
+
 ## Vocabolario
 
 | Campo | Valori |
