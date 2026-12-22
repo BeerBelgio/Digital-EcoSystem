@@ -42,7 +42,7 @@ Testi editoriali approvati, non attestazione del copy live sulle piattaforme. Ti
 
 Master verificato e intatto, SVG passivo locale, varianti light/dark senza font binari, semantica `h1`/`picture`/`source`/`img` con alt e fallback, contrasto e responsive. Controllo GitHub reale light/dark/mobile prima dell’adozione, nessun bump software o PR massiva. Non copiare asset di altre identità. Per il DES nuovo le derivate sono state preparate e verificate localmente; adozione hosted ancora da verificare.
 
-La manutenzione del wordmark può essere accorpata a README, notice, licenze e correzioni documentali pertinenti del prossimo ciclo utile; vedere [Rights & Licensing](../../SYSTEM/RIGHTS.md). Nessuna nuova modifica autorizzata dal solo accorpamento.
+La manutenzione del wordmark può essere accorpata a README, notice, licenze e correzioni documentali pertinenti del prossimo ciclo utile; vedere [Rights & Licensing](../../LICENSING/README.md). Nessuna nuova modifica autorizzata dal solo accorpamento.
 
 ## Derivate DES per la presentazione (candidate)
 [Light](../../assets/brand/des-wordmark-light.svg) e [Dark](../../assets/brand/des-wordmark-dark.svg): sole geometrie visibili, titolo corretto, nessun metadata di editing, testo nascosto, font binario o risorsa esterna. ViewBox di presentazione compatto; master conservato intatto fuori dal tree pubblico. Verifica raster locale di equivalenza geometrica e alpha; GitHub light/dark/mobile ancora NOT_RUN. Identità e asset esclusi dalla futura licenza generale.

@@ -1,9 +1,9 @@
 # DiGEST — Prossimi passi
 
-## Azione immediata — DIGEST-002 / Verificare la pubblicazione automatica dopo il merge DES
+## Azione immediata — DIGEST-002 / Prendere atto della pubblicazione automatica verificata
 - **Owner:** MATTE · **Stato:** TO_PREPARE · **Priorità:** UNVERIFIED.
 
-Osservare il ciclo automatico del merge DES #32. Confrontare la ricevuta con SVG e tabella, verificando che il testo esterno sia invariato. Conservare il [checkpoint LIVE](STATUS.md). Evolution, Workbench e labor limae restano in pausa.
+Prendere atto del [riscontro del ciclo originale](STATUS.md#verifica-21122026--ciclo-ordinario-des-32). Nessun redispatch. La fase prodotto e i gate produttivi restano distinti; nessun DONE o FINAL implicito.
 
 ## Azione in coda — DIGEST-001 / Verificare la prima promozione automatica SVG LIVE
 - **Owner:** MATTE / ECHO · **Stato:** DONE · **Priorità:** UNVERIFIED.

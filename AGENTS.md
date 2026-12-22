@@ -12,5 +12,7 @@ L'owner decide direzione, visibilità, normativa, permessi, release, cancellazio
 ## Consegne
 Aggiornare STATUS e NEXT-STEPS, CHANGELOG se pertinente e ROADMAP solo per nuove direzioni. Mantenere una sola fonte per ogni informazione; riferire le specifiche di prodotto senza duplicarne codice. Non pubblicare prompt, conversazioni, percorsi locali, credenziali, sorgenti commerciali, strategie riservate o dati personali. Gli agenti rispettano la policy di attribuzione vigente e i gate exact-head; la nuova procedura cross-repo non è ancora operativa.
 
+Per consegne comprensibili e approvazioni aggregate applicare [Comunicazione comprensibile](SYSTEM/WORKFLOW.md#comunicazione-comprensibile).
+
 ## Revisione corrente e proporzionalità
 Prima di una scrittura verificare la revisione corrente autorevole; la chat non accede automaticamente ai file locali. Segnalare impatti interprogetto senza estendere il mandato. NEXT-STEPS breve e operativo, separato dalla roadmap. Chiusura dei branch temporanei soltanto dopo merge e verifica positiva; preservare il lavoro non integrato. Per le verifiche applicare il criterio di proporzionalità di [Workflow](SYSTEM/WORKFLOW.md#proporzionalità-delle-verifiche), senza indebolire i gate obbligatori.

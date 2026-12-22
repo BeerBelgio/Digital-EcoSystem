@@ -1,9 +1,9 @@
 # DataBrag — Prossimi passi
 
-## Azione immediata — DATABRAG-002 / Verificare il primo Intake ordinario dopo il rebind
+## Azione immediata — DATABRAG-002 / Prendere atto del primo Intake ordinario verificato
 - **Owner:** MATTE · **Stato:** TO_PREPARE · **Priorità:** UNVERIFIED.
 
-Osservare il ciclo automatico del merge DES #32. Verificare che il censimento escluda il report e che gli eventuali incrementi abbiano prove native. Conservare il [checkpoint LIVE](STATUS.md). GPR resta in pausa.
+Prendere atto del [riscontro del ciclo originale](STATUS.md#verifica-21122026--ciclo-ordinario-des-32). Nessun redispatch. La fase prodotto e i gate produttivi restano distinti; nessun DONE o FINAL implicito.
 
 ## Azione in coda — DATABRAG-001 / Verificare il primo ciclo automatico MERGES LIVE
 - **Owner:** ECHO · **Stato:** DONE · **Priorità:** UNVERIFIED.

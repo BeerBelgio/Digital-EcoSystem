@@ -123,3 +123,9 @@ Ricostruzione del nucleo DES pubblico: Foundation e governance comuni, diari con
 
 - Attivazione produttiva conclusa. [Otto indicatori LIVE](SYSTEM/METRICS.md) con censimento hosted e conservazione della serie storica.
 - Garden Editorial Alignment attivo. DiGEST ha pubblicato le LOC in formato compatto e la tabella esatta in [un solo commit](https://github.com/BeerBelgio/beerbelgio/commit/595fa0cfc5c69ce00ede24b01a2092cffdd5bb14). Nessuna nuova release o modifica della policy di attribuzione.
+
+## 21/12/2026 — Shiny Cleanup S2 / revisione normativa 0.4.3 candidata
+
+- D1/D2: ABOUT-GARDEN canonico sul profilo; registro trasferito in LICENSING dopo la pubblicazione dei tre avvisi locali. Nessun nuovo diritto; eccezione MC01 e nove file MIT preservati.
+- D5: comunicazione comprensibile e mandato/dossier cumulativi, con gate e responsabilità owner invariati. Candidata 0.4.3 limitata a questa revisione, soggetta ad accettazione e merge owner; non attiva né modifica la separata candidata recovery 0.4.2. Control Room e schema preservati. Nota DES Starter di sola fattibilità.
+- Riscontri DES #32 nei diari; fasi e ID invariati. D1 e richiesta owner di rimozione footer LIVE pianificate per la finestra DiGEST S3. Nessun cambio del codice dei motori, release, dispatch, nuovo credito o autorizzazione produttiva implicita.

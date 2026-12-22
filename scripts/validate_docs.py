@@ -86,14 +86,14 @@ def check(root):
                 errors.append(f"symlink: {rel}"); dirs.remove(name); continue
             if rel.as_posix().startswith(MANDATE_DIR + '/'):
                 errors.append(f"unexpected mandate directory: {rel}"); dirs.remove(name); continue
-            if rel.parts[0] not in ALLOWED_DIRS and rel.as_posix() not in CI_DIRS | BRAND_DIRS:
+            if rel.parts[0] not in ALLOWED_DIRS and rel.as_posix() not in CI_DIRS | BRAND_DIRS | {'LICENSING'}:
                 errors.append(f"unexpected directory: {rel}"); dirs.remove(name)
         for name in sorted(names):
             p = Path(parent) / name; rel = p.relative_to(root)
             if p.is_symlink() or not p.is_file(): errors.append(f"nonregular file: {rel}"); continue
             if len(rel.parts)==1 and name not in REQUIRED_ROOT | OPTIONAL_ROOT:
                 errors.append(f"unexpected root file: {rel}"); continue
-            if len(rel.parts)>1 and rel.parts[0] not in ALLOWED_DIRS and rel.as_posix() not in CI_FILES | BRAND_FILES:
+            if len(rel.parts)>1 and rel.parts[0] not in ALLOWED_DIRS and rel.as_posix() not in CI_FILES | BRAND_FILES | {'LICENSING/README.md'}:
                 errors.append(f"unexpected file: {rel}"); continue
             mandate = MANDATE_FILE.fullmatch(rel.as_posix())
             if rel.as_posix().startswith(MANDATE_DIR + '/') and not mandate:
