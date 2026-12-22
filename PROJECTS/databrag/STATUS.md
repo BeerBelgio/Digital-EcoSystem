@@ -1,24 +1,24 @@
 ---
 project: "DataBrag"
 phase: "CANDIDATE"
-work_state: "TO_PREPARE"
+work_state: "DONE"
 next_owner: "MATTE"
 priority: "UNVERIFIED"
 effort: "UNVERIFIED"
 observed_at: "2026-12-22"
 build_ref: "MC02 Patrimony · Garden 8/8 LIVE"
-next_action: "DATABRAG-002 — Prendere atto del primo Intake ordinario verificato"
+next_action: "Nessuna attività aperta nel perimetro documentato."
 ---
 
 # DataBrag — Stato
 
 ## Checkpoint 22/12/2026 — Shiny Cleanup e preparazione 0.11.0
 
-S3 correttivo [Intake 51015044375](https://github.com/BeerBelgio/DataBrag/actions/runs/51015044375) qualificato; COMMITS 12, milestone 13. Ultimo snapshot pubblicato al cutoff 10:17:28 UTC: COMMITS 1430, MERGES 139, RELEASES 26. [PR #44](https://github.com/BeerBelgio/DataBrag/pull/44) collector portabile, [#45](https://github.com/BeerBelgio/DataBrag/pull/45) ritiro shadow R3, [#46](https://github.com/BeerBelgio/DataBrag/pull/46) correzione compatibilità del checkpoint con [CI](https://github.com/BeerBelgio/DataBrag/actions/runs/51060816596) SUCCESS, merge owner verificato. Preflight owner 22/12 PASS: riferimenti ancora ancorati a PR43; ultimo Garden integro, rebind 12→13 / 13→14 e nuovo Intake HOLD. Pre-release sorgente 0.11.0 in preparazione, distinta dalla qualifica produttiva e dalla fase CANDIDATE.
+S3 correttivo [Intake 51015044375](https://github.com/BeerBelgio/DataBrag/actions/runs/51015044375) qualificato; COMMITS 12, milestone 13. Ultimo snapshot pubblicato al cutoff 10:17:28 UTC: COMMITS 1430, MERGES 139, RELEASES 26. [PR #44](https://github.com/BeerBelgio/DataBrag/pull/44) collector portabile, [#45](https://github.com/BeerBelgio/DataBrag/pull/45) ritiro shadow R3, [#46](https://github.com/BeerBelgio/DataBrag/pull/46) correzione compatibilità del checkpoint con [CI](https://github.com/BeerBelgio/DataBrag/actions/runs/51060816596) SUCCESS, merge owner verificato. Preflight owner 22/12 PASS: riferimenti ancora ancorati a PR43; ultimo Garden integro, rebind 12→13 / 13→14 e nuovo Intake HOLD. [PR #47](https://github.com/BeerBelgio/DataBrag/pull/47) integrata: sorgente 0.11.0 su main; pre-release non ancora pubblicata, distinta dalla qualifica produttiva e dalla fase CANDIDATE.
 
 ## Verifica 21/12/2026 — ciclo ordinario DES #32
 
-Il ciclo ordinario del [merge DES #32](https://github.com/BeerBelgio/Digital-EcoSystem/pull/32) è verificato: [notifica](https://github.com/BeerBelgio/Digital-EcoSystem/actions/runs/50399017214), [Intake](https://github.com/BeerBelgio/DataBrag/actions/runs/50399041197). Il log registra il salvataggio del patrimonio; il checkpoint contiene identità native dei tre commit della PR e del merge. COMMITS 1411 → 1415, MERGES 136 → 137. Le prove sono del ciclo originale, non di un nuovo dispatch. Presa d’atto owner nel diario: 22/12/2026; fase prodotto invariata.
+Il ciclo ordinario del [merge DES #32](https://github.com/BeerBelgio/Digital-EcoSystem/pull/32) è verificato: [notifica](https://github.com/BeerBelgio/Digital-EcoSystem/actions/runs/50399017214), [Intake](https://github.com/BeerBelgio/DataBrag/actions/runs/50399041197). Il log registra il salvataggio del patrimonio; il checkpoint contiene identità native dei tre commit della PR e del merge. COMMITS 1411 → 1415, MERGES 136 → 137. Le prove sono del ciclo originale, non di un nuovo dispatch. Presa d’atto esplicita di Matte il 22/12/2026: **DATABRAG-002 OWNER ACCEPTED / DONE**. Prove originali preservate; fase prodotto invariata (CANDIDATE).
 
 ## Checkpoint 18/12/2026 — MC02 Patrimony LIVE
 

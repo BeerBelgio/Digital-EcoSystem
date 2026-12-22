@@ -1,6 +1,10 @@
 # DataBrag — Roadmap
 
-## Direzione corrente — 16/12/2026
+## Direzione corrente — 22/12/2026
+
+MC02 Patrimony e Garden 8/8 LIVE; Shiny Cleanup strutturale consolidato. Sorgente 0.11.0 integrata (#47), release HOLD, fase CANDIDATE. DATABRAG-002 chiusa con presa d’atto owner del ciclo ordinario originale. Attendere riallineamento tecnico coordinato dei riferimenti, un solo Intake autorizzato e readback; preservare last-good, replay e gate separati. Nessun nuovo cantiere o GO implicito.
+
+## Checkpoint precedente — 16/12/2026
 
 [Checkpoint MC01 R2 LIVE](STATUS.md#checkpoint-16122026--mc01-releases-live): MERGES, COMMITS e RELEASES produttivi; BUILDS, REVISIONS e TEST SESSIONS ancora BASELINE_ONLY. Publisher multi-repository #36 integrato, rebind zero qualificato; grant e prova autentica per le nuove destinazioni ancora distinti. Dopo le milestone sorgente pianificate, completare MC02, inclusi confine storico, epoch, enrollment e prove locali/native, mantenendo last-good, replay e separazione dei ruoli. Live readiness 8/8 prima dello Shiny Cleanup. Nessun nuovo GO o release da questa nota.
 

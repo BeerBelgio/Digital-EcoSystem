@@ -12,4 +12,4 @@ Sostituire i valori di esempio con quelli approvati e far corrispondere l'azione
 
 Per ogni altra attività aperta usare `## Azione in coda — PROJECT-002 / Titolo` e la stessa riga di metadati. Per un'attività in pausa usare `## Azione in pausa — PROJECT-003 / Titolo` con stato PAUSED; se è in pausa il progetto, quella è l'unica azione principale. Tutte restano nella Work Queue unica.
 
-Il DONE/COMPLETED di una singola attività non impone FINAL al progetto. La chiusura dell'intero progetto richiede approvazione esplicita, phase FINAL e gate pertinenti soddisfatti. Conservare le sezioni chiuse con etichetta esplicita; le idee future vanno in [ROADMAP.md](ROADMAP.md).
+Il DONE/COMPLETED di una singola attività non impone FINAL al progetto. Quando il lavoro documentato è concluso e non restano attività aperte, STATUS.work_state può essere DONE lasciando phase invariata. La chiusura dell'intero progetto (COMPLETED) richiede approvazione esplicita, phase FINAL e gate pertinenti soddisfatti. Conservare le sezioni chiuse con etichetta esplicita; le idee future vanno in [ROADMAP.md](ROADMAP.md).

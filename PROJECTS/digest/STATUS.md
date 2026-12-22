@@ -1,24 +1,24 @@
 ---
 project: "DiGEST"
 phase: "STAGING"
-work_state: "TO_PREPARE"
+work_state: "DONE"
 next_owner: "MATTE"
 priority: "UNVERIFIED"
 effort: "UNVERIFIED"
 observed_at: "2026-12-22"
 build_ref: "MC02 Patrimony · Garden 8/8 LIVE"
-next_action: "DIGEST-002 — Prendere atto della pubblicazione automatica verificata"
+next_action: "Nessuna attività aperta nel perimetro documentato."
 ---
 
 # DiGEST — Stato
 
 ## Checkpoint 22/12/2026 — Shiny Cleanup e preparazione 0.17.0
 
-[PR #34](https://github.com/BeerBelgio/DiGEST/pull/34) leggibilità del Garden; [#35](https://github.com/BeerBelgio/DiGEST/pull/35) footer diagnostico rimosso dal pannello attivo, report a tre righe. [Run 51032459650](https://github.com/BeerBelgio/DiGEST/actions/runs/51032459650) render/publish SUCCESS; SVG e ricevuta coerenti al cutoff 10:17:28 UTC. Riferimenti produttivi da riallineare con DataBrag; nuovo ciclo HOLD. Pre-release sorgente 0.17.0 in preparazione; applicazione locale 0.14.0 e core 0.13.0 invariati, fase STAGING/PARTIAL.
+[PR #34](https://github.com/BeerBelgio/DiGEST/pull/34) leggibilità del Garden; [#35](https://github.com/BeerBelgio/DiGEST/pull/35) footer diagnostico rimosso dal pannello attivo, report a tre righe. [Run 51032459650](https://github.com/BeerBelgio/DiGEST/actions/runs/51032459650) render/publish SUCCESS; SVG e ricevuta coerenti al cutoff 10:17:28 UTC. Riferimenti produttivi da riallineare con DataBrag; nuovo ciclo HOLD. [PR #36](https://github.com/BeerBelgio/DiGEST/pull/36) integrata: sorgente 0.17.0 su main, pre-release non ancora pubblicata; applicazione locale 0.14.0 e core 0.13.0 invariati, fase STAGING/PARTIAL.
 
 ## Verifica 21/12/2026 — ciclo ordinario DES #32
 
-Il [run DiGEST 50399602227](https://github.com/BeerBelgio/DiGEST/actions/runs/50399602227) segue l’Intake del merge DES #32. Il Markdown del [profilo 77a04db1](https://github.com/BeerBelgio/beerbelgio/commit/77a04db1c8a584b86b7d52ad6d950537c8f7e2b7) è stato riprodotto offline byte per byte dal genitore con la ricevuta originale; identità del blob SVG verificata. Nessun nuovo rendering produttivo. Presa d’atto owner nel diario: 22/12/2026; fase prodotto invariata.
+Il [run DiGEST 50399602227](https://github.com/BeerBelgio/DiGEST/actions/runs/50399602227) segue l’Intake del merge DES #32. Il Markdown del [profilo 77a04db1](https://github.com/BeerBelgio/beerbelgio/commit/77a04db1c8a584b86b7d52ad6d950537c8f7e2b7) è stato riprodotto offline byte per byte dal genitore con la ricevuta originale; identità del blob SVG verificata. Nessun nuovo rendering produttivo. Presa d’atto esplicita di Matte il 22/12/2026: **DIGEST-002 OWNER ACCEPTED / DONE**. Prove originali preservate; fase prodotto invariata (STAGING).
 
 ## Checkpoint 18/12/2026 — MC02 Patrimony LIVE
 

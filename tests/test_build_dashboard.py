@@ -169,12 +169,31 @@ class DashboardTests(unittest.TestCase):
         self.write_status()
         self.assertEqual(len(self.parse()), 1)
 
-    def test_closed_project_requires_final_and_no_open_tasks(self):
-        self.status["work_state"] = "DONE"
+    def test_done_work_scope_preserves_build_phase_and_rejects_open_tasks(self):
+        for phase in ("CANDIDATE", "STAGING", "FINAL"):
+            with self.subTest(phase=phase):
+                self.status.update(phase=phase, work_state="DONE",
+                                   next_action="Nessuna attività aperta nel perimetro documentato.")
+                self.write_status()
+                self.next.write_text(action(), encoding="utf-8")
+                self.assert_invalid_preserves_readme()
+                self.next.write_text("# Closed\n\n## Chiuso — TEST-001 / Work\n"
+                                     "- **Owner:** ECHO · **Stato:** DONE · **Priorità:** MEDIUM.\n",
+                                     encoding="utf-8")
+                self.assertEqual(self.parse(), [])
+                current = self.module.status_data((self.folder / "STATUS.md").read_text(encoding="utf-8"), "STATUS")
+                self.assertEqual(current["phase"], phase)
+                self.assertEqual(self.run_cli().returncode, 0)
+                self.assertEqual(self.run_cli("--check").returncode, 0)
+
+    def test_completed_project_requires_final_and_no_open_tasks(self):
+        self.status["work_state"] = "COMPLETED"
         self.write_status()
+        self.next.write_text("# Closed\n", encoding="utf-8")
         self.assert_invalid_preserves_readme()
         self.status["phase"] = "FINAL"
         self.write_status()
+        self.next.write_text(action(), encoding="utf-8")
         self.assert_invalid_preserves_readme()
         self.next.write_text("# Closed\n", encoding="utf-8")
         self.assertEqual(self.parse(), [])

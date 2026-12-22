@@ -1,13 +1,12 @@
 # DataBrag — Prossimi passi
 
-## Azione immediata — DATABRAG-002 / Prendere atto del primo Intake ordinario verificato
-- **Owner:** MATTE · **Stato:** TO_PREPARE · **Priorità:** UNVERIFIED.
+Nessuna attività aperta nel perimetro documentato. Il riallineamento produttivo coordinato e le release rimangono soggetti ai gate owner separati.
 
-Prendere atto del [riscontro del ciclo originale](STATUS.md#verifica-21122026--ciclo-ordinario-des-32). Nessun redispatch. La fase prodotto e i gate produttivi restano distinti; nessun DONE o FINAL implicito.
+## Chiuso — DATABRAG-002 / Prendere atto del primo Intake ordinario verificato · 2026-12-22
 
+- **Owner:** MATTE · **Stato:** DONE · **Priorità:** UNVERIFIED.
 
-
-Non costituisce GO esecutivo. Nessuna nuova acquisizione, scrittura produttiva, credito o secret da questo diario.
+OWNER ACCEPTED da Matte il 22/12/2026. Intake originale [50399041197](https://github.com/BeerBelgio/DataBrag/actions/runs/50399041197) SUCCESS; COMMITS 1411 → 1415, MERGES 136 → 137. Vedere il [riscontro del ciclo originale](STATUS.md#verifica-21122026--ciclo-ordinario-des-32). Nessun redispatch, nuova autorizzazione, promozione FINAL o modifica della fase CANDIDATE.
 
 ## Chiuso — DATABRAG-001 / Verificare il primo ciclo automatico MERGES LIVE · 2026-12-10
 
