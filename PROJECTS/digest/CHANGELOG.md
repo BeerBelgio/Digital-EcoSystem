@@ -2,6 +2,9 @@
 
 Cronologia consolidata; non costituisce nuove release o eventi attribuiti.
 
+## 2026-12-22
+- [PR #34](https://github.com/BeerBelgio/DiGEST/pull/34) leggibilità del Garden; [#35](https://github.com/BeerBelgio/DiGEST/pull/35) footer diagnostico rimosso dal pannello attivo, report a tre righe. [Run 51032459650](https://github.com/BeerBelgio/DiGEST/actions/runs/51032459650) render/publish SUCCESS; SVG e ricevuta coerenti al cutoff 10:17:28 UTC. Riferimenti produttivi da riallineare con DataBrag; nuovo ciclo HOLD. Pre-release sorgente 0.17.0 in preparazione; applicazione locale 0.14.0 e core 0.13.0 invariati, fase STAGING/PARTIAL.
+
 ## 2026-12-21
 - Ciclo ordinario DES #32 verificato con prove originali; vedere il [riscontro](STATUS.md#verifica-21122026--ciclo-ordinario-des-32). Nessun nuovo dispatch o release.
 

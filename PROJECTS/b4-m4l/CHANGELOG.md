@@ -2,6 +2,9 @@
 
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
 
+## 2026-12-22
+- Consolidamento documentale e manutenzione del sito successiva alla 0.13.3: Open Graph, navigazione e HELP Bridge/COT già registrati; [PR #14](https://github.com/BeerBelgio/b4-m4l/pull/14) allineamento diritti e README. 0.13.4 proposta come PATCH del solo sito, pubblicazione dopo merge e verifica Pages; nessuna promozione o distribuzione device. La 0.13.3 resta la baseline FINAL pubblicata a questa data.
+
 ## 2026-12-10
 - PR #9 integrata: HELP Bridge allineata ai checkpoint M5 di dicembre; Pages SUCCESS e H4 documentale accettato.
 - [PR #9](https://github.com/BeerBelgio/b4-m4l/pull/9), merge `5a60c6173c2a3f0cf0e474025f9889b2d39b107a` del 10/12 alle 17:48:48 UTC; [Pages run 48608693511](https://github.com/BeerBelgio/b4-m4l/actions/runs/48608693511) attempt 1 SUCCESS. QA visuale 7/7 riferita dall'owner: Quick start, Project Resources, Library, Version History, Under the hood, IT, navigazione/impaginazione/distribuzione. Nessuna nuova prova nativa H1–H3.

@@ -5,12 +5,16 @@ work_state: "TO_PREPARE"
 next_owner: "MATTE"
 priority: "UNVERIFIED"
 effort: "UNVERIFIED"
-observed_at: "2026-12-21"
+observed_at: "2026-12-22"
 build_ref: "MC02 Patrimony · Garden 8/8 LIVE"
 next_action: "DATABRAG-002 — Prendere atto del primo Intake ordinario verificato"
 ---
 
 # DataBrag — Stato
+
+## Checkpoint 22/12/2026 — Shiny Cleanup e preparazione 0.11.0
+
+S3 correttivo [Intake 51015044375](https://github.com/BeerBelgio/DataBrag/actions/runs/51015044375) qualificato; COMMITS 12, milestone 13. Ultimo snapshot pubblicato al cutoff 10:17:28 UTC: COMMITS 1430, MERGES 139, RELEASES 26. [PR #44](https://github.com/BeerBelgio/DataBrag/pull/44) collector portabile, [#45](https://github.com/BeerBelgio/DataBrag/pull/45) ritiro shadow R3, [#46](https://github.com/BeerBelgio/DataBrag/pull/46) correzione compatibilità del checkpoint con [CI](https://github.com/BeerBelgio/DataBrag/actions/runs/51060816596) SUCCESS, merge owner verificato. Preflight owner 22/12 PASS: riferimenti ancora ancorati a PR43; ultimo Garden integro, rebind 12→13 / 13→14 e nuovo Intake HOLD. Pre-release sorgente 0.11.0 in preparazione, distinta dalla qualifica produttiva e dalla fase CANDIDATE.
 
 ## Verifica 21/12/2026 — ciclo ordinario DES #32
 

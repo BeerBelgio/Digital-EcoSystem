@@ -5,12 +5,16 @@ work_state: "COMPLETED"
 next_owner: "MATTE"
 priority: "LOW"
 effort: "S"
-observed_at: "2026-12-10"
+observed_at: "2026-12-22"
 build_ref: "0.13.3 FINAL"
 next_action: "Nessuna attività aperta nel perimetro documentato."
 ---
 
 # B4~M4L — Stato
+
+## Checkpoint 22/12/2026 — preparazione 0.13.4
+
+Consolidamento documentale e manutenzione del sito successiva alla 0.13.3: Open Graph, navigazione e HELP Bridge/COT già registrati; [PR #14](https://github.com/BeerBelgio/b4-m4l/pull/14) allineamento diritti e README. 0.13.4 proposta come PATCH del solo sito, pubblicazione dopo merge e verifica Pages; nessuna promozione o distribuzione device. La 0.13.3 resta la baseline FINAL pubblicata a questa data.
 
 **Baseline documentale:** 10/12/2026. **Build:** 0.13.3 FINAL (release invariata). **Stato lavoro di riferimento:** COMPLETED.
 

@@ -5,12 +5,16 @@ work_state: "TO_PREPARE"
 next_owner: "MATTE"
 priority: "UNVERIFIED"
 effort: "UNVERIFIED"
-observed_at: "2026-12-21"
+observed_at: "2026-12-22"
 build_ref: "MC02 Patrimony · Garden 8/8 LIVE"
 next_action: "DIGEST-002 — Prendere atto della pubblicazione automatica verificata"
 ---
 
 # DiGEST — Stato
+
+## Checkpoint 22/12/2026 — Shiny Cleanup e preparazione 0.17.0
+
+[PR #34](https://github.com/BeerBelgio/DiGEST/pull/34) leggibilità del Garden; [#35](https://github.com/BeerBelgio/DiGEST/pull/35) footer diagnostico rimosso dal pannello attivo, report a tre righe. [Run 51032459650](https://github.com/BeerBelgio/DiGEST/actions/runs/51032459650) render/publish SUCCESS; SVG e ricevuta coerenti al cutoff 10:17:28 UTC. Riferimenti produttivi da riallineare con DataBrag; nuovo ciclo HOLD. Pre-release sorgente 0.17.0 in preparazione; applicazione locale 0.14.0 e core 0.13.0 invariati, fase STAGING/PARTIAL.
 
 ## Verifica 21/12/2026 — ciclo ordinario DES #32
 
