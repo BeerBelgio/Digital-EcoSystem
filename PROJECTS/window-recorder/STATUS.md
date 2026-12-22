@@ -10,6 +10,13 @@ build_ref: "Ricerca Gate B REV2 LAB; nessun dispositivo autonomo"
 next_action: "WR-001 — Definizione del prossimo mandato winREC"
 ---
 
+## Ripresa 22/12/2026
+HOLD rimosso dall'owner. Bozza di mandato pronta (`MANDATE-WR-001-DRAFT.md`).
+Dipendenze dichiarate: input sigillato `winREC-G1-TIME-MARKERS-01-NATIVE-2026-11-24.zip`
+(SHA-256 `8469df8d4443c7bcc300a0fa894f6c70e18b6c5005b91d4385fc5bf54e8d1a48`) e revisione device/Max.
+Nessuna esecuzione autorizzata da questa nota.
+
+
 # winREC / Window Recorder — Stato
 
 **Baseline documentale:** 24/11/2026 (checkpoint, non verifica live attuale). **Build:** UNVERIFIED · ricerca. **Stato lavoro di riferimento:** TO_PREPARE.
