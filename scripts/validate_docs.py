@@ -26,7 +26,7 @@ SF_SITE_FILES = {'SEMANTIC-FLOW/index.html'}
 MC01_FRONTIER = 'SYSTEM/ATTRIBUTION/MC01/commits-frontier.json'
 MANDATE_DIR = 'SYSTEM/ATTRIBUTION/mandates'
 MANDATE_FILE = re.compile(r'SYSTEM/ATTRIBUTION/mandates/pr-[1-9][0-9]*\.json')
-OPTIONAL_ROOT = {"LICENSE.md", "LICENSE-MIT.txt", ".nojekyll"}
+OPTIONAL_ROOT = {"LICENSE.md", "LICENSE-MIT.txt", ".nojekyll", "index.html"}
 BRAND_DIRS = {"assets", "assets/brand"}
 BRAND_FILES = {"assets/brand/des-wordmark-light.svg", "assets/brand/des-wordmark-dark.svg"}
 REQUIRED_ROOT = {"README.md", "AGENTS.md", "CHANGELOG.md", "NOTICE.md"}
@@ -99,7 +99,7 @@ def check(root):
             mandate = MANDATE_FILE.fullmatch(rel.as_posix())
             if rel.as_posix().startswith(MANDATE_DIR + '/') and not mandate:
                 errors.append(f"unexpected mandate file: {rel}"); continue
-            if not mandate and rel.as_posix() not in CI_FILES | {'LICENSE-MIT.txt', 'SYSTEM/RECOVERY-SOURCES.json'} | BRAND_FILES | MC01_SOFTWARE | SF_SITE_FILES | {MC01_FRONTIER, '.nojekyll'} and p.suffix not in (({'.py'} if rel.parts[0] in {'scripts','tests'} else {'.md', '.json'} if rel.parts[0]=='SKILLS' else {'.md'})):
+            if not mandate and rel.as_posix() not in CI_FILES | {'LICENSE-MIT.txt', 'SYSTEM/RECOVERY-SOURCES.json'} | BRAND_FILES | MC01_SOFTWARE | SF_SITE_FILES | {MC01_FRONTIER, '.nojekyll', 'index.html'} and p.suffix not in (({'.py'} if rel.parts[0] in {'scripts','tests'} else {'.md', '.json'} if rel.parts[0]=='SKILLS' else {'.md'})):
                 errors.append(f"unexpected extension: {rel}"); continue
             try: s = p.read_text(encoding='utf-8')
             except UnicodeError: errors.append(f"not UTF-8: {rel}"); continue
