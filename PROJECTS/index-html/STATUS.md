@@ -10,6 +10,10 @@ build_ref: "0.27.0 FINAL / Benchmark 0.4.2 (58 tool)"
 next_action: "INDEX-002 — Valutare il mandato CF-001"
 ---
 
+## INDEX-002 chiusa · 23/12/2026
+CF-001 è diagnosticato: precisione float di `hash21` sulla GPU Intel; v1.4 e v1.5 ugualmente difettose, M5 regolare, variante con hash stabile regolare su Intel. Correzione in `Cellular_Field-v1.6.html` (index-html PR #36 mergiata), con vignetta invertita corretta e default Membrane allineato. INDEX-002 verificata e superata.
+
+
 ## CF-001 · diagnosi e correzione (23/12/2026)
 CF-001 (Cellular Field, discontinuità del rendering standalone su Intel) è diagnosticato: è la precisione float di `hash21` sulla GPU Intel (Chrome, ANGLE Metal, Intel UHD Graphics 630). Su Intel la v1.4 è difettosa quanto la v1.5; su M5 la v1.5 è regolare; la variante con hash a precisione stabile è regolare su Intel.
 Correzione in [index-html PR #36](https://github.com/BeerBelgio/index-html/pull/36): `Cellular_Field-v1.6.html` con hash stabile, vignetta invertita corretta (`1.0 - smoothstep(0.20, 1.25, x)`) e default Membrane allineato al codice (5).

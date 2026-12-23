@@ -10,10 +10,10 @@
 > Bridge handoff delivered: porting and host certification are separate. Two FX in the same layer remain HOLD.
 <!-- plain:end -->
 
-## Azione immediata — INDEX-002 / Valutare il mandato CF-001
-- **Owner:** MATTE → CODEX · **Stato:** TO_PREPARE · **Priorità:** MEDIUM.
+## Chiuso — INDEX-002 / Valutare il mandato CF-001 · 2026-12-23
+- **Esito:** CF-001 diagnosticato (precisione float dell'hash GLSL su GPU Intel) e corretto in Cellular Field v1.6 ([index-html PR #36](https://github.com/BeerBelgio/index-html/pull/36) mergiata). Su M5 il difetto non si manifesta. Workaround storico: Playground o Bridge su Intel.
 
-INDEX-002 / CF-001 resta aperto con identità invariata.
+INDEX-002 chiusa: CF-001 diagnosticato e corretto; nessun nuovo ID aperto.
 
 ### Priorità operativa INDEX (non nuovo ID censito)
 
