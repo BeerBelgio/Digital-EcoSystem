@@ -1,0 +1,1230 @@
+{
+  "PROJECTS/b4-m4l/STATUS.md": {
+    "sha256": "acf393b9e0099d618bb906d1b635e211a714edbed7d5d45925bb96b478e26818",
+    "it": {
+      "evento": null,
+      "testo": [
+        "B4~M4L è alla build 0.13.3 FINAL e il lavoro documentato è concluso: nessuna attività aperta.",
+        "Il sito documentale è autonomo e la PR #8 è integrata; la verifica della HELP di CONSEQUENCE OF TIME 0.1.7 è stata fatta secondo l'owner.",
+        "Non ci sono nuove attività del sito. La baseline è un checkpoint del 20/11/2026, non una verifica live di oggi."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "B4~M4L is at build 0.13.3 FINAL and the documented work is concluded: no open activity.",
+        "The documentation site is self-contained and PR #8 is merged; the HELP verification of CONSEQUENCE OF TIME 0.1.7 was done according to the owner.",
+        "There are no new site activities. The baseline is a checkpoint of 20/11/2026, not a live verification of today."
+      ]
+    }
+  },
+  "PROJECTS/benchmark-performance-tools/STATUS.md": {
+    "sha256": "6d9f05f32bec733ca0d26c545a2771927b0ed9d59c60d7207d37b3c6b317af52",
+    "it": {
+      "evento": "Il benchmark è alla candidata 0.4.4 ed è da preparare: il prossimo passo è BENCH-001, la progettazione del confronto A/B dentro Observer.",
+      "testo": [
+        "Cosa funziona: il core è in C++17 con interfaccia C e shell SwiftUI; su due Mac di architetture diverse sono stati eseguiti 24/24 export reali.",
+        "Cosa non è dimostrato: i confronti A/B su CONSEQUENCE OF TIME sono descrittivi, non provano una causalità per device, e la ripetibilità non è stata provata.",
+        "Non esiste una release pubblica FINAL."
+      ]
+    },
+    "en": {
+      "evento": "The benchmark is at candidate 0.4.4 and is to be prepared: the next step is BENCH-001, the design of the A/B comparison inside Observer.",
+      "testo": [
+        "What works: the core is in C++17 with a C interface and a SwiftUI shell; on two Macs of different architectures, 24/24 real exports were run.",
+        "What is not proven: the A/B comparisons on CONSEQUENCE OF TIME are descriptive, they do not prove causality per device, and repeatability has not been proven.",
+        "There is no public FINAL release."
+      ]
+    }
+  },
+  "PROJECTS/bridge/STATUS.md": {
+    "sha256": "6386eae1640db894446cb764a70a9b3a82c91da56ac86774f2e4e4e5cf8c57ae",
+    "it": {
+      "evento": "L’owner ha approvato l’indipendenza implementativa: Bridge userà implementazioni proprie invece delle derivazioni stock problematiche. L’audit delle risorse stock entrerà nel prossimo B0. BRIDGE-003 (diritti e distribuzione) resta aperta. La build candidata 1.3 non è stata modificata e B1 non è autorizzato.",
+      "testo": [
+        "La build candidata 1.3 è chiusa e i test nativi nel perimetro ristretto sono stati accettati.",
+        "Quattro FX sono ammessi (Mirror, Channel Split, Grain, Duotone); gli altri 34 sono respinti. I test fatti su INDEX non dimostrano il funzionamento nel runtime di Bridge.",
+        "Portabilità completa e redistribuzione sono ancora da risolvere.",
+        "I lavori futuri su INDEX/OpenMosh, WebGL2 v2, FX seriali e history riguardano BRIDGE-009: non sono stati fatti porting né modifiche alla 1.3.",
+        "La documentazione INDEX 0.23.0 / Benchmark 0.4.0 è acquisita; la ricognizione B0 è chiusa, ma restano da verificare il confronto con la derivata locale e l’inventario runtime.",
+        "B0 includerà anche l’audit delle risorse stock e una proposta di sostituzione originale.",
+        "BRIDGE-003 resta aperta: non si aspetta una decisione strategica di Ableton. B1 non è autorizzato.",
+        "Non esiste una release pubblica FINAL di Bridge."
+      ]
+    },
+    "en": {
+      "evento": "The owner approved implementative independence: Bridge will use its own implementations instead of the problematic stock derivations. The audit of stock resources will enter the next B0. BRIDGE-003 (rights and distribution) remains open. Candidate build 1.3 was not modified and B1 is not authorized.",
+      "testo": [
+        "Candidate build 1.3 is closed and the native tests in the restricted perimeter were accepted.",
+        "Four FX are allowed (Mirror, Channel Split, Grain, Duotone); the other 34 are rejected. The tests done on INDEX do not prove operation in the Bridge runtime.",
+        "Full portability and redistribution are still to be resolved.",
+        "Future work on INDEX/OpenMosh, WebGL2 v2, serial FX and history concerns BRIDGE-009: no porting or changes to 1.3 were done.",
+        "The INDEX 0.23.0 / Benchmark 0.4.0 documentation is acquired; the B0 survey is closed, but the comparison with the local derivative and the runtime inventory remain to be verified.",
+        "B0 will also include the audit of stock resources and a proposal for an original replacement.",
+        "BRIDGE-003 remains open: no strategic decision from Ableton is awaited. B1 is not authorized.",
+        "There is no public FINAL release of Bridge."
+      ]
+    }
+  },
+  "PROJECTS/consequence-of-time/STATUS.md": {
+    "sha256": "90efa6eea6fb44c7f9ed70b15826149692909a8a5846cc1c01fa0a7d09bba5b7",
+    "it": {
+      "evento": "Indipendenza implementativa approvata: il mapper originale diventa il percorso principale e prima della specifica si fa l’audit R0 delle dipendenze effettive (COT-003).",
+      "testo": [
+        "La build 0.1.7 è candidata, non rilasciata. La REV14 è sigillata e la 0.1.6.9 resta come rollback.",
+        "HELP H4 risulta PASS e lo smoke 4/4, ma sono esiti riferiti, non una nuova prova runtime.",
+        "Cosa manca: i diritti sulle risorse stock non sono chiariti, quindi la redistribuzione è bloccata.",
+        "Non sono state fatte modifiche né nuove verifiche del device."
+      ]
+    },
+    "en": {
+      "evento": "Implementative independence approved: the original mapper becomes the main path and, before the specification, the R0 audit of the actual dependencies (COT-003) is done.",
+      "testo": [
+        "Build 0.1.7 is candidate, not released. REV14 is sealed and 0.1.6.9 remains as rollback.",
+        "HELP H4 reports PASS and the smoke test 4/4, but these are reported outcomes, not a new runtime proof.",
+        "What is missing: the rights on stock resources are not clarified, so redistribution is blocked.",
+        "No changes or new device verifications were made."
+      ]
+    }
+  },
+  "PROJECTS/databrag/STATUS.md": {
+    "sha256": "4dda8b396e21d532364309b98725f23acd8c168c62743ae172effc8e874de4e7",
+    "it": {
+      "evento": "Prossima azione DATABRAG-001: concordare il contratto Shadow B06-C0 e l’aggiornamento incrementale.",
+      "testo": [
+        "La 0.8.0 è candidata e pubblica come pre-release sorgente, non FINAL. Main e tag sono verificati.",
+        "Cosa funziona: 237 regressioni per ciascuno di quattro runtime nello staging accettato, 237/237 su Linux nel consolidamento finale; compatibilità reader 0.6.0–0.8.0 e writer 0.8.0.",
+        "Cosa è stato accettato: le evidenze reali B03–B05 (equivalenza FULL/DELTA, persistenza/restore, consumer indipendente) e B06/B06-B nel perimetro comparativo.",
+        "Cosa manca: verifica anonima indipendente della distribuzione; contratto Shadow B06-C0. Nuova acquisizione, import reale e cutover sono in HOLD."
+      ]
+    },
+    "en": {
+      "evento": "Next action DATABRAG-001: agree on the Shadow B06-C0 contract and the incremental update.",
+      "testo": [
+        "0.8.0 is candidate and public as a source pre-release, not FINAL. Main and tag are verified.",
+        "What works: 237 regressions for each of four runtimes in the accepted staging, 237/237 on Linux in the final consolidation; reader compatibility 0.6.0–0.8.0 and writer 0.8.0.",
+        "What has been accepted: the real evidence B03–B05 (FULL/DELTA equivalence, persistence/restore, independent consumer) and B06/B06-B in the comparative perimeter.",
+        "What is missing: independent anonymous verification of the distribution; Shadow B06-C0 contract. New acquisition, real import and cutover are in HOLD."
+      ]
+    }
+  },
+  "PROJECTS/digest/STATUS.md": {
+    "sha256": "7cad29f510c60d8ca086679d99fa891327ba9ef5c9528eb5e3a25fa52e91da36",
+    "it": {
+      "evento": "Prossima azione DIGEST-001: accettare Inspector e raccordare l’intake DES.",
+      "testo": [
+        "La build 0.14.0 è STAGING / PARTIAL: repository pubblica, non FINAL e non Garden LIVE. L’ultima pre-release sorgente è la 0.13.0.",
+        "Cosa è accettato: F0–F4 nel perimetro applicativo locale (Playground, Library, LIVE di opere confermate); D/E chiuse nello scope sintetico.",
+        "Cosa manca: ingresso reale, continuità botanica, segnale collaborativo e Shadow; l’accettazione nativa/browser dell’Inspector è in corso.",
+        "Il LIVE locale non equivale al Garden pubblico; XML/raster storico resta BLOCKED / NOT_RUN."
+      ]
+    },
+    "en": {
+      "evento": "Next action DIGEST-001: accept Inspector and connect the DES intake.",
+      "testo": [
+        "Build 0.14.0 is STAGING / PARTIAL: public repository, not FINAL and not Garden LIVE. The last source pre-release is 0.13.0.",
+        "What is accepted: F0–F4 in the local application perimeter (Playground, Library, LIVE of confirmed works); D/E closed in the synthetic scope.",
+        "What is missing: real entry, botanical continuity, collaborative signal and Shadow; the native/browser acceptance of the Inspector is in progress.",
+        "The local LIVE is not equivalent to the public Garden; historical XML/raster remains BLOCKED / NOT_RUN."
+      ]
+    }
+  },
+  "PROJECTS/email-signatures/STATUS.md": {
+    "sha256": "d38706b5cbb14cb8856047cab5b86c8bb32f9cd8e89b6abc3a218eaee645171e",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Firme email è alla 0.1.2 FINAL e il perimetro è chiuso dall’owner: tre firme ufficiali pubblicate.",
+        "Non è verificata la compatibilità con client di posta non documentati.",
+        "La baseline è un checkpoint del 15/11/2026, non una verifica live di oggi."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Email signatures is at 0.1.2 FINAL and the perimeter was closed by the owner: three official signatures published.",
+        "Compatibility with undocumented mail clients is not verified.",
+        "The baseline is a checkpoint of 15/11/2026, not a live verification of today."
+      ]
+    }
+  },
+  "PROJECTS/hub-sonodgtl/STATUS.md": {
+    "sha256": "8884184ccdf779c12c09a52ceabdb3caed30872d81444e0eed12711cee11b2df",
+    "it": {
+      "evento": null,
+      "testo": [
+        "HUB / sonoDGTL è alla 1.4.0 FINAL: pubblicato, con progetti distinti, navigazione e identità approvate. HUB-002 è chiuso.",
+        "Cosa non è dimostrato: copertura completa di Search Console/indicizzazione.",
+        "La baseline è un checkpoint del 15/11/2026."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "HUB / sonoDGTL is at 1.4.0 FINAL: published, with distinct projects, navigation and identity approved. HUB-002 is closed.",
+        "What is not proven: complete Search Console/indexing coverage.",
+        "The baseline is a checkpoint of 15/11/2026."
+      ]
+    }
+  },
+  "PROJECTS/index-html/STATUS.md": {
+    "sha256": "79fc536a9935af4fa4802001ddfe12f5ebf675b06efd0f0f01774b996e6da198",
+    "it": {
+      "evento": "Prossima azione INDEX-002: valutare il mandato CF-001.",
+      "testo": [
+        "INDEX HTML è alla 0.23.0 FINAL, con INDEX Benchmark 0.4.0 FINAL; la release è verificata sul main e le PR #16–#20 sono integrate.",
+        "Cosa è stato dimostrato: 20 generatori originali e 38 FX OpenMosh con provenienza preservata; Global Intel/M5 980/980 ciascuno, Serial 172/172 ciascuno; dataset di 2.308 record PASS con 58 revisioni classificate.",
+        "Cosa non è dimostrato: parità GPU/browser estesa, compatibilità Bridge/FX, CF-001 e doppio FX nello stesso layer restano separati.",
+        "I risultati valgono per due ambienti e default FHD60: la pipeline FPS non è il monitor FPS."
+      ]
+    },
+    "en": {
+      "evento": "Next action INDEX-002: evaluate the CF-001 mandate.",
+      "testo": [
+        "INDEX HTML is at 0.23.0 FINAL, with INDEX Benchmark 0.4.0 FINAL; the release is verified on main and PR #16–#20 are merged.",
+        "What has been proven: 20 original generators and 38 OpenMosh FX with preserved provenance; Global Intel/M5 980/980 each, Serial 172/172 each; dataset of 2,308 records PASS with 58 revisions classified.",
+        "What is not proven: extended GPU/browser parity, Bridge/FX compatibility, CF-001 and double FX in the same layer remain separate.",
+        "The results apply to two environments and the FHD60 default: the FPS pipeline is not the FPS monitor."
+      ]
+    }
+  },
+  "PROJECTS/window-recorder/STATUS.md": {
+    "sha256": "9e9eacf62f715b1011ea34a2c56954e76975d1b6225acb57d1249dc1ee028c91",
+    "it": {
+      "evento": "Prossima azione WR-001: definire il prossimo mandato di winREC.",
+      "testo": [
+        "Non esiste un device autonomo rilasciato: winREC è in ricerca, con build UNVERIFIED.",
+        "Cosa è stato verificato: Gate A PASS_ALS_STATIC_P03; Gate B acquisizione circoscritta PASS.",
+        "Cosa manca o è fallito: il metodo relativo è FAIL e l’ancora assoluta è BLOCKED. G1-TIME-MARKERS-01 è MARKERS_INCONCLUSIVE (WAV 4ch all-zero, RIFF incoerente), con causa non provata."
+      ]
+    },
+    "en": {
+      "evento": "Next action WR-001: define the next winREC mandate.",
+      "testo": [
+        "There is no released standalone device: winREC is in research, with build UNVERIFIED.",
+        "What has been verified: Gate A PASS_ALS_STATIC_P03; Gate B circumscribed acquisition PASS.",
+        "What is missing or failed: the relative method is FAIL and the absolute anchor is BLOCKED. G1-TIME-MARKERS-01 is MARKERS_INCONCLUSIVE (4ch WAV all-zero, inconsistent RIFF), with unproven cause."
+      ]
+    }
+  },
+  "ARCHITECTURE/DES-ROADMAP.md": {
+    "sha256": "fcb1ca9bf9d98cb899a85abe20e8a8090679defe0de0c351d031597e54367d64",
+    "it": {
+      "evento": null,
+      "testo": [
+        "È la roadmap dell'intero ecosistema: per ogni progetto dice a che punto è e qual è la prossima condizione. INDEX è alla 0.23.0 FINAL con il benchmark 0.4.0; Bridge è alla 1.3 Testing sigillata, con B0 da riconciliare prima di B1; DataBrag è alla 0.8.0 candidata pubblica; DiGEST è alla 0.14.0 STAGING/PARTIAL.",
+        "Il DES storico è congelato e con le Actions disabilitate. La release DES è la 0.4.0, la governance 0.4.1 è in vigore e il cutover produttivo è in HOLD.",
+        "Le sezioni successive sono checkpoint storici (Semantic Flow, Studio 03/05, convergenza Garden, prossimo ciclo M4L): contengono decisioni e limiti già registrati, non nuove attività."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "It is the roadmap of the whole ecosystem: for each project it says where it stands and what the next condition is. INDEX is at 0.23.0 FINAL with benchmark 0.4.0; Bridge is at 1.3 Testing sealed, with B0 to reconcile before B1; DataBrag is at 0.8.0 public candidate; DiGEST is at 0.14.0 STAGING/PARTIAL.",
+        "The historical DES is frozen and with Actions disabled. The DES release is 0.4.0, governance 0.4.1 is in force and the production cutover is in HOLD.",
+        "The following sections are historical checkpoints (Semantic Flow, Studio 03/05, Garden convergence, next M4L cycle): they contain decisions and limits already recorded, not new activities."
+      ]
+    }
+  },
+  "PROJECTS/b4-m4l/NEXT-STEPS.md": {
+    "sha256": "4ef00049155fb9a2cd46e4a13cfd91780104a7503740a85823e2332c62c355b6",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Nessuna attività aperta: il prossimo ciclo utile sarà il wordmark e la documentazione dei device, solo su mandato.",
+        "Alla prossima manutenzione andranno verificati i consumatori dei manifest HELP duplicati in bridge/help e index-html-bridge/help: il percorso storico reindirizza a bridge, ma device legacy potrebbero ancora usarli. Nessuna cancellazione preventiva.",
+        "Non è un GO: verificare stato e autorizzazioni prima di agire."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "No open activity: the next useful cycle will be the wordmark and the device documentation, only on mandate.",
+        "At the next maintenance, the consumers of the duplicate HELP manifests in bridge/help and index-html-bridge/help should be checked: the historical path redirects to bridge, but legacy devices might still use them. No preventive deletion.",
+        "It is not a GO: check state and authorizations before acting."
+      ]
+    }
+  },
+  "PROJECTS/b4-m4l/ROADMAP.md": {
+    "sha256": "b872205b400b4e1d5babeee8df5f8af4657aae65d38e6838b8088d7db9796c05",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Direzione: documentazione autonoma dei device, manutenzione editoriale e multilingua, evitando automazione pesante dei manifest senza necessità.",
+        "I diritti dei device si valutano nei rispettivi progetti. Non è un elenco di funzionalità già implementate."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Direction: self-contained device documentation, editorial maintenance and multilingual support, avoiding heavy automation of manifests without need.",
+        "Device rights are assessed in the respective projects. It is not a list of already implemented features."
+      ]
+    }
+  },
+  "PROJECTS/benchmark-performance-tools/NEXT-STEPS.md": {
+    "sha256": "b26a2b0a3a1a455751f406bcbd84163282a38c45ca50d7c916b34d00d762d516",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Prossima azione BENCH-001: progettare il confronto A/B guidato dentro Observer (P2-C2). La direzione UX è approvata, ma mandato e implementazione non sono autorizzati.",
+        "Specifica consolidata: si sceglie il processo una volta, si registra A per 60 s, si modifica a mano, si registra B per 60 s, si confermano le condizioni; si confrontano CPU per-core, RAM mediana/MAD e copertura, solo sessioni VALID. Offline, nessun controllo automatico di Live, con un unico Save che non sovrascrive i raw.",
+        "Preservare Single, P2-C1 e il rollback 0.4.4. Nessuna causalità per device; P3–P5 fuori perimetro."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Next action BENCH-001: design the guided A/B comparison inside Observer (P2-C2). The UX direction is approved, but mandate and implementation are not authorized.",
+        "Consolidated specification: the process is chosen once, A is recorded for 60 s, it is changed by hand, B is recorded for 60 s, the conditions are confirmed; per-core CPU, median/MAD RAM and coverage are compared, VALID sessions only. Offline, no automatic control of Live, with a single Save that does not overwrite the raw data.",
+        "Preserve Single, P2-C1 and the 0.4.4 rollback. No causality per device; P3–P5 out of scope."
+      ]
+    }
+  },
+  "PROJECTS/benchmark-performance-tools/ROADMAP.md": {
+    "sha256": "122ab58b09c089bbd09e7da7593d1fe6c75d972c51021d149d5925104982b35e",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Direzioni future: confronti A/B guidati, GPU e memoria con oracle, porting Windows, packaging e distribuzione, in gate separati.",
+        "Il metodo è comparabile con INDEX e Bridge, senza fusione obbligatoria. Non è un elenco di funzionalità già implementate."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Future directions: guided A/B comparisons, GPU and memory with oracle, Windows porting, packaging and distribution, in separate gates.",
+        "The method is comparable with INDEX and Bridge, without mandatory merging. It is not a list of already implemented features."
+      ]
+    }
+  },
+  "PROJECTS/bridge/NEXT-STEPS.md": {
+    "sha256": "ae21a095675ac1091fd787853fda16ad905ebc9709f4933335431cd29529e5c9",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Prossima azione BRIDGE-009 (B0, ricognizione read-only sulla derivata reale): verificare identità e capacità, fare l'inventario dei 38 FX e l'audit delle eventuali risorse stock nel runtime, nell'AMXD, in Support, bpatcher, Freeze e dipendenze transitive; proporre il primo gate runtime e la sostituzione originale delle sole risorse interessate.",
+        "B1 non è autorizzato. Preservare la 1.3 Testing sigillata; i test INDEX non provano Bridge; il doppio FX nello stesso layer resta in HOLD.",
+        "BRIDGE-003 (diritti e distribuzione) è in pausa: i diritti sono UNKNOWN e la verifica si coordina con B0 nel prossimo ciclo. Non dipende più strategicamente da una risposta di Ableton."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Next action BRIDGE-009 (B0, read-only survey on the real derivative): verify identity and capabilities, do the inventory of the 38 FX and the audit of any stock resources in the runtime, in the AMXD, in Support, bpatcher, Freeze and transitive dependencies; propose the first runtime gate and the original replacement of only the affected resources.",
+        "B1 is not authorized. Preserve the sealed 1.3 Testing; the INDEX tests do not prove Bridge; the double FX in the same layer remains in HOLD.",
+        "BRIDGE-003 (rights and distribution) is paused: the rights are UNKNOWN and the verification is coordinated with B0 in the next cycle. It no longer depends strategically on a response from Ableton."
+      ]
+    }
+  },
+  "PROJECTS/bridge/ROADMAP.md": {
+    "sha256": "f8a2b59d49a9a2931b9157c6360dfdfaa02d27acc85779695519e8845257b0b6",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Contratto funzionale di Bridge: host autonomo con cinque layer di generatori/FX intercalabili, un solo compositore WebGL2, un'autorità di frame; multi-pass e history per istanza. È un indirizzo approvato, non una proprietà già dimostrata nella 1.3.",
+        "Definisce i comportamenti richiesti per PLAY/STOP, seek/loop, cold recall, RESET HISTORY, CLEAR/EMPTY, errori shader/GPU e resize; Max/Live mantiene controllo, automazione, MIDI, Remote/Mod e stato.",
+        "I gate tecnici sono distinti: pacchetto/ABI, frame ownership e lifecycle, mapping/UI, performance, runtime/portabilità/diritti/HELP prima della distribuzione.",
+        "BRIDGE-009 recepisce le evoluzioni di INDEX (38 FX OpenMosh, adapter v2, history) dopo il consolidamento; due FX in layer seriali è diverso da due FX nello stesso layer, che resta HOLD."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Functional contract of Bridge: standalone host with five layers of interleavable generators/FX, a single WebGL2 compositor, one frame authority; multi-pass and history per instance. It is an approved address, not a property already proven in 1.3.",
+        "It defines the required behaviors for PLAY/STOP, seek/loop, cold recall, RESET HISTORY, CLEAR/EMPTY, shader/GPU errors and resize; Max/Live keeps control, automation, MIDI, Remote/Mod and state.",
+        "The technical gates are distinct: package/ABI, frame ownership and lifecycle, mapping/UI, performance, runtime/portability/rights/HELP before distribution.",
+        "BRIDGE-009 takes in the INDEX evolutions (38 OpenMosh FX, adapter v2, history) after consolidation; two FX in serial layers is different from two FX in the same layer, which remains HOLD."
+      ]
+    }
+  },
+  "PROJECTS/consequence-of-time/NEXT-STEPS.md": {
+    "sha256": "ae9011e6a5cb759f7aa5579f4778e318c23df2b040fa634cb1d8d27cf83518f0",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Prossima azione COT-003, al prossimo ciclo autorizzato: audit R0 read-only della REV14 (risorse effettive, anche transitive/embedded; hash, provenienza, diritti, funzioni) e definizione della specifica del mapper originale.",
+        "Da preservare: Remote/Mod, mapping, unmap, automazioni, UI e recall; verificare Remote Unmap dopo il recall.",
+        "Nessuna attesa obbligatoria di Ableton, nessuna implementazione R1/R2 e nessuna distribuzione autorizzata. Baseline e rollback restano intatti."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Next action COT-003, at the next authorized cycle: read-only R0 audit of REV14 (actual resources, including transitive/embedded; hash, provenance, rights, functions) and definition of the specification of the original mapper.",
+        "To preserve: Remote/Mod, mapping, unmap, automations, UI and recall; verify Remote Unmap after recall.",
+        "No mandatory wait for Ableton, no R1/R2 implementation and no authorized distribution. Baseline and rollback remain intact."
+      ]
+    }
+  },
+  "PROJECTS/consequence-of-time/ROADMAP.md": {
+    "sha256": "94fcafa5017292fb5da9452579ae24e9ddad2531458989a4960ad12a6744c998",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Percorso originale approvato il 01/12: R0 audit read-only, R1 specifica e prototipo del mapping/persistenza, R2 implementazione progressiva in una derivata isolata, R3 QA nativo M5/Intel e qualificazione del pacchetto.",
+        "R0 riconcilia le sette famiglie storiche del Dependency Registry senza presumere che siano nella REV14. Preservare comportamento approvato, sidechain, mix, scope, stereo, UI/HELP, automazione e recall; rollback 0.1.6.9 e baseline REV14 immutati.",
+        "La distribuzione solo dopo Runtime, Portability, Redistribution e GO; ogni gate richiede un GO distinto."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Original path approved on 01/12: R0 read-only audit, R1 specification and prototype of mapping/persistence, R2 progressive implementation in an isolated derivative, R3 native M5/Intel QA and package qualification.",
+        "R0 reconciles the seven historical families of the Dependency Registry without assuming they are in REV14. Preserve approved behavior, sidechain, mix, scope, stereo, UI/HELP, automation and recall; rollback 0.1.6.9 and REV14 baseline unchanged.",
+        "Distribution only after Runtime, Portability, Redistribution and GO; each gate requires a distinct GO."
+      ]
+    }
+  },
+  "PROJECTS/databrag/NEXT-STEPS.md": {
+    "sha256": "4e0e1974387425754d51c90cc2ba14ebe193678b7b6ecfca9d1872644f211112",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Prossima azione DATABRAG-001: definire il contratto Shadow B06-C0 e l'aggiornamento incrementale. B06-B è chiuso sulle quattro sorgenti storiche.",
+        "C0: riusare AG-04 accettato, definire il minimo adapter privato specifico del DES fuori dal motore, con identità native, provenienza e coverage; evitare di ripetere il confronto già accettato. Preparare scope post-B06 e prove di completezza per nuovi eventi, PR esterne e nuovo DES.",
+        "L'acquisizione reale richiede GO e budget dedicati. Verifica anonima della distribuzione ancora aperta; Shadow esecutiva, promozione, import reale e cutover sono HOLD. Nessun token o dato runtime in Git."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Next action DATABRAG-001: define the Shadow B06-C0 contract and the incremental update. B06-B is closed on the four historical sources.",
+        "C0: reuse accepted AG-04, define the minimum private adapter specific to the DES outside the engine, with native identities, provenance and coverage; avoid repeating the comparison already accepted. Prepare post-B06 scope and completeness proofs for new events, external PRs and new DES.",
+        "Real acquisition requires GO and dedicated budget. Anonymous verification of the distribution still open; executive Shadow, promotion, real import and cutover are HOLD. No token or runtime data in Git."
+      ]
+    }
+  },
+  "PROJECTS/databrag/ROADMAP.md": {
+    "sha256": "78ea6fb0e846628ae8591a3b0b450e1efec7671bad5a83e787e3992169a96489",
+    "it": {
+      "evento": null,
+      "testo": [
+        "B06-B è chiuso e accettato nel confronto delle quattro sorgenti storiche. C0 riguarda il contratto Shadow e la continuità sul riferimento privato AG-04, con adapter esterno al motore e piano di acquisizione successiva; il DESp non si riapre in modo ordinario.",
+        "Chronicle/Consumer 0.2 restano neutrali rispetto alla sorgente; attribuzione, collaborazioni e metriche locali restano responsabilità del DES. Shadow, LIVE assistito e automazione sono separati. Sorgenti modulari e futuro observer M4L dopo Bridge."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "B06-B is closed and accepted in the comparison of the four historical sources. C0 concerns the Shadow contract and continuity on the private reference AG-04, with an adapter external to the engine and a plan for subsequent acquisition; DESp is not reopened in an ordinary way.",
+        "Chronicle/Consumer 0.2 remain neutral with respect to the source; attribution, collaborations and local metrics remain the responsibility of the DES. Shadow, assisted LIVE and automation are separate. Modular sources and future M4L observer after Bridge."
+      ]
+    }
+  },
+  "PROJECTS/digest/NEXT-STEPS.md": {
+    "sha256": "74f9c41fbcf23592008ee18d97bb03298294f955d44e583f3d82af616d3fc5f5",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Prossima azione DIGEST-001: completare l'accettazione nativa e browser di G1/G2a senza riaprire D/E/F, e raccordare con il DES il contratto External Dataset Inspector (validator specifici, provenienza, coverage, otto contatori, mapping botanico stabile, fase, osservazioni, cicli, segnale collaborativo con falso verificato distinto da ignoto, autorizzazione exact projection).",
+        "Recuperare la memoria botanica confermata e preservare nuclei e mapping storico; non modificare Studio37 e non far passare dati reali per sintetici.",
+        "Nessun import reale o pubblicazione da questo diario; accettazione visiva e rollback separati. WildFlowers Legacy non blocca il primo Shadow."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Next action DIGEST-001: complete the native and browser acceptance of G1/G2a without reopening D/E/F, and connect with the DES the External Dataset Inspector contract (specific validators, provenance, coverage, eight counters, stable botanical mapping, phase, observations, cycles, collaborative signal with verified false distinguished from unknown, exact projection authorization).",
+        "Recover the confirmed botanical memory and preserve nuclei and historical mapping; do not modify Studio37 and do not pass real data off as synthetic.",
+        "No real import or publication from this diary; visual acceptance and rollback separate. WildFlowers Legacy does not block the first Shadow."
+      ]
+    }
+  },
+  "PROJECTS/digest/ROADMAP.md": {
+    "sha256": "f7965b4995131a33ed4d63462eed24ea755c93a8be29b78d94ac163824a938ef",
+    "it": {
+      "evento": null,
+      "testo": [
+        "F0–F4 sono chiuse nel perimetro applicativo locale. G Inspector: validazione per formato, import reale solo dopo accettazione separata; dati approvati preservati senza rerender, memoria artistica distinta dai contatori, missing distinto da zero.",
+        "DataBrag è una sorgente opzionale; Chronicle 0.2 è qualificato solo con fixture stateless. Dati reali, Chronicle stateful, fork ricorsivi, editing o migrazione preset, writer LIVE, oracle XML/raster storico e cutover Garden restano separati. INDEX è PUBLIC ma non LIVE.",
+        "Convergenza DES: contratto reale distinto da Chronicle (mapping stabile, osservazioni, cicli, stato, provenienza, coverage, segnale collaborativo booleano). Otto nuclei originali e conteggio progetti corrente non sono intercambiabili: Shadow privato prima del LIVE assistito, automazione e pubblicazione separate."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "F0–F4 are closed in the local application perimeter. G Inspector: validation by format, real import only after separate acceptance; approved data preserved without rerender, artistic memory distinct from the counters, missing distinct from zero.",
+        "DataBrag is an optional source; Chronicle 0.2 is qualified only with stateless fixtures. Real data, stateful Chronicle, recursive forks, preset editing or migration, LIVE writer, historical XML/raster oracle and Garden cutover remain separate. INDEX is PUBLIC but not LIVE.",
+        "DES convergence: real contract distinct from Chronicle (stable mapping, observations, cycles, state, provenance, coverage, boolean collaborative signal). Eight original nuclei and the current project count are not interchangeable: private Shadow before assisted LIVE, automation and publication separate."
+      ]
+    }
+  },
+  "PROJECTS/email-signatures/NEXT-STEPS.md": {
+    "sha256": "86dcdcd7ad3e4f4e122e1e0d0b7e698c8b49ad7d72e8ddb45e7271c1893fb3db",
+    "it": {
+      "evento": null,
+      "testo": [
+        "EMAIL-001 è conclusa e non c'è nessuna attività nuova senza mandato.",
+        "Verificare stato e autorizzazioni prima di agire: non è un GO."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "EMAIL-001 is concluded and there is no new activity without mandate.",
+        "Check state and authorizations before acting: it is not a GO."
+      ]
+    }
+  },
+  "PROJECTS/email-signatures/ROADMAP.md": {
+    "sha256": "175b545d26decd0bf72492a12d37226df2683a828402d825146a62f59f254131",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Eventuali modifiche solo su richiesta, con test per client e asset approvati.",
+        "Nessuna nuova attività sul wordmark. Non è un elenco di funzionalità implementate."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Any changes only on request, with per-client tests and approved assets.",
+        "No new activity on the wordmark. It is not a list of implemented features."
+      ]
+    }
+  },
+  "PROJECTS/hub-sonodgtl/NEXT-STEPS.md": {
+    "sha256": "5cf8dfb76f711a705a65e12c461311cf082d3e89cf5445e9a46de29379c09843",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Nessuna attività SEO generica aperta; eventuali manutenzioni solo su mandato.",
+        "Se utile al prossimo intervento, valutare i collegamenti al nuovo ecosistema pubblico DES, DataBrag e DiGEST. È un differito, non una nuova attività censita."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "No generic SEO activity open; any maintenance only on mandate.",
+        "If useful for the next intervention, consider the links to the new public DES ecosystem, DataBrag and DiGEST. It is deferred, not a new surveyed activity."
+      ]
+    }
+  },
+  "PROJECTS/hub-sonodgtl/ROADMAP.md": {
+    "sha256": "d86dfd1ad370ab3445238ac4e96fb00ce906bf2773563ee9985d5ecdf2288bed",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Manutenzione web e contenuti approvati.",
+        "Misurare eventuali nuove esigenze, senza duplicare inventari. Non è un elenco di funzionalità implementate."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Web maintenance and approved content.",
+        "Measure any new needs, without duplicating inventories. It is not a list of implemented features."
+      ]
+    }
+  },
+  "PROJECTS/index-html/NEXT-STEPS.md": {
+    "sha256": "ea33e2d9da0fff26a1a44f2f884870196f30ba1ce4f1403452d5f28d81a136e7",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Prossima azione INDEX-002: valutare il mandato CF-001, che resta il solo ID aperto con identità invariata. Owner: MATTE → CODEX, stato TO_PREPARE.",
+        "Il ciclo 0.23.0 / Benchmark 0.4.0 è concluso: preservare baseline e provenienza OpenMosh, nessun nuovo benchmark senza regressione concreta o cambiamento del motore.",
+        "Handoff Bridge consegnato: porting e certificazione host sono separati. Due FX nello stesso layer restano HOLD."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Next action INDEX-002: evaluate the CF-001 mandate, which remains the only open ID with unchanged identity. Owner: MATTE → CODEX, state TO_PREPARE.",
+        "The 0.23.0 / Benchmark 0.4.0 cycle is concluded: preserve baseline and OpenMosh provenance, no new benchmark without concrete regression or engine change.",
+        "Bridge handoff delivered: porting and host certification are separate. Two FX in the same layer remain HOLD."
+      ]
+    }
+  },
+  "PROJECTS/index-html/ROADMAP.md": {
+    "sha256": "d719c9023e9ff946cd83a90733edacba51f0f932fcb1c6a8ef98f9efca2cb54d",
+    "it": {
+      "evento": null,
+      "testo": [
+        "INDEX 0.23.0 e Benchmark 0.4.0 sono FINAL. È uno strumento statico che gira nel browser (Single, Paired FX, Standard, Global, Serial); l'A/B sperimentale solo su copie locali fidate, non è una sandbox di sicurezza. Export volontari e import del maintainer, nessuna raccolta comunitaria automatica.",
+        "Global/Serial Intel e M5 accettati; le classi sono legate a revisioni e coorti. Ottimizzazioni successive: Lava Lamp, Cassini Flow, Topographic Mask, Syn Division, Topographic ed Electrostatic Field; FX Relief, Blur e Fiber Displace.",
+        "Il porting Bridge è dopo il consolidamento con gate host indipendenti; il seriale su layer consecutivi non certifica due FX nello stesso layer, che resta HOLD."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "INDEX 0.23.0 and Benchmark 0.4.0 are FINAL. It is a static tool running in the browser (Single, Paired FX, Standard, Global, Serial); the experimental A/B only on trusted local copies, it is not a security sandbox. Voluntary exports and maintainer import, no automatic community collection.",
+        "Global/Serial Intel and M5 accepted; the classes are tied to revisions and cohorts. Subsequent optimizations: Lava Lamp, Cassini Flow, Topographic Mask, Syn Division, Topographic and Electrostatic Field; FX Relief, Blur and Fiber Displace.",
+        "Bridge porting is after consolidation with independent host gates; serial on consecutive layers does not certify two FX in the same layer, which remains HOLD."
+      ]
+    }
+  },
+  "PROJECTS/window-recorder/NEXT-STEPS.md": {
+    "sha256": "d0f9d247939ee35ea4d74bb497e77dc3cc1818cf96e808df23a4249ab3c4874d",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Prossima azione WR-001: definire il prossimo mandato di winREC (owner MATTE, TO_PREPARE, LOW).",
+        "Micro-gate proposto: catena count → record → buffer → writewave, con un segnale noto e il buffer verificato prima dell'export. Non ripetere i test sui marker senza prima qualificare il recorder.",
+        "Gate di cattura controllata: trasporto STOP, segnale float noto non-zero, osservare ARM/sync e almeno due campioni diretti nel buffer prima del writewave; export unico solo dopo un buffer positivo, confrontando RIFF e payload. Serve un GO specifico."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Next action WR-001: define the next winREC mandate (owner MATTE, TO_PREPARE, LOW).",
+        "Proposed micro-gate: count → record → buffer → writewave chain, with a known signal and the buffer verified before export. Do not repeat the marker tests without first qualifying the recorder.",
+        "Controlled capture gate: STOP transport, known non-zero float signal, observe ARM/sync and at least two direct samples in the buffer before writewave; single export only after a positive buffer, comparing RIFF and payload. A specific GO is required."
+      ]
+    }
+  },
+  "PROJECTS/window-recorder/ROADMAP.md": {
+    "sha256": "e7c766dcf9f42330d31dd5ee426f378389aef9ebec8d2cbe0da9c7d0e26229fa",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Obiettivo: recorder offline indipendente (eventuale interfaccia Bridge opzionale), START/END manuali in battute, target 4K60 primario e 1080p30 secondario, senza sequenze PNG persistenti. Audio/encoder e portabilità da verificare.",
+        "Requisiti approvati D-01–D-14 (26/10): esportare la performance ideale scritta in Arrangement, non la preview; START/END manuali sufficienti per l'MVP; stato iniziale ripetibile e passo canonico distinto dagli FPS; coprire tutti i controlli influenti; primo export circoscritto poi complessità progressiva; taglio al confine musicale con regola CFR approvata.",
+        "Distinguere i diversi domini temporali (posizione musicale, campione, istante degli eventi, passo simulativo, griglia dei frame). La prossima prova resta la cattura controllata: il WAV all-zero precedente non autorizza nuovi test sui marker. Nessun rendering offline o encoder è qualificato."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Goal: independent offline recorder (optional Bridge interface), manual START/END in bars, target 4K60 primary and 1080p30 secondary, without persistent PNG sequences. Audio/encoder and portability to be verified.",
+        "Approved requirements D-01–D-14 (26/10): export the ideal performance written in Arrangement, not the preview; manual START/END sufficient for the MVP; repeatable initial state and canonical step distinct from FPS; cover all influential controls; first circumscribed export then progressive complexity; cut at the musical boundary with approved CFR rule.",
+        "Distinguish the different time domains (musical position, sample, event instant, simulation step, frame grid). The next test remains controlled capture: the previous all-zero WAV does not authorize new marker tests. No offline rendering or encoder is qualified."
+      ]
+    }
+  },
+  "PROJECTS/b4-m4l/CHANGELOG.md": {
+    "sha256": "7b43a5b5037538d317087f9e8735bd8a2c06ff231f770e220685e0b29336c5da",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Cronologia del progetto, dalla 0.13.1 alla 0.13.3 FINAL (23/10/2026) fino agli allineamenti documentali di novembre.",
+        "Ultimi eventi: PR #8 di allineamento dopo la navigazione Bridge/COT; HELP COT H4 accettata secondo l'owner, senza promuovere il device 0.1.7. La QA web DES-F è acquisita e le osservazioni residue sono state accettate senza riaprire la FINAL 0.13.3.",
+        "Non è una nuova release né un conteggio di eventi acquisiti."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Project history, from 0.13.1 to 0.13.3 FINAL (23/10/2026) up to the documentary alignments of November.",
+        "Latest events: PR #8 of alignment after the Bridge/COT navigation; HELP COT H4 accepted according to the owner, without promoting device 0.1.7. The DES-F web QA is acquired and the remaining observations were accepted without reopening the FINAL 0.13.3.",
+        "It is not a new release nor a count of acquired events."
+      ]
+    }
+  },
+  "PROJECTS/benchmark-performance-tools/CHANGELOG.md": {
+    "sha256": "2c96fca38e9f6b884c4c0c637ab42384938ada801170596c102f0d2bd53ed36d",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Cronologia dalla 0.1.0 LAB alla 0.4.4 candidata (22/11/2026).",
+        "Ultimo evento: direzione UX del confronto A/B guidato in Observer approvata, implementazione non autorizzata. La 0.4.4 riporta 24 sessioni reali (20 VALID, 4 PARTIAL volontarie) con schema JSON/CSV verificato; P2-C1 ha prodotto due coppie COT da 60 s con condizioni confermate dall'operatore, risultati descrittivi e non causalità per device.",
+        "Non è una release né un conteggio di eventi acquisiti."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "History from 0.1.0 LAB to 0.4.4 candidate (22/11/2026).",
+        "Latest event: UX direction of the guided A/B comparison in Observer approved, implementation not authorized. 0.4.4 reports 24 real sessions (20 VALID, 4 voluntary PARTIAL) with verified JSON/CSV schema; P2-C1 produced two COT pairs of 60 s with conditions confirmed by the operator, descriptive results and not causality per device.",
+        "It is not a release nor a count of acquired events."
+      ]
+    }
+  },
+  "PROJECTS/bridge/CHANGELOG.md": {
+    "sha256": "f4aa55882557f668ce998e9081264bd40bfc2583bd0527a40d88adb4c255bffa",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Cronologia dalla baseline di ottobre al 01/12/2026. La 1.3 Testing è sigillata: 5 UI, Support adiacente, Intel funzionale accettato, mentre User Library e hash indipendente non sono dimostrati.",
+        "Ultimi eventi: indipendenza implementativa approvata (audit stock nel futuro B0, BRIDGE-003 aperta, nessuna modifica alla 1.3 né autorizzazione B1); handoff INDEX 0.23.0 / Benchmark 0.4.0 FINAL con ricognizione B0 read-only e verifica locale della derivata ancora da completare.",
+        "I dettagli tecnici consolidati non sono nuovi eventi: BRIDGE-006/007/008 accettati nei rispettivi perimetri, API v2 `fragment-webgl2` non supportata dal host, diritti di redistribuzione UNKNOWN."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "History from the October baseline to 01/12/2026. 1.3 Testing is sealed: 5 UI, adjacent Support, functional Intel accepted, while User Library and independent hash are not proven.",
+        "Latest events: implementative independence approved (stock audit in the future B0, BRIDGE-003 open, no change to 1.3 nor B1 authorization); INDEX 0.23.0 / Benchmark 0.4.0 FINAL handoff with read-only B0 survey and local verification of the derivative still to be completed.",
+        "The consolidated technical details are not new events: BRIDGE-006/007/008 accepted in their respective perimeters, API v2 `fragment-webgl2` not supported by the host, redistribution rights UNKNOWN."
+      ]
+    }
+  },
+  "PROJECTS/consequence-of-time/CHANGELOG.md": {
+    "sha256": "5c9d48a742e6b787b697fcd45f82ae9f13d04bc0a83567cb2514bdafbffa4550",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Cronologia dalla B06 di ottobre al 01/12/2026. La REV14 0.1.7 ha HELP H4 PASS e smoke Intel 4/4, entrambi riferiti dall'owner.",
+        "Ultimo evento: indipendenza implementativa approvata, mapper originale come percorso principale, COT-003 aperta e audit R0 da preparare. Baseline REV14 e rollback preservati.",
+        "Nessuna nuova build, prova runtime o autorizzazione di distribuzione; i diritti stock restano aperti."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "History from the October B06 to 01/12/2026. REV14 0.1.7 has HELP H4 PASS and Intel smoke 4/4, both reported by the owner.",
+        "Latest event: implementative independence approved, original mapper as main path, COT-003 open and R0 audit to be prepared. REV14 baseline and rollback preserved.",
+        "No new build, runtime test or distribution authorization; stock rights remain open."
+      ]
+    }
+  },
+  "PROJECTS/databrag/CHANGELOG.md": {
+    "sha256": "d307dd06c2ecad1f7d3de2f81a50305b75fbdc838fe769f1ce171db4183525f5",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Cronologia dal Data Acquisition Lab di novembre al 01/12/2026.",
+        "Ultimi eventi: B06-B accettato nel confronto delle quattro sorgenti storiche, con la 0.8.0 CANDIDATE invariata; C0 contratto Shadow da concordare con il DES, senza ripetere AG-04 né promuovere i dati. Pubblicata la prima pre-release sorgente 0.8.0, tag verificato, con fase CANDIDATE invariata e nessun cutover.",
+        "Prima: PR #13 con 237 regressioni su quattro runtime, B06 accettato 62/62 Linux e M5, B02 bloccato per QUOTA_DRIFT."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "History from the Data Acquisition Lab of November to 01/12/2026.",
+        "Latest events: B06-B accepted in the comparison of the four historical sources, with 0.8.0 CANDIDATE unchanged; C0 Shadow contract to be agreed with the DES, without repeating AG-04 nor promoting the data. The first source pre-release 0.8.0 was published, tag verified, with CANDIDATE phase unchanged and no cutover.",
+        "Before: PR #13 with 237 regressions on four runtimes, B06 accepted 62/62 Linux and M5, B02 blocked for QUOTA_DRIFT."
+      ]
+    }
+  },
+  "PROJECTS/digest/CHANGELOG.md": {
+    "sha256": "db9c412ada12766e5598bda579a749db92db434669820357189e8c00a5c99421",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Cronologia delle versioni applicative dalla 0.6.0 alla 0.14.0 (01/12/2026), con le PR #7–#15.",
+        "Ultimi eventi: PR #15 integrata, 0.14.0 applicativa locale con F0–F4 accettate; Inspector G in sviluppo offline, verifica nativa/browser e ingresso reale DES separati. Pre-release sorgente 0.13.0 pubblicata con tag verificato; fase STAGING/PARTIAL invariata. Direzione artistica: recuperare WildFlowers come renderer sperimentale separato, senza cambiare la baseline pubblicata.",
+        "Nessuna release FINAL o LIVE e nessuna integrazione di dati reali."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "History of the application versions from 0.6.0 to 0.14.0 (01/12/2026), with PR #7–#15.",
+        "Latest events: PR #15 merged, 0.14.0 local application with F0–F4 accepted; Inspector G in offline development, native/browser verification and real DES entry separate. Source pre-release 0.13.0 published with verified tag; STAGING/PARTIAL phase unchanged. Artistic direction: recover WildFlowers as a separate experimental renderer, without changing the published baseline.",
+        "No FINAL or LIVE release and no integration of real data."
+      ]
+    }
+  },
+  "PROJECTS/email-signatures/CHANGELOG.md": {
+    "sha256": "336b57f1af7cb7d0b92a7e324f62662c50504732fa01172bd0bf62291403e782",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Cronologia breve: GitHub Release 0.1.2 pubblicata il 13/11/2026 e perimetro delle tre firme ufficiali chiuso per accettazione owner il 15/11.",
+        "Nessuna certificazione dei client di posta non testati."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Brief history: GitHub Release 0.1.2 published on 13/11/2026 and perimeter of the three official signatures closed for owner acceptance on 15/11.",
+        "No certification of untested mail clients."
+      ]
+    }
+  },
+  "PROJECTS/hub-sonodgtl/CHANGELOG.md": {
+    "sha256": "8f9598393ad7f4fb1fac8beee362949dd1a1d422fbb0fcebceaa98e79c6049ce",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Cronologia dalla preparazione della baseline (20/10) alla 1.4.0 FINAL pubblicata (22/10/2026), con accettazione visiva, navigazione EN/IT e asset documentati.",
+        "Ultimo evento (15/11): HUB-002 chiuso, DES-F acquisita. L'indicizzazione completa non è attestata; il NO_LCP storico non è bloccante."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "History from the baseline preparation (20/10) to the published 1.4.0 FINAL (22/10/2026), with visual acceptance, EN/IT navigation and documented assets.",
+        "Latest event (15/11): HUB-002 closed, DES-F acquired. Complete indexing is not attested; the historical NO_LCP is not blocking."
+      ]
+    }
+  },
+  "PROJECTS/index-html/CHANGELOG.md": {
+    "sha256": "93ae11f347a963d9b76fdc8f3a49e211e87256f11f5aeaa6c95b305463f26b53",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Cronologia dalla baseline storica di ottobre alla Release 0.23.0 FINAL con Benchmark 0.4.0 FINAL (01/12/2026), PR #16–#20 integrate, 58 tool e 2.308 record accettati.",
+        "Ultimi eventi: audit delle PR #16–#19 (catena dipendente, relay legacy assente dal main) e decisione owner di integrare le componenti mature prima di chiudere la review UI, senza ripristinare relay o duplicare contributi. Benchmark 0.4.0 candidata con Global e Serial Intel/M5 completati, UI in review e merge in HOLD; raccolta comunitaria automatizzata cancellata.",
+        "I risultati restano legati a due ambienti e al default FHD60."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "History from the historical October baseline to Release 0.23.0 FINAL with Benchmark 0.4.0 FINAL (01/12/2026), PR #16–#20 merged, 58 tools and 2,308 records accepted.",
+        "Latest events: audit of PR #16–#19 (dependent chain, legacy relay absent from main) and owner decision to merge the mature components before closing the UI review, without restoring relay or duplicating contributions. Benchmark 0.4.0 candidate with Global and Serial Intel/M5 completed, UI in review and merge in HOLD; automated community collection deleted.",
+        "The results remain tied to two environments and the FHD60 default."
+      ]
+    }
+  },
+  "PROJECTS/window-recorder/CHANGELOG.md": {
+    "sha256": "1ed8fa48e0efff18827f4678541cd59fd8b18ad5b01b083c517e565157e5338d",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Cronologia dei gate di ricerca da ottobre al 24/11/2026.",
+        "Ultimo evento: G1-TIME-MARKERS-01 MARKERS_INCONCLUSIVE - il WAV a 4 canali è tutto zero e il RIFF è incoerente, quindi non prova il timing. Prossimo gate: cattura nota → buffer → WAV in STOP.",
+        "Prima: Gate A ALS statico PASS, Gate B acquisizione completa ma metodo relativo FAIL ai bordi di fase e assoluto BLOCKED, read-audit con READ_RESPONSE_PARTIAL. Un fallimento non annulla le prove di I/O sintetico o ALS già concluse nei loro scope."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "History of the research gates from October to 24/11/2026.",
+        "Latest event: G1-TIME-MARKERS-01 MARKERS_INCONCLUSIVE - the 4-channel WAV is all zero and the RIFF is inconsistent, so it does not prove timing. Next gate: known capture → buffer → WAV in STOP.",
+        "Before: Gate A static ALS PASS, Gate B complete acquisition but relative method FAIL at phase edges and absolute BLOCKED, read-audit with READ_RESPONSE_PARTIAL. A failure does not cancel the synthetic I/O or ALS proofs already concluded in their scopes."
+      ]
+    }
+  },
+  "RESEARCH/CREATIVE-DATA.md": {
+    "sha256": "325e8feb7913e7372c470c060516436e05c601b3b452e32a1ac2dc8fbbd31d2e",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Direzioni per osservare processi creativi, sensori e installazioni, non solo GitHub: separare eventi discreti, misure e stream, con unità, timestamp, missing/zero, coverage, volume e retention.",
+        "Creative Chronicle è un futuro observer Max for Live indipendente, volontario e read-only, da valutare solo dopo il consolidamento INDEX e gli aggiornamenti Bridge. DiGEST × INDEX (mappare più matrici verso generatori e FX) si studia dopo DiGEST pubblico e LIVE: è integrazione opzionale, non dipendenza del motore.",
+        "Per le installazioni: dati aggregati, elaborazione locale e minimizzazione; nessuna identificazione o tracciatura, privacy e obblighi verificati prima di acquisire persone reali.",
+        "Nessun prototipo, prodotto o nuova attività censita è autorizzato da questo studio."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Directions for observing creative processes, sensors and installations, not only GitHub: separate discrete events, measurements and streams, with units, timestamps, missing/zero, coverage, volume and retention.",
+        "Creative Chronicle is a future independent, voluntary and read-only Max for Live observer, to be evaluated only after INDEX consolidation and Bridge updates. DiGEST × INDEX (mapping multiple matrices to generators and FX) is studied after DiGEST is public and LIVE: it is optional integration, not an engine dependency.",
+        "For installations: aggregated data, local processing and minimization; no identification or tracking, privacy and obligations verified before acquiring real people.",
+        "No prototype, product or new surveyed activity is authorized by this study."
+      ]
+    }
+  },
+  "RESEARCH/RESOURCE-EFFICIENCY.md": {
+    "sha256": "8700377df66bffbc224e3c69212ffd92540c0defba3f2d03758ebccce36150b4",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Misura i secondi dei runner, non il billing: per esempio la CI del #119 è 699 s su 15 job, di cui 586 s in quattro validazioni grafiche. Il numero di file non misura i minuti.",
+        "Studi R0–R2.3 con risultati nei perimetri riportati: R0 chiuso; R1a solo candidata tecnica, nessun risparmio osservato; R1b 47/47 scenari, nessuna selezione produttiva autorizzata; R2 mostra che le transizioni intermedie contano; R2.1/R2.2/R2.3 verifiche parziali nei loro perimetri; R1b2 44/44 sull'integrità, che non è autenticità. R3 è DEFERRED.",
+        "Regola: non introdurre orchestratori, cache, TTL o riduzioni dei gate solo per risparmiare runner. R10 è SUPERSEDED dopo il recovery del 01/12 e resta come evidenza; R1a è DEFERRED.",
+        "La proposta 'Evidence Portability' (identità per contenuto, baseline ricostruibile, originali separati dalle copie condivisibili) è da valutare, non è policy attiva."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Measures the seconds of the runners, not the billing: for example the CI of #119 is 699 s over 15 jobs, of which 586 s in four graphical validations. The number of files does not measure the minutes.",
+        "Studies R0–R2.3 with results in the reported perimeters: R0 closed; R1a only technical candidate, no savings observed; R1b 47/47 scenarios, no authorized production selection; R2 shows that the intermediate transitions matter; R2.1/R2.2/R2.3 partial verifications in their perimeters; R1b2 44/44 on integrity, which is not authenticity. R3 is DEFERRED.",
+        "Rule: do not introduce orchestrators, cache, TTL or reductions of the gates only to save runners. R10 is SUPERSEDED after the recovery of 01/12 and remains as evidence; R1a is DEFERRED.",
+        "The 'Evidence Portability' proposal (identity by content, reconstructible baseline, originals separate from shareable copies) is to be evaluated, it is not active policy."
+      ]
+    }
+  },
+  "RESEARCH/QUALITY-AND-DISTRIBUTION.md": {
+    "sha256": "485ba2e20631cceb1fa637334e38e82f34e0f83e3cc196d3949d05dacc745cd0",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Verifica per artefatto, non solo per sorgente: nella distribuzione GitHub separare release, tag, artifact, download, licenze, integrità, packaging, compatibilità e diritti. Le decisioni di pubblicazione restano dell'owner.",
+        "Percorso minimo di distribuzione: repo pubblica + CLI/libreria documentata (A), reusable Action come adapter sottile (B), App solo se servono installazioni o permessi granulari (C). La preferenza A+B è una candidata, non un'implementazione; i gate vanno da G0 (baseline) a G6 (pubblicazione con GO distinto).",
+        "Integrity Auditor: un solo pilot manuale read-only, con finding prioritari e output Markdown+JSON; non eseguito, da riprendere su G0 con permessi e budget verificati. Copilot Lab storico: 276 invocazioni registrate, nessuna certificazione Git; evitare audit monolitici.",
+        "Il metodo comune per i diritti è in SYSTEM/RIGHTS.md: documentazione CC BY-NC-SA 4.0, script infrastrutturali MIT è la direzione, non una concessione già in vigore."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Verification per artifact, not only per source: in the GitHub distribution separate release, tag, artifact, download, licenses, integrity, packaging, compatibility and rights. Publication decisions remain with the owner.",
+        "Minimum distribution path: public repo + documented CLI/library (A), reusable Action as a thin adapter (B), App only if installations or granular permissions are needed (C). The A+B preference is a candidate, not an implementation; the gates go from G0 (baseline) to G6 (publication with distinct GO).",
+        "Integrity Auditor: a single manual read-only pilot, with prioritized findings and Markdown+JSON output; not run, to be resumed on G0 with verified permissions and budget. Historical Copilot Lab: 276 invocations recorded, no Git certification; avoid monolithic audits.",
+        "The common method for rights is in SYSTEM/RIGHTS.md: CC BY-NC-SA 4.0 documentation, MIT infrastructure scripts is the direction, not a concession already in force."
+      ]
+    }
+  },
+  "RESEARCH/GENERATIVE-SYSTEMS.md": {
+    "sha256": "4544a20df399a47d6c10ad96bf116441d87e108ec052708ea2a2312a8832983a",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Ricerca su DiGEST come motore generativo autonomo: mapping esplicito, renderer stateless Signal Bars e stateful Studio37, LIVE distinto dal Playground, conferma legata alla revisione, persistenza e recovery. Null non è zero.",
+        "I paragrafi iniziali descrivono checkpoint storici (0.6.0 STAGING, 0.13.0 PUBLIC/STAGING/PARTIAL, 0.14.0 con F0–F4): per lo stato corrente fa fede la scheda del progetto DiGEST.",
+        "Ordine previsto: Genesis → D3c2 → D4 → E1a/b → E2a → E2b, con gate distinti. Il cutover richiede replay e memoria botanica, proiezioni autorizzate, confronto parallelo, last-good e rollback; nessuna promozione o sostituzione implicita.",
+        "DiGEST resta autonomo da DataBrag e INDEX."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Research on DiGEST as an autonomous generative engine: explicit mapping, stateless Signal Bars renderer and stateful Studio37, LIVE distinct from Playground, confirmation tied to the revision, persistence and recovery. Null is not zero.",
+        "The initial paragraphs describe historical checkpoints (0.6.0 STAGING, 0.13.0 PUBLIC/STAGING/PARTIAL, 0.14.0 with F0–F4): the DiGEST project sheet is authoritative for the current state.",
+        "Planned order: Genesis → D3c2 → D4 → E1a/b → E2a → E2b, with distinct gates. Cutover requires replay and botanical memory, authorized projections, parallel comparison, last-good and rollback; no implicit promotion or replacement.",
+        "DiGEST remains independent of DataBrag and INDEX."
+      ]
+    }
+  },
+  "RESEARCH/CONTINUITY-CUTOFF.md": {
+    "sha256": "85b5349cbe88b5aa598926205e609f5da0e3870cdead21616f5c95b9dc80cb85",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Proposta di contratto per la continuità storica (AG-04a), non un'attivazione. Distingue due confini, non una data unica: lo storico DESp del recovery #119, congelato e da non riaprire, e il nuovo DES pubblico (repository ID 1478953693), il cui confine normativo è il merge di attivazione #7 del 01/12/2026 11:04:15 UTC, con firma verificata e CI post-merge SUCCESS.",
+        "Le identità delle sorgenti vanno riconciliate per evento (DES pubblico, INDEX, B4~M4L, HUB, DataBrag, DiGEST), senza riscrivere chiavi o hash originali. Il grafo del merge #7 contiene 14 commit: i due iniziali hanno lo stesso tree di bootstrap, quindi non sono due unità di lavoro creativo. Le PR #1–#5 e #7 e la release 0.3.0 sono fatti pre-attivazione da conservare in review separata, senza manifest retroattivi.",
+        "Metodo proposto: indice di confronto privato per (tipo evento, identità sorgente, ID nativo), confronto per insiemi e non per date, separazione fra fatti acquisiti, eleggibilità e proiezione autorizzata. Un evento rilevato tardi può precedere il checkpoint e va conservato con il suo tempo.",
+        "Gate successivi: AG-03b (prima ricevuta automatica), AG-04b (confronto per evento, mapping, sovrapposizione, late arrival, conflitti), AG-04c (baseline importabile, adozione idempotente, last-good e rollback). L'esito successivo registra AG-04 accettato in privato per la sola prima adozione: nessuna nuova whitelist, adozione o pubblicazione."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Contract proposal for historical continuity (AG-04a), not an activation. It distinguishes two boundaries, not a single date: the DESp history of recovery #119, frozen and not to be reopened, and the new public DES (repository ID 1478953693), whose normative boundary is the activation merge #7 of 01/12/2026 11:04:15 UTC, with verified signature and post-merge CI SUCCESS.",
+        "The identities of the sources are to be reconciled per event (public DES, INDEX, B4~M4L, HUB, DataBrag, DiGEST), without rewriting original keys or hashes. The graph of merge #7 contains 14 commits: the two initial ones have the same bootstrap tree, so they are not two units of creative work. PR #1–#5 and #7 and release 0.3.0 are pre-activation facts to be kept in a separate review, without retroactive manifests.",
+        "Proposed method: private comparison index by (event type, source identity, native ID), comparison by sets and not by dates, separation between acquired facts, eligibility and authorized projection. An event detected late may precede the checkpoint and must be kept with its time.",
+        "Subsequent gates: AG-03b (first automatic receipt), AG-04b (comparison per event, mapping, overlap, late arrival, conflicts), AG-04c (importable baseline, idempotent adoption, last-good and rollback). The subsequent outcome records AG-04 accepted in private for the first adoption only: no new whitelist, adoption or publication."
+      ]
+    }
+  },
+  "RESEARCH/CROSS-REPO-ATTRIBUTION.md": {
+    "sha256": "56f37e1f65c52c46bca93bba1b169d12282dee33031846dec0d513e614a209ac",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Studio sull'attribuzione degli eventi fra repository diverse, senza attribuzione automatica e senza estendere la metrica MERGES: registry per ID repository e chiavi repo+PR+event, motore comune ma evidenza specifica.",
+        "Risultati storici: C2a 42/42 eventi INDEX identificati (33 commit di branch, 4 merge owner firmati, 4 deploy riusciti, 1 release); C2b 17/17 casi attesi con un gap temporale riprodotto; C2c 22/22 su fixture, con B2 (ricevuta su issue privata) ancora da approfondire; C2d 20/20 sintetici, prova reale da autorizzare. La firma Git da sola non prova la precedenza temporale.",
+        "Tipi di prova richiesti: A (commitment nel commit finale), B1 (run/job ancorato a commit immutabile, exact head e tempo anteriori al merge), B2 (ricevuta su issue privata autorizzata, tempo server, binding repo/PR/head, nonce, lineage e merge owner). Nessuno è ancora adottato per tutte le repo; B2 non è un'attestazione crittografica indipendente.",
+        "Gate candidato del nuovo DES: separare dichiarazione, validazione pre-merge e adozione post-merge; il verificatore viene da una base fidata e legge il candidato come dati, senza eseguirlo. La Policy 2.3 del DES storico non è automaticamente attiva sul nuovo ID: serve una nuova decisione normativa. AG-01 locale, AG-02 chiuso (Draft #6 senza merge, un run SUCCESS e uno FAILURE atteso), AG-03a attivato con #7, AG-03b/04 con #8: il contratto produttivo non è ancora qualificato."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Study on the attribution of events across different repositories, without automatic attribution and without extending the MERGES metric: registry by repository ID and keys repo+PR+event, common engine but specific evidence.",
+        "Historical results: C2a 42/42 INDEX events identified (33 branch commits, 4 signed owner merges, 4 successful deploys, 1 release); C2b 17/17 expected cases with a reproduced time gap; C2c 22/22 on fixtures, with B2 (receipt on private issue) still to be examined; C2d 20/20 synthetic, real proof to be authorized. The Git signature alone does not prove temporal precedence.",
+        "Types of proof required: A (commitment in the final commit), B1 (run/job anchored to an immutable commit, exact head and time before the merge), B2 (receipt on an authorized private issue, server time, binding repo/PR/head, nonce, lineage and owner merge). None is yet adopted for all repos; B2 is not an independent cryptographic attestation.",
+        "Candidate gate of the new DES: separate declaration, pre-merge validation and post-merge adoption; the verifier comes from a trusted base and reads the candidate as data, without executing it. Policy 2.3 of the historical DES is not automatically active on the new ID: a new normative decision is needed. AG-01 local, AG-02 closed (Draft #6 without merge, one SUCCESS run and one expected FAILURE), AG-03a activated with #7, AG-03b/04 with #8: the production contract is not yet qualified."
+      ]
+    }
+  },
+  "RESEARCH/DATA-ACQUISITION.md": {
+    "sha256": "87fd5f0e529e6f0baee03bf128598d2e98886b5fe30b4cb34976949f5e24ccfa",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Conoscenza consolidata del Data Acquisition Lab. DataBrag è neutrale rispetto alla sorgente: fatti, identità, osservazioni, ricevute, coverage, correzioni, rimozioni verificate e checkpoint. Full e delta si confrontano sullo stesso cutoff e sulla storia logica, non solo sui contatori. Un'assenza o un errore API non dimostrano una cancellazione.",
+        "Osservazioni chiave: FIRST_OBSERVED non significa CREATED; UPDATED non inventa eventi intermedi; REMOVED richiede prova; UNREACHABLE non è distruzione; assenza incerta è REVIEW_REQUIRED. Rettifiche append-only, checkpoint con revisione CAS, bootstrap una volta e riconciliazione su anomalia, non nuova periodicità. SQLite locale non dimostra atomicità distribuita.",
+        "Studi di recovery E3: E3-A CLOSED/PARTIAL (equivalenza su dati conservati e tape sintetici, non copertura reale); E3-B CLOSED/REVIEW_REQUIRED (16/16 fault intercettati, 14/14 recovery equivalenti, ma un controesempio ha propagato un file estraneo pre-staged), con hardening mirato approvato e non prova di atomicità multi-file.",
+        "Pilot P02–P04 su fixture: misure simulate (GET e byte), non risparmio di rete o billing reale. B03–B05 accettati al pin 0.7.1 nei rispettivi perimetri; B02 BLOCKED QUOTA_DRIFT. B06/B06-B accettati, B06-C0 riusa AG-04 per il contratto Shadow: nessuna nuova acquisizione autorizzata."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Consolidated knowledge of the Data Acquisition Lab. DataBrag is neutral with respect to the source: facts, identities, observations, receipts, coverage, corrections, verified removals and checkpoints. Full and delta are compared on the same cutoff and on the logical history, not only on the counters. An absence or an API error does not prove a deletion.",
+        "Key observations: FIRST_OBSERVED does not mean CREATED; UPDATED does not invent intermediate events; REMOVED requires proof; UNREACHABLE is not destruction; uncertain absence is REVIEW_REQUIRED. Append-only adjustments, checkpoint with CAS revision, bootstrap once and reconciliation on anomaly, not new periodicity. Local SQLite does not prove distributed atomicity.",
+        "E3 recovery studies: E3-A CLOSED/PARTIAL (equivalence on retained data and synthetic tapes, not real coverage); E3-B CLOSED/REVIEW_REQUIRED (16/16 faults intercepted, 14/14 equivalent recoveries, but a counterexample propagated a pre-staged foreign file), with targeted hardening approved and no proof of multi-file atomicity.",
+        "Pilot P02–P04 on fixtures: simulated measurements (GET and bytes), not network or real billing savings. B03–B05 accepted at pin 0.7.1 in their respective perimeters; B02 BLOCKED QUOTA_DRIFT. B06/B06-B accepted, B06-C0 reuses AG-04 for the Shadow contract: no new acquisition authorized."
+      ]
+    }
+  },
+  "RESEARCH/SEMANTIC-FLOW.md": {
+    "sha256": "c946f6ea4cbdcb3cb9dae19197c12cec8791790aa8cf58c95878cf450a97626c",
+    "it": {
+      "evento": null,
+      "testo": [
+        "È una ricerca interna, non un progetto censito separato: un futuro portale consultivo dentro il DES pubblico per esplorare la conoscenza per relazioni e livelli di astrazione. Nodi, relazioni e riferimenti alle fonti restano distinti; l'indice è derivato, deterministico e ricostruibile dalle fonti pubbliche, e non è fonte normativa.",
+        "Stato al checkpoint del 02/12/2026: SF-A0 concluso. LAB 0.1–0.4.1 OWNER ACCEPTED nei rispettivi perimetri; SF-A3 chiuso in via sperimentale. SF-A4 / LAB 0.5 candidata: ricostruzione controllata e replay sul pin originale verificati nativamente su Intel, ma nuovo snapshot reale e caricamento in browser senza cache restano da qualificare, e il difetto mobile intermittente del simple-layout è aperto.",
+        "Regole tecniche: source-lock esplicito, verifica di identità/censimento prima di ammettere un pin, output atomico, nessun refresh automatico di main, nessuna scrittura sulle fonti. Il lock e i digest non sono una firma: la visibilità e l'autenticità vanno verificate indipendentemente.",
+        "Decisione owner dell'11/12: Semantic Flow e ATLAS in HOLD fino alla conclusione del ripristino Garden. Integrazione A4, revisione UI/UX, QA e pubblicazione richiedono gate successivi; nessuna promozione, deploy o modifica delle fonti è implicita."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "It is an internal research, not a separate surveyed project: a future consultative portal inside the public DES to explore knowledge by relations and levels of abstraction. Nodes, relations and references to sources remain distinct; the index is derived, deterministic and reconstructible from the public sources, and it is not a normative source.",
+        "State at the checkpoint of 02/12/2026: SF-A0 concluded. LAB 0.1–0.4.1 OWNER ACCEPTED in their respective perimeters; SF-A3 closed experimentally. SF-A4 / LAB 0.5 candidate: controlled reconstruction and replay on the original pin verified natively on Intel, but a new real snapshot and loading in the browser without cache remain to be qualified, and the intermittent mobile defect of the simple-layout is open.",
+        "Technical rules: explicit source-lock, identity/survey verification before admitting a pin, atomic output, no automatic refresh of main, no writing to the sources. The lock and the digests are not a signature: visibility and authenticity must be verified independently.",
+        "Owner decision of 11/12: Semantic Flow and ATLAS in HOLD until the conclusion of the Garden restore. A4 integration, UI/UX review, QA and publication require subsequent gates; no promotion, deploy or change of the sources is implicit."
+      ]
+    }
+  },
+  "SYSTEM/ENVIRONMENTS.md": {
+    "sha256": "001a16a1aa738c99a7926d247a47c6a493bb640c5031ee140bd12eb3781d59d0",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Regola di riproducibilità: distinguere sviluppo locale, CI hosted e accettazione nativa, dichiarando OS, architettura, versioni di host/runtime, dipendenze, profilo e hardware in forma non identificativa quando serve.",
+        "Un test su Apple Silicon non attesta Intel, Windows o Safari: ogni combinazione va provata. Per M4L contano host nativi, mapping, recall, salvataggio/riapertura, lifecycle, HELP, installazione e diritti; per il web browser pertinenti, desktop/mobile/touch, font, WebGL e fallback; per le misure baseline, durata, campioni, clock, risoluzione richiesta ed effettiva, CPU/GPU, errori e variabilità.",
+        "Preferire ambienti isolati e setup reversibili, non alterare installazioni globali. Prerequisiti mancanti si dichiarano BLOCKED, non si inventano risultati."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Reproducibility rule: distinguish local development, hosted CI and native acceptance, declaring OS, architecture, host/runtime versions, dependencies, profile and hardware in non-identifying form when needed.",
+        "A test on Apple Silicon does not attest Intel, Windows or Safari: each combination must be tried. For M4L what counts are native hosts, mapping, recall, save/reopen, lifecycle, HELP, installation and rights; for the web, relevant browsers, desktop/mobile/touch, fonts, WebGL and fallback; for measurements, baseline, duration, samples, clock, requested and effective resolution, CPU/GPU, errors and variability.",
+        "Prefer isolated environments and reversible setups, do not alter global installations. Missing prerequisites are declared BLOCKED, results are not invented."
+      ]
+    }
+  },
+  "SYSTEM/METRICS.md": {
+    "sha256": "e7cb1b82da506eb8b3981a7b7fc0ffffc95a4ad83236ecac95b4b1bd65d3d062",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Tre responsabilità separate: DataBrag conserva fatti e provenienza, il DES definisce policy e catalogo delle sorgenti, DiGEST interpreta artisticamente i dati. Nessun valore di qualità o ore di lavoro si ricava dal numero di interazioni.",
+        "Gli otto aggregati approvati sono Releases, Commits (umani su main, bot esclusi), Merges (PR integrate nel DES), Builds, Revisions, Test Sessions, Projects e Activities. La semantica è quella attuale e non si estende in silenzio.",
+        "Il nuovo DES pubblico deve contribuire con attività nuove, verificabili ed eleggibili; DESp è escluso dalla raccolta ordinaria futura, non dalla memoria storica. Servono ID repository distinti, cutoff esplicito, deduplica di eventi e proiezioni. L'estensione di MERGES o di altre fonti richiede un contratto e un gate.",
+        "Contributi esterni possono produrre un segnale di collaborazione senza credito personale; i casi ambigui vanno in review. PARTIAL e UNKNOWN non si pubblicano come zero. Si pubblicano solo output autorizzati, non ledger, raw o prove riservate."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Three separate responsibilities: DataBrag keeps facts and provenance, the DES defines policy and the catalog of sources, DiGEST interprets the data artistically. No quality value or hours of work is derived from the number of interactions.",
+        "The eight approved aggregates are Releases, Commits (human on main, bots excluded), Merges (PR merged in the DES), Builds, Revisions, Test Sessions, Projects and Activities. The semantics is the current one and is not extended silently.",
+        "The new public DES must contribute with new, verifiable and eligible activities; DESp is excluded from future ordinary collection, not from historical memory. Distinct repository IDs, explicit cutoff, event deduplication and projections are needed. Extending MERGES or other sources requires a contract and a gate.",
+        "External contributions can produce a collaboration signal without personal credit; ambiguous cases go to review. PARTIAL and UNKNOWN are not published as zero. Only authorized outputs are published, not ledger, raw or confidential proofs."
+      ]
+    }
+  },
+  "SYSTEM/ATTRIBUTION/POLICY.md": {
+    "sha256": "778511bc77b92baea4164d6165a3554b9a784718ce5bbf71329ac40c97a8a145",
+    "it": {
+      "evento": null,
+      "testo": [
+        "È la DES Attribution Policy 1.0 (versione governance 0.4.0), valida solo per il nuovo DES pubblico, repository ID 1478953693. Entra in vigore dopo accettazione owner e verifica del merge di attivazione a due genitori con firma GitHub verificata. La PR che la introduce è bootstrap.",
+        "Procedura ordinaria: Draft con un manifest numerato, Ready, CI documentale e ricevuta del workflow fidato `attribution-probe.yml` entrambe SUCCESS sullo stesso base/head. Draft, fork, contributi misti o identità ambigue non producono PASS adottabile; un job skipped non è PASS. La verifica è procedurale: non è un required check né branch protection.",
+        "Il merge deve essere dell'owner, autenticato e firmato, a due genitori (base e head verificati). Squash, rebase, coautori non chiariti e casi ambigui vanno in review: il merge è un'accettazione, non la prova dell'autore materiale.",
+        "AG-03 introduce la procedura e la ricevuta pre-merge, non un writer. AG-04 è un gate separato (prova fidata successiva all'attivazione e precedente al merge, identità del verificatore, digest, lineage, conservazione delle evidenze): un hash non dimostra autenticità da solo. Gli otto aggregati, lo storico DESp e il perimetro MERGES non cambiano."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "This is the DES Attribution Policy 1.0 (governance version 0.4.0), valid only for the new public DES, repository ID 1478953693. It takes effect after owner acceptance and verification of the activation merge with two parents and a verified GitHub signature. The PR that introduces it is bootstrap.",
+        "Ordinary procedure: Draft with a numbered manifest, Ready, documentary CI and receipt of the trusted workflow `attribution-probe.yml` both SUCCESS on the same base/head. Draft, fork, mixed contributions or ambiguous identities do not produce an adoptable PASS; a skipped job is not PASS. The verification is procedural: it is not a required check nor branch protection.",
+        "The merge must be by the owner, authenticated and signed, with two parents (base and head verified). Squash, rebase, unclear co-authors and ambiguous cases go to review: the merge is an acceptance, not proof of the material author.",
+        "AG-03 introduces the procedure and the pre-merge receipt, not a writer. AG-04 is a separate gate (trusted proof after activation and before merge, verifier identity, digest, lineage, preservation of evidence): a hash does not prove authenticity alone. The eight aggregates, the DESp history and the MERGES perimeter do not change."
+      ]
+    }
+  },
+  "SYSTEM/GIT-WORKFLOW.md": {
+    "sha256": "a433075aee1c6c33ed07b2c1797a0d9d0cb64e510cdc5f614a5e469a8b78e6c4",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Main è la fonte autorevole; si lavora su branch isolati. Un branch si elimina solo dopo integrazione e verifica positiva, mai se contiene lavoro non integrato o rollback necessario.",
+        "Versioning MAJOR.MINOR.PATCH con la fase (STAGING/CANDIDATE/PENDING/FINAL) come metadato separato, non suffisso. Non si sovrascrive mai un artefatto sigillato con lo stesso nome/versione: serve un nuovo bump. La versione di governance cambia per norme, non per diari ordinari.",
+        "PR in Draft prima del GO. Prima del merge servono CI documentale SUCCESS e la ricevuta fidata sul base/head correnti, distinta dalla CI. Ruoli dichiarati: OWNER, OWNER_DELEGATED, collaborazione interna canonica Codex/Echo/INTERNAL, singolo agente NONE_DECLARED; casi misti o esterni in review. Merge dell'owner; post-merge e promozione della release sono distinti. Le prove private non vanno in manifest pubblici.",
+        "Runtime Actions: per i workflow JS del DES si dichiara Node 24 con Actions aggiornate, senza sopprimere i warning; la regola vale solo per il DES, non per le repo dei prodotti. Regole di continuità: la PR e il commit/tag preservano la tracciabilità anche se il branch temporaneo viene eliminato; non abilitare la cancellazione automatica come sostituto della verifica post-merge; vietare force-push e cancellazione di main, verificando separatamente le protezioni realmente attive."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Main is the authoritative source; work is done on isolated branches. A branch is deleted only after integration and positive verification, never if it contains unmerged work or a necessary rollback.",
+        "Versioning MAJOR.MINOR.PATCH with the phase (STAGING/CANDIDATE/PENDING/FINAL) as separate metadata, not a suffix. A sealed artifact is never overwritten with the same name/version: a new bump is needed. The governance version changes for norms, not for ordinary diaries.",
+        "PR in Draft before GO. Before merge, documentary CI SUCCESS and the trusted receipt on the current base/head are needed, distinct from CI. Declared roles: OWNER, OWNER_DELEGATED, canonical internal collaboration Codex/Echo/INTERNAL, single agent NONE_DECLARED; mixed or external cases in review. Owner merge; post-merge and release promotion are distinct. Private proofs do not go in public manifests.",
+        "Actions runtime: for the DES JS workflows, Node 24 is declared with updated Actions, without suppressing warnings; the rule applies only to the DES, not to the product repos. Continuity rules: the PR and the commit/tag preserve traceability even if the temporary branch is deleted; do not enable automatic deletion as a substitute for post-merge verification; forbid force-push and deletion of main, verifying the protections actually active separately."
+      ]
+    }
+  },
+  "SYSTEM/RIGHTS.md": {
+    "sha256": "0b6c57f4c61c37eeab54f1d7bc02e6bb16990159a418c5e65b4fc604d7af51a3",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Metodo comune per i diritti: visibilità, maturità, titolarità e licenza sono dimensioni distinte. Una repository pubblica non è automaticamente open source e non autorizza qualsiasi riuso; le licenze noncommerciali non sono open source secondo l'OSI.",
+        "Direzione del DES: documentazione originale CC BY-NC-SA 4.0; script e test Python originali MIT (il perimetro esatto è in LICENSE); brand e identità riservati; componenti di terzi con le loro licenze. Il software originale Semantic Flow è destinato a PolyForm Noncommercial 1.0.0 per decisione owner del 02/12: perimetro e notice da formalizzare prima di integrazione o distribuzione, senza estendere automaticamente l'MIT.",
+        "Il registro elenca la situazione di ogni progetto (INDEX, HUB, DataBrag, DiGEST, B4~M4L, firme, Bridge, COT, winREC, Bench4B): molte sono dichiarazioni d'indirizzo, non concessioni già efficaci. Nessuna licenza è revocata retroattivamente.",
+        "Per ogni nuova distribuzione: fissare artefatto e autori, verificare licenze e diritti, separare codice/testo/asset/brand/output, preparare LICENSE e NOTICE, fare review owner e GO specifico. Non è un parere legale; il testo effettivo delle licenze prevale."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Common method for rights: visibility, maturity, ownership and license are distinct dimensions. A public repository is not automatically open source and does not authorize any reuse; noncommercial licenses are not open source according to the OSI.",
+        "DES direction: original documentation CC BY-NC-SA 4.0; original Python scripts and tests MIT (the exact perimeter is in LICENSE); brand and identity reserved; third-party components under their own licenses. The original Semantic Flow software is intended for PolyForm Noncommercial 1.0.0 by owner decision of 02/12: perimeter and notice to be formalized before integration or distribution, without automatically extending the MIT.",
+        "The registry lists the situation of each project (INDEX, HUB, DataBrag, DiGEST, B4~M4L, signatures, Bridge, COT, winREC, Bench4B): many are statements of direction, not already effective concessions. No license is revoked retroactively.",
+        "For each new distribution: fix artifact and authors, verify licenses and rights, separate code/text/asset/brand/output, prepare LICENSE and NOTICE, do owner review and specific GO. It is not legal advice; the actual text of the licenses prevails."
+      ]
+    }
+  },
+  "SYSTEM/WORKFLOW.md": {
+    "sha256": "c55f6c3e41d5a24e9b7f89bc37cf999d9f82fefe8b6f2d004316bc0c02c99cde",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Metodo operativo del DES: owner decide priorità, approvazioni e collaudi; Echo fa analisi, progettazione, sviluppo e verifica dove è riproducibile; Codex riceve incarichi delimitati. Non sono fasi obbligatorie in serie e si assegnano per capacità, ambiente, rischio, costo e autorizzazione.",
+        "Ciclo: intake → fonte e pin → perimetro e criteri → candidata isolata → test pertinenti → review → decisione owner → integrazione autorizzata → verifica post-integrazione → diario. Ogni mandato indica modello, effort e motivazione.",
+        "Stati distinti: per le build STAGING, CANDIDATE, PENDING, FINAL (numero di versione separato); per le attività TO_PREPARE, READY_FOR_CODEX, IN_CODEX, CODEX_DELIVERED_REVIEW, AWAITING_MATTE_TEST, FEEDBACK_READY, PAUSED, DONE/COMPLETED. DONE di un'attività non è FINAL del prodotto; PASS statico non è test nativo; FAIL, BLOCKED, NOT_RUN e UNKNOWN non diventano PASS per omissione.",
+        "Conservazione prima della privacy: integrare il sapere legacy nei documenti attuali, senza una seconda governance né copie ridondanti; preservare fonti autorevoli, prove, oracle, checkpoint e rollback. Un aggiornamento normativo è operativo solo dopo approvazione e pubblicazione autorizzata.",
+        "Nei mandati e negli handoff destinati a un agente si indica la 'Configurazione AI consigliata' (modello, ragionamento, perché), con il livello minimo sufficiente. Preferire setup reversibili e ambienti compatibili, senza installazioni silenziose o modifiche globali.",
+        "Il resto del documento dettaglia: comandi della Control Room locale (build_dashboard, --check, test), pipeline minima di CI documentale read-only con gate di attribuzione separato, proporzionalità delle verifiche, regole di 'Comunicazione comprensibile' (scrivere per chi deve capire o decidere, in italiano verso Matte e in inglese verso l'esterno), e continuità delle fonti autorevoli (consultare main, agire solo nel perimetro, riportare delta, prove, blocchi, prossima azione)."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Operating method of the DES: the owner decides priorities, approvals and acceptances; Echo does analysis, design, development and verification where it is reproducible; Codex receives delimited assignments. They are not mandatory phases in series and are assigned by capability, environment, risk, cost and authorization.",
+        "Cycle: intake → source and pin → perimeter and criteria → isolated candidate → relevant tests → review → owner decision → authorized integration → post-integration verification → diary. Each mandate states model, effort and motivation.",
+        "Distinct states: for builds STAGING, CANDIDATE, PENDING, FINAL (separate version number); for activities TO_PREPARE, READY_FOR_CODEX, IN_CODEX, CODEX_DELIVERED_REVIEW, AWAITING_MATTE_TEST, FEEDBACK_READY, PAUSED, DONE/COMPLETED. DONE of an activity is not FINAL of the product; static PASS is not a native test; FAIL, BLOCKED, NOT_RUN and UNKNOWN do not become PASS by omission.",
+        "Preservation before privacy: integrate legacy knowledge into current documents, without a second governance or redundant copies; preserve authoritative sources, proofs, oracles, checkpoints and rollback. A normative update is operational only after approval and authorized publication.",
+        "In mandates and handoffs intended for an agent, the 'Recommended AI configuration' is stated (model, reasoning, why), with the minimum sufficient level. Prefer reversible setups and compatible environments, without silent installations or global changes.",
+        "The rest of the document details: commands of the local Control Room (build_dashboard, --check, test), minimal pipeline of read-only documentary CI with a separate attribution gate, proportionality of verifications, rules of 'Understandable communication' (write for those who must understand or decide, in Italian toward Matte and in English toward the outside), and continuity of authoritative sources (consult main, act only within the perimeter, report delta, proofs, blocks, next action)."
+      ]
+    }
+  },
+  "ARCHITECTURE/DES-IDENTITY-AND-PHILOSOPHY.md": {
+    "sha256": "2a09f20fdc98049404d849b9127d0384c6006ee4cca9919edab1cf5805e5a1cf",
+    "it": {
+      "evento": null,
+      "testo": [
+        "È la memoria operativa dell'ecosistema digitale BeerBelgio: non un luogo dove duplicare tutto, ma dove conservare ciò che non ci si può permettere di dimenticare.",
+        "Cinque responsabilità: Governance (come lavoriamo), Operations (su cosa), Research & Labs (cosa esploriamo), Evidence (su quali prove), Roadmap (cosa intendiamo sviluppare). La Control Room racconta lo stato, il Garden racconta la crescita. Strumenti e agenti cambiano; la conoscenza resta sotto il controllo dell'owner e il DES fornisce agli agenti il contesto necessario.",
+        "Crescita, trasformazione e rigenerazione: si conservano fatti e provenienza, distinguendo cancellazione verificata, assenza osservata e rettifica. Storia dei fatti, memoria artistica del renderer e tempo simulato sono distinti; una nuova opera può riprodurre la storia verificata o migrare esplicitamente senza cancellarla. Nessuna reinterpretazione automatica dello storico.",
+        "Nota concettuale (non un claim ufficiale): la musica può generare immagini non solo dal suono ma dalla storia della sua creazione; qualsiasi processo osservabile può diventare materia di un'opera, tenendo distinti osservazione, interpretazione e rappresentazione."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "It is the operating memory of the BeerBelgio digital ecosystem: not a place to duplicate everything, but where to keep what one cannot afford to forget.",
+        "Five responsibilities: Governance (how we work), Operations (on what), Research & Labs (what we explore), Evidence (on which proofs), Roadmap (what we intend to develop). The Control Room tells the state, the Garden tells the growth. Tools and agents change; knowledge remains under the owner's control and the DES provides agents with the necessary context.",
+        "Growth, transformation and regeneration: facts and provenance are kept, distinguishing verified deletion, observed absence and correction. History of facts, artistic memory of the renderer and simulated time are distinct; a new work can reproduce the verified history or migrate explicitly without deleting it. No automatic reinterpretation of the history.",
+        "Conceptual note (not an official claim): music can generate images not only from sound but from the history of its creation; any observable process can become the material of a work, keeping observation, interpretation and representation distinct."
+      ]
+    }
+  },
+  "ARCHITECTURE/DES-PUBLIC-ARCHITECTURE.md": {
+    "sha256": "5c4ac513d8da00ab93aaefb2eddfac8d4e77c366e7e00c570fd0b1168903f094",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Ruoli: owner ed Echo classificano e aggiornano le fonti, Codex esegue mandati delimitati. Il nuovo DES pubblico è il centro di governance, Foundation, documentazione e flussi condivisibili; DESp è l'estensione privata versionata (solo ciò che non è pubblicabile, senza seconda governance, Control Room o Actions per default, con accesso degli agenti solo se autorizzato). DataBrag e DiGEST sono software indipendenti, non sottocartelle o dipendenze obbligatorie.",
+        "Semantic Flow è una linea di ricerca interna: fonti documentali autorevoli → indice semantico derivato e ricostruibile → frontend consultivo. Identità, relazioni e provenienza sono indipendenti dalla geografia grafica; nessuna seconda governance, nuova repository o dipendenza obbligatoria dai motori, e nessun accesso a DESp. Lock e indice stanno in staging esterno al tree per evitare autoriferimento; integrazione e deployment vanno autorizzati separatamente.",
+        "Il flusso è Owner ed Echo → classificazione/review → DES pubblico e DESp → DataBrag → proiezione autorizzata → DiGEST → Garden LIVE. Il nuovo DES contribuirà con nuovi eventi eleggibili; DESp resta fuori dalla raccolta ordinaria futura, preservando i fatti pregressi, con ID sorgente, cutoff e deduplica bootstrap distinti e nessuna modifica retroattiva.",
+        "La pubblicazione documentale è separata dal cutover: il DES nuovo è pubblico dal 01/12/2026 con la release documentale 0.3.0, senza sostituire il Garden o trasferire i motori. Il recovery storico è completato e verificato; il DESp è congelato con Actions disabilitate e il renderer storico resta preservato fino a un cutover accettato."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Roles: owner and Echo classify and update the sources, Codex executes delimited mandates. The new public DES is the center of governance, Foundation, documentation and shareable flows; DESp is the versioned private extension (only what is not publishable, without a second governance, Control Room or Actions by default, with agent access only if authorized). DataBrag and DiGEST are independent software, not subfolders or mandatory dependencies.",
+        "Semantic Flow is an internal research line: authoritative documentary sources → derived and reconstructible semantic index → consultative frontend. Identity, relations and provenance are independent of graphical geography; no second governance, new repository or mandatory dependency on the engines, and no access to DESp. Lock and index are in staging outside the tree to avoid self-reference; integration and deployment are authorized separately.",
+        "The flow is Owner and Echo → classification/review → public DES and DESp → DataBrag → authorized projection → DiGEST → Garden LIVE. The new DES will contribute with new eligible events; DESp remains outside future ordinary collection, preserving past facts, with distinct source ID, cutoff and bootstrap deduplication and no retroactive change.",
+        "Documentary publication is separate from cutover: the new DES is public since 01/12/2026 with the documentary release 0.3.0, without replacing the Garden or transferring the engines. The historical recovery is completed and verified; DESp is frozen with Actions disabled and the historical renderer remains preserved until an accepted cutover."
+      ]
+    }
+  },
+  "FOUNDATION/BRAND/BRAND-FOUNDATION.md": {
+    "sha256": "55298a65125771f136e322600bab8329a8c724a847331998fd4ac17117812d07",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Identità distinte: BeerBelgio (musica elettronica, sound design, strumenti creativi), sonoDGTL (consulenza di strategia digitale e marketing), DES (memoria operativa, non un nuovo marchio musicale). Principio creativo: “Fun is a serious thing.”",
+        "Palette approvata BeerBelgio con nero base #1C1713, arancioni #EC6B2D / #C94B2E / #F28A3D, verdi #6A9E5D / #3F7446 / #88B774, bianchi osso #E8DDC8 e chiaro #EEE7DA.",
+        "Wordmark: conservare il master originale come fonte; varianti light/dark solo per presentazione, stessa geometria e attribuzione, SVG passivo senza font binari, con controllo reale GitHub light/dark/mobile prima dell'adozione. INDEX, B4~M4L e DiGEST nei prossimi cicli utili, non con PR autonome; DataBrag già a posto; DES con nuovo wordmark owner e verifica hosted pendente; HUB, firme e profilo Garden esclusi.",
+        "Font M PLUS Rounded 1c e Barlow Condensed dove documentati, rispettando licenze e attribuzione per artefatto. Il copy approvato (bio, Instagram) è la baseline del 22/10/2026, non una prova di cosa è online. Nessuna modifica arbitraria per uniformità."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Distinct identities: BeerBelgio (electronic music, sound design, creative instruments), sonoDGTL (digital strategy and marketing consulting), DES (operating memory, not a new music brand). Creative principle: “Fun is a serious thing.”",
+        "Approved BeerBelgio palette with base black #1C1713, oranges #EC6B2D / #C94B2E / #F28A3D, greens #6A9E5D / #3F7446 / #88B774, bone whites #E8DDC8 and light #EEE7DA.",
+        "Wordmark: keep the original master as source; light/dark variants only for presentation, same geometry and attribution, passive SVG without binary fonts, with real GitHub light/dark/mobile check before adoption. INDEX, B4~M4L and DiGEST in the next useful cycles, not with standalone PRs; DataBrag already in place; DES with new owner wordmark and hosted verification pending; HUB, signatures and Garden profile excluded.",
+        "Fonts M PLUS Rounded 1c and Barlow Condensed where documented, respecting licenses and attribution per artifact. The approved copy (bio, Instagram) is the baseline of 22/10/2026, not a proof of what is online. No arbitrary change for uniformity."
+      ]
+    }
+  },
+  "FOUNDATION/M4L/DEPENDENCY-REGISTRY.md": {
+    "sha256": "fb54a3e3a469c44da4ed7da1b95c2645d20c0924d31de96aa84fe2f4adaf49b5",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Inventario per artefatto delle dipendenze M4L stock osservate (A-001–A-007: Abl.Map, Abl.MapUi, Abl.MultiMap, getObjectRect.js, SVG stock, efsc/InitScope, M4L.bal2~), con origine, funzione, versione, presenza sul sistema, meccanismo di risoluzione, packaging, test e licenza. Separare l'osservazione dall'autorizzazione.",
+        "La disponibilità sul proprio sistema non autorizza la redistribuzione dei sorgenti stock. Titoli di uso, modifica, incorporazione e redistribuzione (gratuita o commerciale) sono distinti e, dove non provati, UNKNOWN.",
+        "Le prove di CONSEQUENCE OF TIME valgono per quella build, non sono una clearance generale, e il caso Bridge va verificato sul proprio artefatto senza ereditare il blocco COT. I sette gruppi non sono una lista di divieti né un inventario completo.",
+        "Per ogni nuova voce classificare ORIGINAL / HOST_NATIVE / THIRD_PARTY_COMPATIBLE / STOCK_DERIVED / UNKNOWN: UNKNOWN non autorizza uso o distribuzione. La sostituzione originale delle derivazioni stock problematiche è il percorso principale approvato, con sviluppo differito al ciclo autorizzato."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Per-artifact inventory of the observed stock M4L dependencies (A-001–A-007: Abl.Map, Abl.MapUi, Abl.MultiMap, getObjectRect.js, stock SVG, efsc/InitScope, M4L.bal2~), with origin, function, version, presence on the system, resolution mechanism, packaging, test and license. Separate observation from authorization.",
+        "Availability on one's own system does not authorize redistribution of the stock sources. Titles of use, modification, incorporation and redistribution (free or commercial) are distinct and, where not proven, UNKNOWN.",
+        "The proofs of CONSEQUENCE OF TIME apply to that build, they are not a general clearance, and the Bridge case must be verified on its own artifact without inheriting the COT block. The seven groups are not a list of prohibitions nor a complete inventory.",
+        "For each new entry classify ORIGINAL / HOST_NATIVE / THIRD_PARTY_COMPATIBLE / STOCK_DERIVED / UNKNOWN: UNKNOWN does not authorize use or distribution. The original replacement of the problematic stock derivations is the main approved path, with development deferred to the authorized cycle."
+      ]
+    }
+  },
+  "FOUNDATION/MEDIA/MEDIA-FOUNDATION.md": {
+    "sha256": "cee50edc502a7813f79a6980060107cc9314ff287e8d71d7db5aeb8bd5d663f4",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Separare progetti musicali, sviluppo software, copy e asset, evitando cataloghi duplicati. Gli stati DRAFT, APPROVED, PUBLISHED e ARCHIVED sono distinti: una data pianificata non prova una pubblicazione. Verificare titolo, metadati, crediti, diritti e piattaforma prima di pubblicare.",
+        "Linee per YouTube: mantenere il catalogo esistente senza cleanup SEO massivo; titolo ufficiale Our Favourite Shop; lingua coerente con il contenuto; descrizioni specifiche con link dopo il testo, tag pertinenti senza obiettivi numerici, #FunIsASeriousThing dove appropriato. Crediti e consenso si verificano prima; nessun calendario editoriale automatico.",
+        "Per ogni pubblicazione tenere un master verificato (titolo, artista, data, versione, artwork, master audio/video, crediti, codici, diritti, URL, data di revisione) da cui derivare descrizione, tag, copy social e varianti: una sola fonte editoriale, senza aggiornamenti manuali divergenti.",
+        "Distinguere musica originale, sample/stem, artwork, video, incorporazione, remix e redistribuzione; separare tecnicamente uno stem non conferisce diritti. Fissure è distinto dal singolo Life Forms Through the Fissure; titoli e date pianificate non attestano un'uscita."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Separate music projects, software development, copy and assets, avoiding duplicate catalogs. The states DRAFT, APPROVED, PUBLISHED and ARCHIVED are distinct: a planned date does not prove a publication. Verify title, metadata, credits, rights and platform before publishing.",
+        "YouTube guidelines: keep the existing catalog without massive SEO cleanup; official title Our Favourite Shop; language consistent with the content; specific descriptions with links after the text, relevant tags without numerical goals, #FunIsASeriousThing where appropriate. Credits and consent are verified beforehand; no automatic editorial calendar.",
+        "For each publication keep a verified master (title, artist, date, version, artwork, audio/video master, credits, codes, rights, URL, revision date) from which to derive description, tags, social copy and variants: a single editorial source, without divergent manual updates.",
+        "Distinguish original music, sample/stem, artwork, video, incorporation, remix and redistribution; technically separating a stem does not grant rights. Fissure is distinct from the single Life Forms Through the Fissure; titles and planned dates do not attest a release."
+      ]
+    }
+  },
+  "FOUNDATION/WEB/WEB-FOUNDATION.md": {
+    "sha256": "8f5055e8f8fdf91c62e218565b631e330465fd63ab9b68213b85e2457a6cdacc",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Siti indipendenti con struttura semantica, lingua/canonical/hreflang coerenti, navigazione e accessibilità. HUB coordina sitemap e link ai progetti senza duplicare i cataloghi degli altri. Footer, privacy, contatti e diritti devono descrivere servizi effettivi; niente tracking o banner non necessari; copy e artwork social approvati.",
+        "Checklist di qualità: desktop/mobile portrait e landscape, touch e pointer, tastiera, contrasto, focus, reduced motion, layout shift, cache, immagini, font locali licenziati, fallback e performance. Distinguere Lighthouse di laboratorio, PageSpeed e Core Web Vitals di campo: la presenza di una sitemap non prova l'indicizzazione. Nessuna modifica automatica del design per un punteggio.",
+        "Preview isolata, test sulla build esatta, link e regressioni prima di FINAL; non rimuovere font o asset storici senza prova di inutilità.",
+        "Inventario da preservare: HUB/sonoDGTL con M PLUS Rounded 1c; INDEX e B4~M4L con M PLUS Rounded 1c + Barlow Condensed (TTF storici conservati). HUB coordina la sitemap centrale; canonical/hreflang verificati solo su campioni storici. Le eccezioni approvate di ogni sito prevalgono sul default comune."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Independent sites with semantic structure, consistent language/canonical/hreflang, navigation and accessibility. HUB coordinates the sitemap and links to the projects without duplicating the catalogs of the others. Footer, privacy, contacts and rights must describe actual services; no unnecessary tracking or banners; approved copy and social artwork.",
+        "Quality checklist: desktop/mobile portrait and landscape, touch and pointer, keyboard, contrast, focus, reduced motion, layout shift, cache, images, licensed local fonts, fallback and performance. Distinguish laboratory Lighthouse, PageSpeed and field Core Web Vitals: the presence of a sitemap does not prove indexing. No automatic design change for a score.",
+        "Isolated preview, test on the exact build, links and regressions before FINAL; do not remove historical fonts or assets without proof of uselessness.",
+        "Inventory to preserve: HUB/sonoDGTL with M PLUS Rounded 1c; INDEX and B4~M4L with M PLUS Rounded 1c + Barlow Condensed (historical TTFs kept). HUB coordinates the central sitemap; canonical/hreflang verified only on historical samples. The approved exceptions of each site prevail over the common default."
+      ]
+    }
+  },
+  "FOUNDATION/M4L/M4L-FOUNDATION.md": {
+    "sha256": "47b7c24199ed1f3f6f26ccdadf4dc78a46069747ec7a164f5a2a9e034cce0486",
+    "it": {
+      "evento": null,
+      "testo": [
+        "Ambito: native-first, custom quando necessario. Device indipendenti, con questa Foundation come unica fonte e deroghe esplicite motivate; nessun codice condiviso obbligatorio. Gli stati PROPOSTA / APPROVATA / SUPERATA sono distinti dalle verifiche (LIVE, STATICAMENTE, NEL RIFERIMENTO, DA VERIFICARE, NON FUNZIONANTE, SUPERATO): una decisione non è un PASS.",
+        "Interfaccia e patcher: controlli live.* documentati, niente UI finta, minimal UI di default (G-010), Presentation senza clipping. HELP online obbligatoria (H-001) con pulsante `?` riconoscibile e checkpoint H1–H4 (presenza, click reale in Live, URL, contenuto specifico del device) valutati sull'AMXD realmente consegnato: la verifica statica non prova il click.",
+        "Parametri e motore: identità Live stabile (F-010), Long/Scripting Name univoci, range e default dichiarati, mapping, automazione, Remote/Mod, persistenza dopo salvataggio/riapertura e più istanze verificate. Separare audio-rate, control-rate e UI; history e lifecycle per istanza richiedono gate specifici.",
+        "Portabilità e distribuzione: tre gate obbligatori prima della pubblicazione - Runtime, Portability (seconda macchina, esatto pacchetto cliente, vera User Library) e Redistribution (diritti sui componenti realmente inclusi) - più la HELP H-001. Freeze è un meccanismo, non una prova di portabilità o un permesso. L'installazione preferita è zero-setup (AMXD singolo o cartella pulita), con eccezioni solo approvate; una prova su una macchina non prova il supporto universale (Intel, Apple Silicon e Windows richiedono evidenze distinte).",
+        "Indipendenza implementativa (decisione owner 01/12): per le derivazioni stock proprietarie incorporate il percorso principale è la sostituzione con implementazioni originali BeerBelgio, senza subordinarla a una futura autorizzazione di Ableton. Non copiare, tradurre o adattare ulteriormente i componenti stock; ricavare le specifiche da contratti di prodotto, comportamento osservabile e API documentate. Audit read-only, specifica e GO per la derivata isolata, verifiche e rollback: le implementazioni restano separate dai singoli prodotti.",
+        "Conformità progressiva G-011: applicare i requisiti durante tutto lo sviluppo, segnalare subito le mancanze e riportare solo i punti aperti; prima della release si riesamina l'intero elenco dei requisiti obbligatori sull'artefatto finale. Il Dependency Registry raccoglie le osservazioni riutilizzabili: le voci F-001–F-009 restano PROPOSTA, non nuovi standard."
+      ]
+    },
+    "en": {
+      "evento": null,
+      "testo": [
+        "Scope: native-first, custom when needed. Independent devices, with this Foundation as the single source and explicit motivated exceptions; no mandatory shared code. The states PROPOSTA / APPROVATA / SUPERATA are distinct from the verifications (LIVE, STATICAMENTE, NEL RIFERIMENTO, DA VERIFICARE, NON FUNZIONANTE, SUPERATO): a decision is not a PASS.",
+        "Interface and patcher: documented live.* controls, no fake UI, minimal UI by default (G-010), Presentation without clipping. Mandatory online HELP (H-001) with a recognizable `?` button and checkpoints H1–H4 (presence, real click in Live, URL, device-specific content) evaluated on the AMXD actually delivered: static verification does not prove the click.",
+        "Parameters and engine: stable Live identity (F-010), unique Long/Scripting Name, declared range and default, mapping, automation, Remote/Mod, persistence after save/reopen and multiple instances verified. Separate audio-rate, control-rate and UI; history and lifecycle per instance require specific gates.",
+        "Portability and distribution: three mandatory gates before publication - Runtime, Portability (second machine, exact customer package, real User Library) and Redistribution (rights on the components actually included) - plus HELP H-001. Freeze is a mechanism, not a proof of portability or a permission. The preferred installation is zero-setup (single AMXD or clean folder), with only approved exceptions; a test on one machine does not prove universal support (Intel, Apple Silicon and Windows require distinct evidence).",
+        "Implementative independence (owner decision 01/12): for the proprietary stock derivations incorporated, the main path is replacement with original BeerBelgio implementations, without subordinating it to a future Ableton authorization. Do not copy, translate or further adapt the stock components; derive the specifications from product contracts, observable behavior and documented APIs. Read-only audit, specification and GO for the isolated derivative, verifications and rollback: the implementations remain separate from the individual products.",
+        "Progressive compliance G-011: apply the requirements throughout development, report shortcomings immediately and report only the open points; before the release the entire list of mandatory requirements is re-examined on the final artifact. The Dependency Registry collects reusable observations: entries F-001–F-009 remain PROPOSTA, not new standards."
+      ]
+    }
+  }
+}
