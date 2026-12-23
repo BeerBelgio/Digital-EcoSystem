@@ -20,9 +20,10 @@ CI_FILES = {
     '.github/workflows/mc01-attribution-v1.yml',
     '.github/workflows/mc01-controlled-receipt-v1.yml',
     '.github/workflows/mc01-controlled-receipt.yml',
+    '.github/workflows/semantic-flow-pages.yml',
 }
 MC01_SOFTWARE = {'SYSTEM/ATTRIBUTION/MC01/v1/mc01_probe.py'}
-SF_SITE_FILES = {'SEMANTIC-FLOW/index.html'}
+SF_SITE_FILES = {'SEMANTIC-FLOW/index.html', 'SEMANTIC-FLOW/plain.json'}
 MC01_FRONTIER = 'SYSTEM/ATTRIBUTION/MC01/commits-frontier.json'
 MANDATE_DIR = 'SYSTEM/ATTRIBUTION/mandates'
 MANDATE_FILE = re.compile(r'SYSTEM/ATTRIBUTION/mandates/pr-[1-9][0-9]*\.json')

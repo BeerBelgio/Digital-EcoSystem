@@ -17,6 +17,7 @@ DES coordinates knowledge, standards and the evolution of independent projects. 
 - [Governance](AGENTS.md): authority, method and boundaries.
 - [Rights & Licensing](LICENSING/README.md): ecosystem licensing register and distribution boundaries.
 - [Projects](PROJECTS/README.md): status and next decisions.
+- [Semantic Flow](SEMANTIC-FLOW/README.md): the navigable frontend of this knowledge graph.
 - [Architecture](ARCHITECTURE/DES-PUBLIC-ARCHITECTURE.md): responsibilities and boundaries.
 - [Research](RESEARCH/README.md): knowledge and ongoing studies.
 - [Changelog](CHANGELOG.md): system evolution.
