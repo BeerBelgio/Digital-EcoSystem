@@ -1,24 +1,47 @@
 # Semantic Flow
 
-A self-contained, navigable view of the DES knowledge graph: the consultative
-frontend for this repository. Open `index.html` in a browser; no server, build
-step or network connection is required.
+A navigable view of the DES knowledge graph: the consultative frontend for this
+repository. The public site is served by GitHub Pages at the repository root
+from the `semantic-flow-pages` workflow.
 
-## Status
+## How it works
 
-Experimental candidate, not FINAL. It embeds a **pinned snapshot** of the DES
-graph (commit `298cdd10cde9a5485b43029c7e764b09e0eff56a`), not live data: what
-you see may be older than `main`. The source of every document remains the
-repository, and each card links to it.
+- `index.html` is a runtime shell: it reads `graph.json`, `source-lock.json`
+  and the document text from the same origin. It needs Pages or a local server,
+  not `file://`.
+- On every push to `main`, the workflow regenerates the graph from the current
+  revision (`scripts/semantic-flow/prepare.py`), derives the source lock
+  (`make-lock.py`) and publishes the Pages artifact.
+- The graph is a snapshot of the revision that generated it. The header shows
+  that commit; nothing is live data.
 
 ## What it shows
 
 - Projects, Architecture and Control Room as progressive levels.
 - Project status, next steps, changelogs, roadmaps, research, foundation and
   system documents.
-- A short "In chiaro" synthesis for each document: an **interpretation**, not
-  the source, always followed by the link to the original document.
-- A drag-and-lock layout for desktop views.
+- A "In chiaro" synthesis for each document: an **interpretation**, not the
+  source, always followed by the link to the original document.
+- A drag-and-lock layout, with separate standard positions for landscape and
+  portrait views.
+
+## Plain-language block
+
+The synthesis lives inside the document it describes, so it is revised in the
+same change as the text. Convention:
+
+```md
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised YYYY-MM-DD
+>
+> summary paragraphs
+<!-- plain:end -->
+```
+
+Rules: at most one block per document, placed after the title; English;
+explicitly non-normative; never a substitute for the source. The validator
+checks the markers and the header line; the frontend extracts the block from
+the document itself.
 
 ## License perimeter
 
@@ -29,10 +52,3 @@ third-party components keep their own licenses (the OFL font notices and
 provenance are included in the page under Options → Information and licenses).
 The owner confirmed this license register on 22 December 2026. The package
 remains experimental; the merge is the owner's decision.
-
-## Refreshing the snapshot
-
-The standalone is rebuilt from the pinned DES snapshot with the Semantic Flow
-kit (source-lock, canonical index, embedded assets). The refresh is a
-controlled step: it requires the exact public pin and must not update `main`
-implicitly.

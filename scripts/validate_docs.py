@@ -116,11 +116,12 @@ def check(root):
                 if not passive_svg(s): errors.append(f"nonpassive SVG: {rel}")
                 continue
             if p.suffix != '.md': continue
-            begins, ends = s.count(PLAIN_BEGIN), s.count(PLAIN_END)
+            plain_view = re.sub(r'(?ms)^[ \t]*(?:```|~~~).*?^[ \t]*(?:```|~~~)[^\n]*$', '', s)
+            begins, ends = plain_view.count(PLAIN_BEGIN), plain_view.count(PLAIN_END)
             if begins != ends or begins > 1:
                 errors.append(f"plain block markers: {rel}")
             elif begins == 1:
-                block = s.split(PLAIN_BEGIN, 1)[1].split(PLAIN_END, 1)[0].splitlines()
+                block = plain_view.split(PLAIN_BEGIN, 1)[1].split(PLAIN_END, 1)[0].splitlines()
                 quoted = [l.rstrip() for l in block if l.strip()]
                 if not quoted or not PLAIN_HEAD.match(quoted[0]):
                     errors.append(f"plain block header: {rel}")

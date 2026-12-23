@@ -1,10 +1,8 @@
-# BOZZA NON ATTIVATA · refresh incrementale di Semantic Flow
-# Da testare in una PR dedicata prima dell'attivazione.
-# Prerequisiti non ancora nel repo: scripts/semantic-flow/prepare.py (parser DES,
-# gia' capace di leggere la revisione corrente), make-lock.py, filter-plain.py,
-# e un SEMANTIC-FLOW/index.html in modalita' runtime (legge graph.json/plain.json).
-# Decisione aperta: se il sito debba servire la shell runtime (aggiornamento
-# incrementale) o restare l'HTML standalone autoconsistente (funziona offline).
+# Refresh incrementale di Semantic Flow (attivo).
+# A ogni push su main: grafo dalla revisione corrente (scripts/semantic-flow/prepare.py),
+# lock derivato (make-lock.py), pubblicazione su Pages della shell runtime
+# (SEMANTIC-FLOW/index.html legge graph.json, source-lock.json e i documenti).
+# Le sintesi vivono nei documenti (blocco plain:begin/end), non in un deposito separato.
 name: semantic-flow-pages
 
 on:
