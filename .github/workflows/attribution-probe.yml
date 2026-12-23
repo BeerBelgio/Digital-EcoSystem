@@ -40,6 +40,6 @@ jobs:
       - name: Verify declaration using trusted main
         env:
           GH_TOKEN: ${{ github.token }}
-          PROBE_NUMBER: ${{ inputs.number }}
-          PROBE_HEAD: ${{ inputs.head }}
+          PROBE_NUMBER: ${{ inputs.number || github.event.pull_request.number }}
+          PROBE_HEAD: ${{ inputs.head || github.event.pull_request.head.sha }}
         run: python3 -B scripts/probe_attribution.py
