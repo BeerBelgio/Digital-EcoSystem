@@ -1,5 +1,17 @@
 # Semantic Flow
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> It is an internal research, not a separate surveyed project: a future consultative portal inside the public DES to explore knowledge by relations and levels of abstraction. Nodes, relations and references to sources remain distinct; the index is derived, deterministic and reconstructible from the public sources, and it is not a normative source.
+>
+> State at the checkpoint of 02/12/2026: SF-A0 concluded. LAB 0.1–0.4.1 OWNER ACCEPTED in their respective perimeters; SF-A3 closed experimentally. SF-A4 / LAB 0.5 candidate: controlled reconstruction and replay on the original pin verified natively on Intel, but a new real snapshot and loading in the browser without cache remain to be qualified, and the intermittent mobile defect of the simple-layout is open.
+>
+> Technical rules: explicit source-lock, identity/survey verification before admitting a pin, atomic output, no automatic refresh of main, no writing to the sources. The lock and the digests are not a signature: visibility and authenticity must be verified independently.
+>
+> Owner decision of 11/12: Semantic Flow and ATLAS in HOLD until the conclusion of the Garden restore. A4 integration, UI/UX review, QA and publication require subsequent gates; no promotion, deploy or change of the sources is implicit.
+<!-- plain:end -->
+
 *An interactive portal into the Digital EcoSystem.*
 
 **Checkpoint: 02/12/2026 — ricerca e sviluppo interni al DES pubblico.** SF-A0 concluso, direzione approvata; LAB 0.1–0.4.1 OWNER ACCEPTED nei rispettivi perimetri. SF-A3 concluso nel perimetro sperimentale; SF-A4 / LAB 0.5 candidata locale, contratto di ricostruzione verificato nativamente su Intel sullo snapshot pubblico originale, nuovo snapshot reale e caricamento browser senza cache ancora da verificare. Integrazione e pubblicazione HOLD. Questo documento registra la ricerca, non costituisce GO esecutivo o certificazione runtime.

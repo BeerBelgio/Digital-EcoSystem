@@ -1,5 +1,17 @@
 # Resource Efficiency — sintesi corrente
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> Measures the seconds of the runners, not the billing: for example the CI of #119 is 699 s over 15 jobs, of which 586 s in four graphical validations. The number of files does not measure the minutes.
+>
+> Studies R0–R2.3 with results in the reported perimeters: R0 closed; R1a only technical candidate, no savings observed; R1b 47/47 scenarios, no authorized production selection; R2 shows that the intermediate transitions matter; R2.1/R2.2/R2.3 partial verifications in their perimeters; R1b2 44/44 on integrity, which is not authenticity. R3 is DEFERRED.
+>
+> Rule: do not introduce orchestrators, cache, TTL or reductions of the gates only to save runners. R10 is SUPERSEDED after the recovery of 01/12 and remains as evidence; R1a is DEFERRED.
+>
+> The 'Evidence Portability' proposal (identity by content, reconstructible baseline, originals separate from shareable copies) is to be evaluated, it is not active policy.
+<!-- plain:end -->
+
 Misure di runner, non billing: campione #118 304 s / 9 job; #119 CI 699 s / 15 job, 586 s quattro validazioni grafiche. Il numero di file non misura minuti. R0 chiuso nel perimetro; R1a sola candidata tecnica, 155 s / 5 allocazioni controfattuali, non risparmio osservato. R1b studio dipendenze 47/47, non autorizza selezione produttiva; stessa proiezione non prova fingerprint identico. R2: transizioni intermedie contano (1→20→1 non equivale a saltare il picco); R2.1 checkpoint 31/31, 15/15, 10/10, 4/4 nei perimetri riportati. R2.2 31/31, separare freshness e runtime/retained; R2.3 18/18 e 3/3 probe, lost ACK richiede review, no blind retry; R1b2 44/44, integrità non autenticità, niente gate reuse autorizzato. R3 DEFERRED.
 
 Non introdurre orchestratori, cache, TTL o riduzione dei gate solo per risparmiare runner. Valutare trasferimento reale delle elaborazioni verso prodotti pubblici; misurare prima/dopo senza trasferire dati riservati. R10 era candidata non integrata; dopo il recovery del 01/12/2026 la cumulativa è SUPERSEDED e conservata come evidenza. R1a DEFERRED: non applicare la patch storica alla nuova baseline; rivalutare solo per necessità concreta, con delta minimo e gate pertinenti. Nessuna adozione hosted o risparmio osservato.

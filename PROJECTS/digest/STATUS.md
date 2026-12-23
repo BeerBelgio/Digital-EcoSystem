@@ -12,6 +12,20 @@ next_action: "Nessuna attività aperta nel perimetro documentato."
 
 # DiGEST — Stato
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> **Event in brief:** Next action DIGEST-001: accept Inspector and connect the DES intake.
+>
+> Build 0.14.0 is STAGING / PARTIAL: public repository, not FINAL and not Garden LIVE. The last source pre-release is 0.13.0.
+>
+> What is accepted: F0–F4 in the local application perimeter (Playground, Library, LIVE of confirmed works); D/E closed in the synthetic scope.
+>
+> What is missing: real entry, botanical continuity, collaborative signal and Shadow; the native/browser acceptance of the Inspector is in progress.
+>
+> The local LIVE is not equivalent to the public Garden; historical XML/raster remains BLOCKED / NOT_RUN.
+<!-- plain:end -->
+
 ## Checkpoint 22/12/2026 — Shiny Cleanup e preparazione 0.17.0
 
 [PR #34](https://github.com/BeerBelgio/DiGEST/pull/34) leggibilità del Garden; [#35](https://github.com/BeerBelgio/DiGEST/pull/35) footer diagnostico rimosso dal pannello attivo, report a tre righe. [Run 51032459650](https://github.com/BeerBelgio/DiGEST/actions/runs/51032459650) render/publish SUCCESS; SVG e ricevuta coerenti al cutoff 10:17:28 UTC. Riferimenti produttivi da riallineare con DataBrag; nuovo ciclo HOLD. [PR #36](https://github.com/BeerBelgio/DiGEST/pull/36) integrata: sorgente 0.17.0 su main, pre-release non ancora pubblicata; applicazione locale 0.14.0 e core 0.13.0 invariati, fase STAGING/PARTIAL.

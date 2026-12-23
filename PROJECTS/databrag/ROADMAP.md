@@ -1,5 +1,13 @@
 # DataBrag — Roadmap
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> B06-B is closed and accepted in the comparison of the four historical sources. C0 concerns the Shadow contract and continuity on the private reference AG-04, with an adapter external to the engine and a plan for subsequent acquisition; DESp is not reopened in an ordinary way.
+>
+> Chronicle/Consumer 0.2 remain neutral with respect to the source; attribution, collaborations and local metrics remain the responsibility of the DES. Shadow, assisted LIVE and automation are separate. Modular sources and future M4L observer after Bridge.
+<!-- plain:end -->
+
 ## Direzione corrente — 22/12/2026
 
 MC02 Patrimony e Garden 8/8 LIVE; Shiny Cleanup strutturale consolidato. Sorgente 0.11.0 integrata (#47), release HOLD, fase CANDIDATE. DATABRAG-002 chiusa con presa d’atto owner del ciclo ordinario originale. Attendere riallineamento tecnico coordinato dei riferimenti, un solo Intake autorizzato e readback; preservare last-good, replay e gate separati. Nessun nuovo cantiere o GO implicito.

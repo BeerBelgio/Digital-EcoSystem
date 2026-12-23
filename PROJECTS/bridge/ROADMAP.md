@@ -1,5 +1,17 @@
 # Bridge — Roadmap
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> Functional contract of Bridge: standalone host with five layers of interleavable generators/FX, a single WebGL2 compositor, one frame authority; multi-pass and history per instance. It is an approved address, not a property already proven in 1.3.
+>
+> It defines the required behaviors for PLAY/STOP, seek/loop, cold recall, RESET HISTORY, CLEAR/EMPTY, shader/GPU errors and resize; Max/Live keeps control, automation, MIDI, Remote/Mod and state.
+>
+> The technical gates are distinct: package/ABI, frame ownership and lifecycle, mapping/UI, performance, runtime/portability/rights/HELP before distribution.
+>
+> BRIDGE-009 takes in the INDEX evolutions (38 OpenMosh FX, adapter v2, history) after consolidation; two FX in serial layers is different from two FX in the same layer, which remains HOLD.
+<!-- plain:end -->
+
 Funzioni e rendering dopo INDEX; benchmark comparabile, portabilità, diritti, eventuale standalone/VST3/AU. winREC indipendente, Creative Chronicle solo dopo aggiornamenti Bridge.
 
 Non equivale a funzionalità implementate o mandato.

@@ -23,7 +23,7 @@ CI_FILES = {
     '.github/workflows/semantic-flow-pages.yml',
 }
 MC01_SOFTWARE = {'SYSTEM/ATTRIBUTION/MC01/v1/mc01_probe.py'}
-SF_SITE_FILES = {'SEMANTIC-FLOW/index.html', 'SEMANTIC-FLOW/plain.json'}
+SF_SITE_FILES = {'SEMANTIC-FLOW/index.html'}
 MC01_FRONTIER = 'SYSTEM/ATTRIBUTION/MC01/commits-frontier.json'
 MANDATE_DIR = 'SYSTEM/ATTRIBUTION/mandates'
 MANDATE_FILE = re.compile(r'SYSTEM/ATTRIBUTION/mandates/pr-[1-9][0-9]*\.json')
@@ -31,6 +31,9 @@ OPTIONAL_ROOT = {"LICENSE.md", "LICENSE-MIT.txt", ".nojekyll", "index.html"}
 BRAND_DIRS = {"assets", "assets/brand"}
 BRAND_FILES = {"assets/brand/des-wordmark-light.svg", "assets/brand/des-wordmark-dark.svg"}
 REQUIRED_ROOT = {"README.md", "AGENTS.md", "CHANGELOG.md", "NOTICE.md"}
+PLAIN_BEGIN = '<!-- plain:begin -->'
+PLAIN_END = '<!-- plain:end -->'
+PLAIN_HEAD = re.compile(r'^> \*\*In plain words\*\* \(English, non-normative\) · revised \d{4}-\d{2}-\d{2}$')
 LINK = re.compile(r"(?<!!)\[[^\]\n]+\]\(([^\s()]+)(?:\s+\"[^\n]*?\")?\)")
 # Deliberately limited scanner: known token-like patterns only; never prints match values.
 TOKEN = re.compile(r"\b(?:ghp_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{40,}|gh[osru]_[A-Za-z0-9]{30,})\b|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----")
@@ -113,6 +116,16 @@ def check(root):
                 if not passive_svg(s): errors.append(f"nonpassive SVG: {rel}")
                 continue
             if p.suffix != '.md': continue
+            begins, ends = s.count(PLAIN_BEGIN), s.count(PLAIN_END)
+            if begins != ends or begins > 1:
+                errors.append(f"plain block markers: {rel}")
+            elif begins == 1:
+                block = s.split(PLAIN_BEGIN, 1)[1].split(PLAIN_END, 1)[0].splitlines()
+                quoted = [l.rstrip() for l in block if l.strip()]
+                if not quoted or not PLAIN_HEAD.match(quoted[0]):
+                    errors.append(f"plain block header: {rel}")
+                elif not any(l.startswith('>') and l.strip('> ').strip() for l in quoted[1:]):
+                    errors.append(f"plain block empty: {rel}")
             fenced = False
             for line in s.splitlines():
                 if re.match(r'^\s*(```|~~~)',line): fenced=not fenced; continue

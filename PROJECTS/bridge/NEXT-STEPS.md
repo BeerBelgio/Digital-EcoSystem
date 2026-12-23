@@ -1,5 +1,15 @@
 # Bridge — Prossimi passi
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> Next action BRIDGE-009 (B0, read-only survey on the real derivative): verify identity and capabilities, do the inventory of the 38 FX and the audit of any stock resources in the runtime, in the AMXD, in Support, bpatcher, Freeze and transitive dependencies; propose the first runtime gate and the original replacement of only the affected resources.
+>
+> B1 is not authorized. Preserve the sealed 1.3 Testing; the INDEX tests do not prove Bridge; the double FX in the same layer remains in HOLD.
+>
+> BRIDGE-003 (rights and distribution) is paused: the rights are UNKNOWN and the verification is coordinated with B0 in the next cycle. It no longer depends strategically on a response from Ableton.
+<!-- plain:end -->
+
 ## Azione immediata — BRIDGE-011 / Qualificare history per istanza con Feedback e Melt
 
 - **Owner:** CODEX · **Stato:** READY_FOR_CODEX · **Priorità:** MEDIUM.

@@ -1,5 +1,17 @@
 # Generative systems — DiGEST
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> Research on DiGEST as an autonomous generative engine: explicit mapping, stateless Signal Bars renderer and stateful Studio37, LIVE distinct from Playground, confirmation tied to the revision, persistence and recovery. Null is not zero.
+>
+> The initial paragraphs describe historical checkpoints (0.6.0 STAGING, 0.13.0 PUBLIC/STAGING/PARTIAL, 0.14.0 with F0–F4): the DiGEST project sheet is authoritative for the current state.
+>
+> Planned order: Genesis → D3c2 → D4 → E1a/b → E2a → E2b, with distinct gates. Cutover requires replay and botanical memory, authorized projections, parallel comparison, last-good and rollback; no implicit promotion or replacement.
+>
+> DiGEST remains independent of DataBrag and INDEX.
+<!-- plain:end -->
+
 Feed it data. See what happens.
 
 **Ricerca e checkpoint storici:** DiGEST è ora censito come [progetto autonomo](../PROJECTS/digest/STATUS.md). Le schede di progetto sono la fonte per lo stato operativo corrente. I paragrafi iniziali descrivono il checkpoint storico 0.6.0.

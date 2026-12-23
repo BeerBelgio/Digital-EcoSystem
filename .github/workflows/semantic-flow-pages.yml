@@ -39,8 +39,6 @@ jobs:
           cp "$RUNNER_TEMP/parser/graph.json" "$RUNNER_TEMP/site/graph.json"
       - name: Derive source lock
         run: python3 scripts/semantic-flow/make-lock.py --graph "$RUNNER_TEMP/site/graph.json" --out "$RUNNER_TEMP/site/source-lock.json"
-      - name: Filter plain summaries against the graph
-        run: python3 scripts/semantic-flow/filter-plain.py --graph "$RUNNER_TEMP/site/graph.json" --plain SEMANTIC-FLOW/plain.json --out "$RUNNER_TEMP/site/plain.json"
       - name: Assemble site
         run: cp SEMANTIC-FLOW/index.html "$RUNNER_TEMP/site/index.html"
       - uses: actions/upload-pages-artifact@v4

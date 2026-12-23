@@ -1,5 +1,17 @@
 # Dependency Registry — M4L
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> Per-artifact inventory of the observed stock M4L dependencies (A-001–A-007: Abl.Map, Abl.MapUi, Abl.MultiMap, getObjectRect.js, stock SVG, efsc/InitScope, M4L.bal2~), with origin, function, version, presence on the system, resolution mechanism, packaging, test and license. Separate observation from authorization.
+>
+> Availability on one's own system does not authorize redistribution of the stock sources. Titles of use, modification, incorporation and redistribution (free or commercial) are distinct and, where not proven, UNKNOWN.
+>
+> The proofs of CONSEQUENCE OF TIME apply to that build, they are not a general clearance, and the Bridge case must be verified on its own artifact without inheriting the COT block. The seven groups are not a list of prohibitions nor a complete inventory.
+>
+> For each new entry classify ORIGINAL / HOST_NATIVE / THIRD_PARTY_COMPATIBLE / STOCK_DERIVED / UNKNOWN: UNKNOWN does not authorize use or distribution. The original replacement of the problematic stock derivations is the main approved path, with development deferred to the authorized cycle.
+<!-- plain:end -->
+
 Inventario per artefatto: origine, funzione, versione, presenza sul sistema, meccanismo di risoluzione, packaging, test runtime/portabilità, licenza e decisione. Separare osservazione da autorizzazione. Nessuna redistribuzione di sorgenti stock sulla base della disponibilità nel proprio sistema.
 
 | ID | Elemento osservato | Vincolo |

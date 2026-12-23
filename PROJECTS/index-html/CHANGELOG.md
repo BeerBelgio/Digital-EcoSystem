@@ -1,5 +1,15 @@
 # Changelog — INDEX HTML
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> History from the historical October baseline to Release 0.23.0 FINAL with Benchmark 0.4.0 FINAL (01/12/2026), PR #16–#20 merged, 58 tools and 2,308 records accepted.
+>
+> Latest events: audit of PR #16–#19 (dependent chain, legacy relay absent from main) and owner decision to merge the mature components before closing the UI review, without restoring relay or duplicating contributions. Benchmark 0.4.0 candidate with Global and Serial Intel/M5 completed, UI in review and merge in HOLD; automated community collection deleted.
+>
+> The results remain tied to two environments and the FHD60 default.
+<!-- plain:end -->
+
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
 
 ## 2026-12-16

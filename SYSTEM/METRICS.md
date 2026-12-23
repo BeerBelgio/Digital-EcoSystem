@@ -1,5 +1,17 @@
 # Osservazione, attribuzione e rappresentazione
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> Three separate responsibilities: DataBrag keeps facts and provenance, the DES defines policy and the catalog of sources, DiGEST interprets the data artistically. No quality value or hours of work is derived from the number of interactions.
+>
+> The eight approved aggregates are Releases, Commits (human on main, bots excluded), Merges (PR merged in the DES), Builds, Revisions, Test Sessions, Projects and Activities. The semantics is the current one and is not extended silently.
+>
+> The new public DES must contribute with new, verifiable and eligible activities; DESp is excluded from future ordinary collection, not from historical memory. Distinct repository IDs, explicit cutoff, event deduplication and projections are needed. Extending MERGES or other sources requires a contract and a gate.
+>
+> External contributions can produce a collaboration signal without personal credit; ambiguous cases go to review. PARTIAL and UNKNOWN are not published as zero. Only authorized outputs are published, not ledger, raw or confidential proofs.
+<!-- plain:end -->
+
 DataBrag conserva fatti e provenienza; DES definisce policy e catalogo delle sorgenti; DiGEST interpreta artisticamente i dati. Le tre responsabilità restano separate. Nessun valore di qualità o ore di lavoro ricavato dal numero di interazioni.
 
 ## Snapshot storico /0.1 e continuità MC01

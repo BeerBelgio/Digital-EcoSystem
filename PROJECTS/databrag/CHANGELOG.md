@@ -1,5 +1,15 @@
 # Changelog — DataBrag
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> History from the Data Acquisition Lab of November to 01/12/2026.
+>
+> Latest events: B06-B accepted in the comparison of the four historical sources, with 0.8.0 CANDIDATE unchanged; C0 Shadow contract to be agreed with the DES, without repeating AG-04 nor promoting the data. The first source pre-release 0.8.0 was published, tag verified, with CANDIDATE phase unchanged and no cutover.
+>
+> Before: PR #13 with 237 regressions on four runtimes, B06 accepted 62/62 Linux and M5, B02 blocked for QUOTA_DRIFT.
+<!-- plain:end -->
+
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
 
 ## 2026-12-22

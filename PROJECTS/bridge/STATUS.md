@@ -12,6 +12,28 @@ next_action: "BRIDGE-011 — Qualificare history per istanza con Feedback e Melt
 
 # Bridge — Stato
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> **Event in brief:** The owner approved implementative independence: Bridge will use its own implementations instead of the problematic stock derivations. The audit of stock resources will enter the next B0. BRIDGE-003 (rights and distribution) remains open. Candidate build 1.3 was not modified and B1 is not authorized.
+>
+> Candidate build 1.3 is closed and the native tests in the restricted perimeter were accepted.
+>
+> Four FX are allowed (Mirror, Channel Split, Grain, Duotone); the other 34 are rejected. The tests done on INDEX do not prove operation in the Bridge runtime.
+>
+> Full portability and redistribution are still to be resolved.
+>
+> Future work on INDEX/OpenMosh, WebGL2 v2, serial FX and history concerns BRIDGE-009: no porting or changes to 1.3 were done.
+>
+> The INDEX 0.23.0 / Benchmark 0.4.0 documentation is acquired; the B0 survey is closed, but the comparison with the local derivative and the runtime inventory remain to be verified.
+>
+> B0 will also include the audit of stock resources and a proposal for an original replacement.
+>
+> BRIDGE-003 remains open: no strategic decision from Ableton is awaited. B1 is not authorized.
+>
+> There is no public FINAL release of Bridge.
+<!-- plain:end -->
+
 **BRIDGE-010, 11 dicembre: DONE / ECHO TECHNICAL ACCEPTED / OWNER ACCEPTED, M5 Testing, qualified scope.** Nuova baseline di sviluppo 1.3 Testing · Stateless Controls & Color (M5); smoke creativo Matte 5/5 PASS riferito, incluso mapping manuale LFO. Mirror v1.0 (46 file) resta il rollback immediato. Preservare Project Resources del 10 dicembre e il suo perimetro di portabilità, B1, C/A/B, 006 e 1.3 sigillata. La build resta CANDIDATE.
 
 Bridge conserva nel progetto Ableton le revisioni dei tool confermati con LOAD. Più Set nello stesso progetto condividono la stessa revisione. Save As in un altro progetto crea una copia indipendente. DOWNLOAD, UPDATE e UPDATE ALL alimentano la libreria generale. Il musicista sceglie quando attivare la revisione con LOAD, attraverso il preflight B1. Se il candidato è in attesa o viene rifiutato, il modulo attivo, i valori Live e il recall restano disponibili.

@@ -17,8 +17,19 @@ HOLD rimosso dall'owner. Design P2-C2 pronto (`DESIGN-P2-C2.md`). Decisioni owne
 3. formato rapporto: JSON machine-readable + Markdown leggibile; PDF solo su richiesta.
 Prossimo gate: mandato esecutivo con ambito e gate G0–G9. Nessuna implementazione autorizzata da questa nota.
 
-
 # Bench4B — Stato
+
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> **Event in brief:** The benchmark is at candidate 0.4.4 and is to be prepared: the next step is BENCH-001, the design of the A/B comparison inside Observer.
+>
+> What works: the core is in C++17 with a C interface and a SwiftUI shell; on two Macs of different architectures, 24/24 real exports were run.
+>
+> What is not proven: the A/B comparisons on CONSEQUENCE OF TIME are descriptive, they do not prove causality per device, and repeatability has not been proven.
+>
+> There is no public FINAL release.
+<!-- plain:end -->
 
 **Baseline documentale:** 22/11/2026 (checkpoint, non verifica live attuale). **Build:** 0.4.4 CANDIDATE. **Stato lavoro di riferimento:** TO_PREPARE.
 

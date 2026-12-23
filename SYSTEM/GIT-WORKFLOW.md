@@ -1,5 +1,17 @@
 # Git, versioning e rilascio
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> Main is the authoritative source; work is done on isolated branches. A branch is deleted only after integration and positive verification, never if it contains unmerged work or a necessary rollback.
+>
+> Versioning MAJOR.MINOR.PATCH with the phase (STAGING/CANDIDATE/PENDING/FINAL) as separate metadata, not a suffix. A sealed artifact is never overwritten with the same name/version: a new bump is needed. The governance version changes for norms, not for ordinary diaries.
+>
+> PR in Draft before GO. Before merge, documentary CI SUCCESS and the trusted receipt on the current base/head are needed, distinct from CI. Declared roles: OWNER, OWNER_DELEGATED, canonical internal collaboration Codex/Echo/INTERNAL, single agent NONE_DECLARED; mixed or external cases in review. Owner merge; post-merge and release promotion are distinct. Private proofs do not go in public manifests.
+>
+> Actions runtime: for the DES JS workflows, Node 24 is declared with updated Actions, without suppressing warnings; the rule applies only to the DES, not to the product repos. Continuity rules: the PR and the commit/tag preserve traceability even if the temporary branch is deleted; do not enable automatic deletion as a substitute for post-merge verification; forbid force-push and deletion of main, verifying the protections actually active separately.
+<!-- plain:end -->
+
 - Main è fonte autorevole; branch isolati per modifiche e review. Eliminazione solo dopo integrazione e verifica positiva, mai per lavoro non integrato o rollback necessario.
 - MAJOR.MINOR.PATCH, fase separata; nuovo identificativo per modifica a un artefatto sigillato. Non rinominare retroattivamente versioni. PATCH correzione compatibile, MINOR funzionalità compatibile, MAJOR incompatibilità. Versione governance cambia per norme, non per diari ordinari.
 - PR Draft prima del GO. Nel DES storico, manifest `mandates/pr-<NUMERO>.json` sulla revisione esatta secondo policy 2.3 vigente; nel nuovo DES, [Attribution Policy 1.0](ATTRIBUTION/POLICY.md) dalla verifica del merge di attivazione 0.4.0. Prima del merge verificare la ricevuta fidata sul base/head corrente, distinta dalla CI documentale; adozione produttiva AG-04 separata. Executor reale: OWNER / BeerBelgio oppure OWNER_DELEGATED; collaborazione interna canonica Codex, Echo e INTERNAL; singolo agente NONE_DECLARED. Casi misti/esterni o ambigui in review; non dichiarare INTERNAL per terzi. Validare attivazione, base, lineage, head e CI definitivo SUCCESS (non skipped). Merge owner; post-merge e promozione release distinti. Non pubblicare prove private in manifest pubblico: applicare lo schema minimo e conservare separatamente le evidenze.

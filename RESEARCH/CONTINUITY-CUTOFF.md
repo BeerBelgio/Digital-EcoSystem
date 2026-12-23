@@ -1,5 +1,17 @@
 # AG-04a — Continuità storica e cutoff candidato
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> Contract proposal for historical continuity (AG-04a), not an activation. It distinguishes two boundaries, not a single date: the DESp history of recovery #119, frozen and not to be reopened, and the new public DES (repository ID 1478953693), whose normative boundary is the activation merge #7 of 01/12/2026 11:04:15 UTC, with verified signature and post-merge CI SUCCESS.
+>
+> The identities of the sources are to be reconciled per event (public DES, INDEX, B4~M4L, HUB, DataBrag, DiGEST), without rewriting original keys or hashes. The graph of merge #7 contains 14 commits: the two initial ones have the same bootstrap tree, so they are not two units of creative work. PR #1–#5 and #7 and release 0.3.0 are pre-activation facts to be kept in a separate review, without retroactive manifests.
+>
+> Proposed method: private comparison index by (event type, source identity, native ID), comparison by sets and not by dates, separation between acquired facts, eligibility and authorized projection. An event detected late may precede the checkpoint and must be kept with its time.
+>
+> Subsequent gates: AG-03b (first automatic receipt), AG-04b (comparison per event, mapping, overlap, late arrival, conflicts), AG-04c (importable baseline, idempotent adoption, last-good and rollback). The subsequent outcome records AG-04 accepted in private for the first adoption only: no new whitelist, adoption or publication.
+<!-- plain:end -->
+
 **Stato:** proposta di contratto e ricognizione read-only, non attivazione di acquisizione o adozione. Baseline osservata il 01/12/2026. La [Policy 1.0](../SYSTEM/ATTRIBUTION/POLICY.md) è attiva per la verifica delle PR; il credito produttivo resta sospeso. I confini qui proposti richiedono accettazione e prova di equivalenza prima del cutover.
 
 ## Due confini, non una data globale

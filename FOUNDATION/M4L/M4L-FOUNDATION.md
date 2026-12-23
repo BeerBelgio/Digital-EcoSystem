@@ -1,5 +1,21 @@
 # M4L Device Foundation
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> Scope: native-first, custom when needed. Independent devices, with this Foundation as the single source and explicit motivated exceptions; no mandatory shared code. The states PROPOSTA / APPROVATA / SUPERATA are distinct from the verifications (LIVE, STATICAMENTE, NEL RIFERIMENTO, DA VERIFICARE, NON FUNZIONANTE, SUPERATO): a decision is not a PASS.
+>
+> Interface and patcher: documented live.* controls, no fake UI, minimal UI by default (G-010), Presentation without clipping. Mandatory online HELP (H-001) with a recognizable `?` button and checkpoints H1–H4 (presence, real click in Live, URL, device-specific content) evaluated on the AMXD actually delivered: static verification does not prove the click.
+>
+> Parameters and engine: stable Live identity (F-010), unique Long/Scripting Name, declared range and default, mapping, automation, Remote/Mod, persistence after save/reopen and multiple instances verified. Separate audio-rate, control-rate and UI; history and lifecycle per instance require specific gates.
+>
+> Portability and distribution: three mandatory gates before publication - Runtime, Portability (second machine, exact customer package, real User Library) and Redistribution (rights on the components actually included) - plus HELP H-001. Freeze is a mechanism, not a proof of portability or a permission. The preferred installation is zero-setup (single AMXD or clean folder), with only approved exceptions; a test on one machine does not prove universal support (Intel, Apple Silicon and Windows require distinct evidence).
+>
+> Implementative independence (owner decision 01/12): for the proprietary stock derivations incorporated, the main path is replacement with original BeerBelgio implementations, without subordinating it to a future Ableton authorization. Do not copy, translate or further adapt the stock components; derive the specifications from product contracts, observable behavior and documented APIs. Read-only audit, specification and GO for the isolated derivative, verifications and rollback: the implementations remain separate from the individual products.
+>
+> Progressive compliance G-011: apply the requirements throughout development, report shortcomings immediately and report only the open points; before the release the entire list of mandatory requirements is re-examined on the final artifact. The Dependency Registry collects reusable observations: entries F-001–F-009 remain PROPOSTA, not new standards.
+<!-- plain:end -->
+
 ## Ambito e gerarchia
 Native-first, custom when necessary. Device indipendenti; specifiche di prodotto e AGENTS locali rinviano a Foundation unica, deroghe esplicite e motivate. Sorgente e test attestano il comportamento; non assumere le astrazioni interne Ableton come API pubbliche. G-002/G-009: workspace e laboratorio separati, baseline e archivio utili; niente migrazioni/cancellazioni non autorizzate. Nessun codice condiviso obbligatorio.
 

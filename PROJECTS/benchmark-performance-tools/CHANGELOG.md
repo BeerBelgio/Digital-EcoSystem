@@ -1,5 +1,15 @@
 # Changelog — Benchmark & Performance Tools
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> History from 0.1.0 LAB to 0.4.4 candidate (22/11/2026).
+>
+> Latest event: UX direction of the guided A/B comparison in Observer approved, implementation not authorized. 0.4.4 reports 24 real sessions (20 VALID, 4 voluntary PARTIAL) with verified JSON/CSV schema; P2-C1 produced two COT pairs of 60 s with conditions confirmed by the operator, descriptive results and not causality per device.
+>
+> It is not a release nor a count of acquired events.
+<!-- plain:end -->
+
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
 
 ## 2026-11-22

@@ -1,5 +1,15 @@
 # Roadmap dell'ecosistema
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> It is the roadmap of the whole ecosystem: for each project it says where it stands and what the next condition is. INDEX is at 0.23.0 FINAL with benchmark 0.4.0; Bridge is at 1.3 Testing sealed, with B0 to reconcile before B1; DataBrag is at 0.8.0 public candidate; DiGEST is at 0.14.0 STAGING/PARTIAL.
+>
+> The historical DES is frozen and with Actions disabled. The DES release is 0.4.0, governance 0.4.1 is in force and the production cutover is in HOLD.
+>
+> The following sections are historical checkpoints (Semantic Flow, Studio 03/05, Garden convergence, next M4L cycle): they contain decisions and limits already recorded, not new activities.
+<!-- plain:end -->
+
 | Percorso | Stato / prossima condizione |
 |---|---|
 | INDEX | 0.27.0 FINAL / AFE, Benchmark 0.4.2 (58 tool) preservato; porting e CF-001 separati |
