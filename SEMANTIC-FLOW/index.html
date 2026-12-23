@@ -248,6 +248,27 @@ body[data-orient="portrait"] .atlas-key{display:none}
 .brand{align-items:center}
 .brand>div:last-child{display:flex;flex-direction:column;justify-content:center}
 .brand h1{margin-bottom:-6px}
+
+/* r8: legend as a popover including the trail; header midline alignment. */
+#legendBox{position:relative}
+#mode,#orientation,#language,#atlasOptions>summary,#legendBox>summary{background:transparent;border:2px solid var(--fg);border-radius:9px;padding:6px 12px;min-height:38px;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;font-size:13px}
+#legendBox>summary{list-style:none;cursor:pointer}
+#legendBox>summary::-webkit-details-marker{display:none}
+#legendBox .legend-body{position:absolute;right:0;top:calc(100% + 6px);z-index:30;display:flex;flex-direction:column;gap:12px;padding:12px;min-width:min(340px,calc(100vw - 24px));background:var(--panel);border:1px solid var(--line);border-radius:10px;box-shadow:0 6px 24px #0003}
+#legendBox:not([open]) .legend-body{display:none}
+#legendBox .atlas-key{position:static;display:flex;flex-wrap:wrap;gap:8px 12px;padding:0;background:transparent;border:0;pointer-events:auto;font-size:11px}
+#legendBox .atlas-trail{border:0;padding:0;margin:0;display:block}
+#legendBox #trail{flex-wrap:wrap;gap:4px}
+.atlas-meta:empty{display:none}
+.brand{align-items:center}
+.brand>div:last-child{display:flex;flex-direction:column;justify-content:center;gap:0}
+.brand h1{margin:0;line-height:1.05}
+.brand p{line-height:1.15}
+header{align-items:center}
+
+#legendBox .atlas-key{align-items:center}
+#legendBox .icon-button svg{width:16px;height:16px}
+#legendBox .icon-button{min-height:0;height:26px;width:26px;flex:0 0 auto}
 </style></head><body data-theme="night" class="atlas-page">
 <header><div class="brand"><div class="brand-symbol"><img id="desLogo" alt="Digital EcoSystem" ><span id="brandFallback" hidden>DES</span></div><div><h1>Semantic Flow</h1><p>Mappatura semantica del Digital EcoSystem.</p></div></div><div class="header-right"><div class="tools"><button id="mode" aria-pressed="false">Mappa completa</button><button id="orientation">Orientamento: Auto</button><details id="legendBox"><summary>Legenda</summary><div class="legend-body"></div></details><details id="atlasOptions"><summary aria-label="Options" title="Options"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"></path><circle cx="16" cy="7" r="2"></circle><circle cx="8" cy="17" r="2"></circle></svg></summary><section class="atlas-controls" aria-label="Controlli atlante"><div class="find"><label for="find">Trova nella mappa</label><input id="find" type="search" placeholder="Nome, ID, percorso…" autocomplete="off"><div id="results" hidden></div></div><button id="theme">Notte</button><div class="zoom-controls"><button id="fit">Inquadra mappa</button><button id="minus" aria-label="Riduci zoom">−</button><output id="zoomLevel">—</output><button id="plus" aria-label="Aumenta zoom">+</button></div><label>Profondità <select id="depth"><option value="1">1 · Ingressi</option><option value="2">2 · Progetti e sezioni</option><option value="3" selected>3 · Documenti e attività</option></select></label><label><input id="shortcuts" type="checkbox" checked> Scorciatoie</label><label><input id="references" type="checkbox" checked> Riferimenti</label><details id="probePanel"><summary>Posizioni</summary><p class="probe-hint">Trascina una bolla sulla mappa per spostarla con il suo sottoalbero (solo desktop). Le posizioni restano al refresh.</p><textarea id="probeOut" rows="4" readonly aria-label="JSON delle posizioni rispetto a Projects"></textarea></details></section></details><button id="language" lang="en">English</button></div></div></header>
 <div class="atlas-meta"><nav class="atlas-trail" aria-label="Percorso gerarchico"><div id="trail"></div></nav>
@@ -774,7 +795,7 @@ function relPos(id){const p=positions.get(id),o=positions.get('projects');return
 function saveProbe(){try{localStorage.setItem('sf-atlas-probe',JSON.stringify({v:2,horizontal:probeH,vertical:probeV}));}catch{}}
 function syncProbe(){if(!ready)return;const t=$('probeOut');if(document.activeElement!==t)t.value=JSON.stringify({horizontal:probeH,vertical:probeV},null,0);}
 const lockBtn=$('lockPositions');function applyLock(){lockBtn.setAttribute('aria-pressed',String(positionsLocked));const label=positionsLocked?'Sblocca posizioni':'Blocca posizioni';lockBtn.setAttribute('aria-label',label);lockBtn.title=label;try{localStorage.setItem('sf-atlas-lock',positionsLocked?'1':'0');}catch{}}lockBtn.onclick=()=>{positionsLocked=!positionsLocked;applyLock();};applyLock();
-const orientBtn=$('orientation'),orientLabel=()=>{const t=lang==='en'?{auto:'Orientation',horizontal:'Landscape',vertical:'Portrait'}:{auto:'Orientamento',horizontal:'Orizzontale',vertical:'Verticale'};orientBtn.textContent=t[orientation];};orientBtn.onclick=()=>{orientation=({auto:'horizontal',horizontal:'vertical',vertical:'auto'})[orientation];try{localStorage.setItem('sf-atlas-orientation',orientation);}catch{}orientLabel();layoutKey='';filter();fit();};orientLabel();document.getElementById('language').onclick=()=>{lang=lang==='it'?'en':'it';try{localStorage.setItem('sf-atlas-lang',lang);}catch{}translateChrome();if(selected&&$('detail').open){const keep=selected;closePanel();openNode(keep);}};
+const orientBtn=$('orientation'),orientLabel=()=>{const eff=orientWide()?'horizontal':'vertical',t=lang==='en'?{horizontal:'Landscape',vertical:'Portrait'}:{horizontal:'Orizzontale',vertical:'Verticale'};orientBtn.textContent=t[eff];};orientBtn.onclick=()=>{orientation=orientWide()?'vertical':'horizontal';try{localStorage.setItem('sf-atlas-orientation',orientation);}catch{}orientLabel();layoutKey='';filter();fit();};orientLabel();document.getElementById('language').onclick=()=>{lang=lang==='it'?'en':'it';try{localStorage.setItem('sf-atlas-lang',lang);}catch{}translateChrome();if(selected&&$('detail').open){const keep=selected;closePanel();openNode(keep);}};
 const panelResize=$('panelResize'),detail=$('detail');
 try{const w=localStorage.getItem('sf-atlas-panel-width');if(w)detail.style.setProperty('--panel-width',w+'px');}catch{}
 if(panelResize)panelResize.addEventListener('pointerdown',e=>{if(!matchMedia('(min-width:851px)').matches)return;e.preventDefault();const move=ev=>{const w=Math.max(340,Math.min(innerWidth-220,innerWidth-ev.clientX));detail.style.setProperty('--panel-width',w+'px');};const up=()=>{window.removeEventListener('pointermove',move);try{localStorage.setItem('sf-atlas-panel-width',String(parseInt(detail.style.getPropertyValue('--panel-width'))));}catch{}};window.addEventListener('pointermove',move);window.addEventListener('pointerup',up,{once:true});});
@@ -784,4 +805,6 @@ async function boot(){try{const runtime=!embedded||!embedded.graph;const [g,l]=r
 // Pure layout/model access for local qualification only, no remote writes.
 window.SFAtlasTest=Object.freeze({build,layout,validate});boot();
 })();
+
+{const body=document.querySelector('#legendBox .legend-body');if(body){const key=document.getElementById('atlasLegend'),trail=document.querySelector('.atlas-trail');if(key)body.append(key);if(trail)body.append(trail);}}
 </script></body></html>
