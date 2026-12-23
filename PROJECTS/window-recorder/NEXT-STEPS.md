@@ -3,20 +3,18 @@
 <!-- plain:begin -->
 > **In plain words** (English, non-normative) · revised 2026-12-23
 >
-> Next action WR-001: define the next winREC mandate (owner MATTE, TO_PREPARE, LOW).
+> WR-001 closed (23/12): the known-signal controlled capture PASSED - buffer verified positive before a single export, RIFF and payload consistent. The marker chain is also qualified: residual jitter is sub-vector and non-accumulating, accepted by the owner. Enforce sample-rate concordance (buffer aligned with the MSP clock) before ARM.
 >
-> Proposed micro-gate: count → record → buffer → writewave chain, with a known signal and the buffer verified before export. The marker chain is qualified (23/12): timepoint → click~ → record~ → buffer~ works; residual jitter is sub-vector and non-accumulating, accepted by the owner. Enforce sample-rate concordance (buffer aligned with the MSP clock) before ARM; do not repeat the sealed 24/11 run.
->
-> Controlled capture gate: STOP transport, known non-zero float signal, observe ARM/sync and at least two direct samples in the buffer before writewave; single export only after a positive buffer, comparing RIFF and payload. A specific GO is required.
+> Next action: define the next technical mandate (owner MATTE).
 <!-- plain:end -->
 
-## Azione immediata — WR-001 / Definizione del prossimo mandato winREC
+## Azione immediata — WR-001 / Definizione del prossimo mandato
 - **Owner:** MATTE · **Stato:** TO_PREPARE · **Priorità:** LOW.
 
-WR-001 — micro-gate catena count~/record~/buffer~/writewave con segnale noto e lettura del buffer prima dell’export. La catena marker è qualificata il 23/12 (`MARKERS_PARTIAL` accettato): non ripetere la prova sigillata del 24/11. Prerequisito: SR concordante (`buffer~` allineato al clock MSP) prima di ARM.
+WR-001 cattura controllata a segnale noto: **PASS** il 23/12/2026 (buffer positivo prima dell’export, unico export, RIFF/payload coerenti; dettagli nel progetto winREC). Catena marker qualificata il 23/12 (`MARKERS_PARTIAL` accettato, jitter sub-vector non cumulativo). Prerequisito operativo dichiarato: SR concordante (`buffer~` allineato al clock MSP).
 
-Non costituisce GO esecutivo. Verificare lo stato corrente e le autorizzazioni prima di agire.
+Prossimo passo: definire il prossimo mandato tecnico con l’owner. Non costituisce GO esecutivo.
 
-### Gate cattura controllata
+### Gate cattura controllata (eseguito 23/12/2026: PASS)
 
-Trasporto STOP; SR concordante (`buffer~` allineato al clock MSP); segnale float noto nonzero, osservare ARM/sync e almeno due campioni diretti nel buffer prima del writewave; export unico solo dopo buffer positivo, confrontare RIFF/payload. Isolare cattura da writer; nessun nuovo marker o playback musicale, nessun tuning retroattivo. Gate e prova reale richiedono GO specifico.
+Trasporto STOP; SR concordante; segnale float noto nonzero; buffer letto prima del `writewave`; unico export solo a buffer positivo; RIFF/payload confrontati. Nessun playback musicale, nessun tuning retroattivo.
