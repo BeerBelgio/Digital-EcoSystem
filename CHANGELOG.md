@@ -130,7 +130,7 @@ Ricostruzione del nucleo DES pubblico: Foundation e governance comuni, diari con
 - D5: comunicazione comprensibile e mandato/dossier cumulativi, con gate e responsabilità owner invariati. Candidata 0.4.3 limitata a questa revisione, soggetta ad accettazione e merge owner; non attiva né modifica la separata candidata recovery 0.4.2. Control Room e schema preservati. Nota DES Starter di sola fattibilità.
 - Riscontri DES #32 nei diari; fasi e ID invariati. D1 e richiesta owner di rimozione footer LIVE pianificate per la finestra DiGEST S3. Nessun cambio del codice dei motori, release, dispatch, nuovo credito o autorizzazione produttiva implicita.
 
-## Edizione documentale 0.6.0 — Patrimony & Shiny Cleanup, 22/12/2026 (preparazione release)
+## Edizione documentale 0.6.0 — Patrimony & Shiny Cleanup, 22–23/12/2026 (preparazione release)
 
 - MC02 Patrimony su otto indicatori; Garden editoriale con leggibilità migliorata e tabella canonica sul profilo.
 - Shiny Cleanup strutturale consolidato; DataBrag #46 qualificata e integrata, ultimo Garden integro. Riferimenti produttivi PR43 ancora da riallineare una sola volta dopo le PR documentali coordinate. Nessun nuovo dispatch autorizzato da questa edizione.
@@ -139,6 +139,14 @@ Ricostruzione del nucleo DES pubblico: Foundation e governance comuni, diari con
 - Preparazione coordinata DataBrag 0.11.0 e DiGEST 0.17.0 come pre-release sorgente; B4~M4L 0.13.4 come PATCH del solo sito. Pubblicazione owner separata dopo verifica produttiva e dei rispettivi gate. Governance 0.4.1 in vigore, candidate 0.4.2/0.4.3 e policy di attribuzione invariate.
 
 - DATABRAG-002 e DIGEST-002: presa d’atto esplicita di Matte il 22/12/2026, OWNER ACCEPTED / DONE sulle prove originali. Fasi CANDIDATE/STAGING preservate; validatore Control Room corretto per il perimetro di lavoro DONE senza attività aperte, requisito FINAL per COMPLETED invariato. Nessun nuovo stato o task. Roadmap riallineata alle release già pubblicate e alle quattro revisioni integrate; rilascio e rebind ancora HOLD.
+
+### Aggiornamento 23/12/2026
+
+- Semantic Flow/ATLAS r2 integrato come frontend consultivo del DES pubblico (#41, #42), con redirect dalla root del sito; shell runtime sul grafo pubblico (#45). Rifiniture UI (#47–#49): wordmark e favicon, fili più sottili, legenda elastica a gruppi con percorso, viste Atlas/Livelli, orientamento orizzontale/verticale, posizioni owner persistenti per vista, popover ancorato al pulsante Legenda, toggle Scorciatoie/Riferimenti funzionanti.
+- “In plain words” (#50): sintesi inglesi non normative dentro 61 documenti fra i marker `plain:begin` e `plain:end`; la shell le legge dalla fonte e sono rimossi il deposito parallelo `plain.json` e lo step di filtro. Il validatore controlla marker bilanciati, intestazione e contenuto.
+- CORE skills: registrate le evidenze tabletop del 22/12 sull’host M5 Formula 1, distinte da Endurance; catalogo e stato per host aggiornati senza migrazioni automatiche.
+- Governance: revisione 0.4.4 candidata (rigore di contesto) dichiarata in README e WORKFLOW; 0.4.1 resta in vigore, 0.4.2/0.4.3 candidate preservate. Nessuna attivazione.
+- Progetti: ripresa dei diari Bench4B e winREC; revisione dell’evidenza del catalogo skills.
 
 ## 23/12/2026 — Rigore di contesto / revisione normativa 0.4.4 candidata
 
