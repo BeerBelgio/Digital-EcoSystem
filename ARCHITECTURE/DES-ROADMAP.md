@@ -5,7 +5,7 @@
 >
 > It is the roadmap of the whole ecosystem: for each project it says where it stands and what the next condition is. INDEX is at 0.23.0 FINAL with benchmark 0.4.0; Bridge is at 1.3 Testing sealed, with B0 to reconcile before B1; DataBrag is at 0.8.0 public candidate; DiGEST is at 0.14.0 STAGING/PARTIAL.
 >
-> The historical DES is frozen and with Actions disabled. The DES release is 0.4.0, governance 0.4.1 is in force and the production cutover is in HOLD.
+> The historical DES is frozen and with Actions disabled. The latest published DES release is 0.5.0, with 0.6.0 in preparation; governance 0.4.1 is in force and the production cutover is in HOLD.
 >
 > The following sections are historical checkpoints (Semantic Flow, Studio 03/05, Garden convergence, next M4L cycle): they contain decisions and limits already recorded, not new activities.
 <!-- plain:end -->
@@ -17,16 +17,16 @@
 | [DataBrag](../PROJECTS/databrag/STATUS.md) | 0.10.0 pre-release pubblicata; sorgente 0.11.0 integrata, release HOLD; MC01 R2 e MC02 Patrimony LIVE; DATABRAG-002 DONE, fase CANDIDATE preservata |
 | [DiGEST](../PROJECTS/digest/STATUS.md) | 0.16.0 pre-release pubblicata; sorgente 0.17.0 integrata, release HOLD; Garden 8/8 LIVE, DIGEST-002 DONE, fase STAGING preservata; Evolution/Workbench/labor limae HOLD |
 | DES storico | Recovery #119 chiuso, checkpoint congelato, Actions disabilitate; Garden storico preservato come rollback, sostituito dall'edizione FC08 |
-| DES/DESp | Release DES 0.5.0 pubblicata; edizione documentale 0.6.0 integrata, release HOLD; governance 0.4.1 in vigore, 0.4.2/0.4.3 candidate; Standing 03 MERGES/DES fino al 09/01/2027 16:47:24 UTC; AG-04 preservato |
+| DES/DESp | Release DES 0.5.0 pubblicata; edizione documentale 0.6.0 integrata, release HOLD; governance 0.4.1 in vigore, 0.4.2/0.4.3/0.4.4 candidate; Standing 03 MERGES/DES fino al 09/01/2027 16:47:24 UTC; AG-04 preservato |
 | [B4~M4L](../PROJECTS/b4-m4l/STATUS.md) | 0.13.3 FINAL pubblicata; 0.13.4 PATCH documentale del sito integrata, rilascio dopo verifica Pages; nessuna promozione device |
 | Licenze / pipeline | Studio 05, AG-01/02/03 CLOSED/PASS; Policy 1.0 attiva; [AG-04 continuità](../RESEARCH/CONTINUITY-CUTOFF.md) ACCEPTED_PRIVATE nel perimetro approvato; revisione Foundation 0.4.1 (efficace dopo merge owner), Attribution Policy 1.0 invariata |
 | Research | Creative Chronicle solo dopo Bridge; integrazione INDEX/DiGEST dopo DiGEST pubblico e LIVE; R3 differito |
 
-Ordine corrente concordato con owner (22/12/2026): MC02 Patrimony, readiness Garden 8/8 e Shiny Cleanup strutturale consolidati; release DES 0.5.0, DataBrag 0.10.0 e DiGEST 0.16.0 già pubblicate. Le quattro nuove revisioni documentali/sorgente sono integrate; prima della pubblicazione resta il riallineamento tecnico coordinato, un solo Intake autorizzato e readback di snapshot, ricevuta e Garden. Pubblicazione delle quattro release solo dopo tale verifica e i rispettivi gate (una sorgente armata alla volta ove previsto; readback per ciascuna). Nessun credito anticipato o nuova autorità. Semantic Flow/ATLAS ed Evolution/Workbench/labor limae restano in HOLD fino a nuova decisione owner. Nessuna nuova attività censita o data obbligatoria.
+Ordine corrente concordato con owner (22/12/2026): MC02 Patrimony, readiness Garden 8/8 e Shiny Cleanup strutturale consolidati; release DES 0.5.0, DataBrag 0.10.0 e DiGEST 0.16.0 già pubblicate. Le quattro nuove revisioni documentali/sorgente sono integrate; prima della pubblicazione resta il riallineamento tecnico coordinato, un solo Intake autorizzato e readback di snapshot, ricevuta e Garden. Pubblicazione delle quattro release solo dopo tale verifica e i rispettivi gate (una sorgente armata alla volta ove previsto; readback per ciascuna). Nessun credito anticipato o nuova autorità. Semantic Flow/ATLAS è integrato come frontend consultivo pubblico; Evolution/Workbench/labor limae restano in HOLD fino a nuova decisione owner. Nessuna nuova attività censita o data obbligatoria.
 
 ## Ricerca interna — Semantic Flow
 
-[Semantic Flow](../RESEARCH/SEMANTIC-FLOW.md) è il futuro portale consultivo interno al DES pubblico, non un progetto censito separato. SF-A0 concluso; LAB 0.1–0.4.1 OWNER ACCEPTED nei rispettivi perimetri, SF-A3 chiuso sperimentale. SF-A4 / LAB 0.5 candidata: refresh controllato e replay verificati nativamente Intel sullo snapshot pubblico originale; nuovo pin reale, browser senza cache e difetto intermittente mobile simple-layout da verificare. A4 integrazione, revisione UI/UX, QA e pubblicazione richiedono i gate successivi. Decisione owner 11/12: Semantic Flow e ATLAS in HOLD fino alla conclusione del ripristino Garden. Nessun nuovo cantiere o modifica a Control Room, metriche o governance per questo filone.
+[Semantic Flow](../RESEARCH/SEMANTIC-FLOW.md) è il futuro portale consultivo interno al DES pubblico, non un progetto censito separato. SF-A0 concluso; LAB 0.1–0.4.1 OWNER ACCEPTED nei rispettivi perimetri, SF-A3 chiuso sperimentale. SF-A4 / LAB 0.5 candidata: refresh controllato e replay verificati nativamente Intel sullo snapshot pubblico originale; nuovo pin reale, browser senza cache e difetto intermittente mobile simple-layout da verificare. A4 integrazione, revisione UI/UX, QA e pubblicazione richiedono i gate successivi. Decisione owner 11/12: Semantic Flow e ATLAS in HOLD fino alla conclusione del ripristino Garden. Il 23/12 ATLAS r2 è stato integrato nel DES pubblico come frontend consultivo; restano aperti i gate di verifica mobile, cross-browser e accessibilità. Nessun nuovo cantiere o modifica a Control Room, metriche o governance per questo filone.
 
 ## Consolidamento operativo — 11/12/2026
 
