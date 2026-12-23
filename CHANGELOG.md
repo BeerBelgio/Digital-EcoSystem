@@ -144,3 +144,8 @@ Ricostruzione del nucleo DES pubblico: Foundation e governance comuni, diari con
 
 - [WORKFLOW](SYSTEM/WORKFLOW.md#rigore-di-contesto): caricare le fonti autorevoli prima di agire, non colmare per ipotesi termini o regole non definiti, lavorare in step verificabili con output mirati per non esaurire il contesto. Rinvio in [AGENTS](AGENTS.md) alla sezione.
 - Revisione di governance 0.4.4 candidata, numerazione confermata dall'owner il 23/12/2026, soggetta ad accettazione e merge owner (non attiva le candidate recovery 0.4.2 e communication 0.4.3). Nessuna release, cutover, nuovo credito o modifica ai prodotti.
+
+## 23/12/2026 — Rigore di contesto nei progetti
+
+- [PROJECTS](PROJECTS/README.md): la regola si applica a ogni progetto, presente e futuro, con rinvio alla fonte unica in [WORKFLOW](SYSTEM/WORKFLOW.md#rigore-di-contesto); [_TEMPLATE/NEXT-STEPS](PROJECTS/_TEMPLATE/NEXT-STEPS.md) la eredita per i nuovi progetti. Nessun AGENTS.md duplicato per progetto.
+- Schema, marker del parser, fasi, stati e ID dei progetti invariati.
