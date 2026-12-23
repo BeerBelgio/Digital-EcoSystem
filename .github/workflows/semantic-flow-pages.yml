@@ -1,0 +1,54 @@
+# Refresh incrementale di Semantic Flow (attivo).
+# A ogni push su main: grafo dalla revisione corrente (scripts/semantic-flow/prepare.py),
+# lock derivato (make-lock.py), pubblicazione su Pages della shell runtime
+# (SEMANTIC-FLOW/index.html legge graph.json, source-lock.json e i documenti).
+# Le sintesi vivono nei documenti (blocco plain:begin/end), non in un deposito separato.
+name: semantic-flow-pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - name: Generate graph from this revision
+        run: |
+          mkdir -p "$RUNNER_TEMP/parser" "$RUNNER_TEMP/site"
+          cp scripts/semantic-flow/prepare.py "$RUNNER_TEMP/parser/"
+          python3 "$RUNNER_TEMP/parser/prepare.py" --repo . --commit "$GITHUB_SHA"
+          cp "$RUNNER_TEMP/parser/graph.json" "$RUNNER_TEMP/site/graph.json"
+      - name: Derive source lock
+        run: python3 scripts/semantic-flow/make-lock.py --graph "$RUNNER_TEMP/site/graph.json" --out "$RUNNER_TEMP/site/source-lock.json"
+      - name: Assemble site
+        run: cp SEMANTIC-FLOW/index.html "$RUNNER_TEMP/site/index.html"
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

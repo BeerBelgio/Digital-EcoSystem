@@ -1,0 +1,13 @@
+{
+  "schema": "DES_ATTRIBUTION_V1",
+  "repository_id": 1478953693,
+  "pull_request": 19,
+  "mandate_ref": "DES-MO01-B4-M4L-20261210",
+  "executor_role": "OWNER_DELEGATED",
+  "executors": [
+    "Echo"
+  ],
+  "collaboration": "NONE_DECLARED",
+  "acceptance": "OWNER_AUTHENTICATED_MERGE",
+  "scope": "EXACT_PR_HEAD"
+}

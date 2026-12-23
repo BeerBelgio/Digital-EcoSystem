@@ -1,0 +1,14 @@
+{
+  "schema": "des-recovery-sources/1",
+  "activation": {
+    "commit": "96829eb679768ca219ec3be127faf20d59a4d153",
+    "at": "2026-12-01T11:04:15Z"
+  },
+  "probe": 436849470,
+  "sources": [
+    {"id": "1478953693", "locator": "BeerBelgio/Digital-EcoSystem", "project": "digital-ecosystem", "kinds": ["commit", "release", "pr"], "pages": null},
+    {"id": "1383674086", "locator": "BeerBelgio/index-html", "project": "index-html", "kinds": ["commit", "release", "run"], "pages": 365848393},
+    {"id": "1366402920", "locator": "BeerBelgio/beerbelgio.github.io", "project": "hub-sonodgtl", "kinds": ["commit", "release", "run"], "pages": 355928915},
+    {"id": "1427040556", "locator": "BeerBelgio/b4-m4l", "project": "b4-m4l", "kinds": ["commit", "release", "run"], "pages": 390569397}
+  ]
+}

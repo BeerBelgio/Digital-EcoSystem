@@ -1,0 +1,11 @@
+# DES — Notice
+
+DES (Digital EcoSystem) is an independent documentary and operational coordination system by Matteo Belgiovine / BeerBelgio, developed with AI assistance. Copyright claims and license grants apply only where rights exist and are held or lawfully grantable.
+
+The [LICENSE](LICENSE.md) defines the exact scope: original documentation CC BY-NC-SA 4.0; the five named infrastructure scripts and four named regression-test files MIT; wordmark and distinctive visual identity reserved. Third-party names, trademarks, references and excerpts remain subject to applicable rights. No affiliation or endorsement is implied.
+
+The DataBrag-derived MC01 components retain their separate terms and Required Notice as described in the [MC01 provenance notice](SYSTEM/ATTRIBUTION/MC01/v1/NOTICE.md).
+
+Independent software and artistic outputs have their own licensing and distribution terms; public changelogs and documentation do not grant rights to the products. DESp is outside this distribution. See [Rights & Licensing](LICENSING/README.md) for the ecosystem register. Documentary CI is operational. Attribution verification is distinct from productive adoption; no acquisition or Garden cutover is implied.
+
+Semantic Flow is an internal research and development line, not an independent product release. The owner has selected PolyForm Noncommercial 1.0.0 for its future original software; exact scope and notices will be defined before integration/distribution. No software grant is activated by this notice. Existing MIT infrastructure, CC BY-NC-SA documentation, upstream terms and reserved brand rights remain unchanged. See [Semantic Flow](RESEARCH/SEMANTIC-FLOW.md).

@@ -1,0 +1,45 @@
+# Trusted pre-merge declaration verification; not a required status check.
+name: Validate DES attribution
+on:
+  pull_request_target:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+  workflow_dispatch:
+    inputs:
+      number:
+        description: Open internal Ready PR number
+        required: true
+        type: string
+      head:
+        description: Full expected PR head SHA
+        required: true
+        type: string
+permissions:
+  contents: read
+  pull-requests: read
+jobs:
+  probe:
+    # Never allocate a runner for drafts or external contributions. Skipped is not PASS.
+    if: >-
+      github.ref == 'refs/heads/main' && github.actor_id == '310602177' &&
+      (github.event_name == 'workflow_dispatch' ||
+      (github.event.pull_request.draft == false &&
+       github.event.pull_request.head.repo.id == 1478953693 &&
+       github.event.pull_request.user.id == 310602177))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.11'
+      - name: Verify declaration using trusted main
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROBE_NUMBER: ${{ inputs.number || github.event.pull_request.number }}
+          PROBE_HEAD: ${{ inputs.head || github.event.pull_request.head.sha }}
+        run: python3 -B scripts/probe_attribution.py

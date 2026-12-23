@@ -1,0 +1,14 @@
+{
+  "schema": "DES_ATTRIBUTION_V1",
+  "repository_id": 1478953693,
+  "pull_request": 11,
+  "mandate_ref": "DES-DIGEST-DATABRAG-20261201",
+  "executor_role": "OWNER_DELEGATED",
+  "executors": [
+    "Codex",
+    "Echo"
+  ],
+  "collaboration": "INTERNAL",
+  "acceptance": "OWNER_AUTHENTICATED_MERGE",
+  "scope": "EXACT_PR_HEAD"
+}
