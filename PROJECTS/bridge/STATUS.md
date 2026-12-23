@@ -10,6 +10,17 @@ build_ref: "1.3 Testing · Stateless Controls & Color (M5)"
 next_action: "BRIDGE-011 — Qualificare history per istanza con Feedback e Melt"
 ---
 
+## Sviluppi 22-23/12/2026
+
+Registrazione degli sviluppi; la candidata corrente non è fissata perché cambia rapidamente.
+
+- Host adapter: harness PASS (6 check); nativo M5 parziale (INDEX PROJECT RESOURCES risolto). Osservatore del trasporto e fallback standalone non testati esplicitamente.
+- Allineamento INDEX: multipass 1-3 pass, FX seriali, BG opzionale; parity harness PASS (37 probe stateless, history A/B, serial, BG).
+- Dual FX: motore, banco A+B e UI in harness; UI nativa provata dall'owner su M5. Parity nativa di pixel: NOT_RUN.
+- BG: UI nel device verificata nativamente dall'owner (layout 5 colonne). Equivalenza pixel: harness.
+- BRIDGE-011 OWNER ACCEPTED il 22/12 nel perimetro qualificato (riferimento M5). Questa nota non qualifica i residui.
+- Residui dichiarati: HELP H4; Intel PENDING; UPDATE/UPDATE ALL e rete offline; wet host (non presente); parity nativa multipass/serial/Dual FX; rerun nativo M5 come evidenza formale; pausa prolungata/limite texture.
+
 # Bridge — Stato
 
 <!-- plain:begin -->
