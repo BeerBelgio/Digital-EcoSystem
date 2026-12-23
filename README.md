@@ -37,7 +37,6 @@ Tutte le attività aperte, ordinate per priorità, progetto e ID. UNVERIFIED ind
 |---|---|---|---|---|---|---|
 | HIGH | In pausa | [BRIDGE-003](PROJECTS/bridge/NEXT-STEPS.md) | [Bridge](PROJECTS/bridge/STATUS.md) | MATTE / ECHO | — | Diritti e decisione di distribuzione |
 | MEDIUM | Pronto per Codex | [BRIDGE-011](PROJECTS/bridge/NEXT-STEPS.md) | [Bridge](PROJECTS/bridge/STATUS.md) | CODEX | UNVERIFIED | Qualificare history per istanza con Feedback e Melt |
-| MEDIUM | Da preparare | [INDEX-002](PROJECTS/index-html/NEXT-STEPS.md) | [INDEX HTML](PROJECTS/index-html/STATUS.md) | MATTE → CODEX | S | Valutare il mandato CF-001 |
 | LOW | Da preparare | [WR-001](PROJECTS/window-recorder/NEXT-STEPS.md) | [Window Recorder](PROJECTS/window-recorder/STATUS.md) | MATTE | S | Definizione del prossimo mandato |
 | UNVERIFIED | Da preparare | [BENCH-001](PROJECTS/benchmark-performance-tools/NEXT-STEPS.md) | [Benchmark & Performance Tools](PROJECTS/benchmark-performance-tools/STATUS.md) | MATTE / ECHO | UNVERIFIED | progettazione P2-C2 A/B guidata dentro Observer |
 | UNVERIFIED | Da preparare | [COT-003](PROJECTS/consequence-of-time/NEXT-STEPS.md) | [CONSEQUENCE OF TIME](PROJECTS/consequence-of-time/STATUS.md) | MATTE / ECHO | UNVERIFIED | Preparare R0 audit stock e percorso originale |
@@ -74,11 +73,11 @@ Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordi
 
 ## 04 / DEVELOPMENT ACTIVITY
 
-**10** progetti censiti · **6** attività aperte con ID · **10** schede con build_ref valorizzato · **4** progetti con una GitHub Release esplicita nei diari.
+**10** progetti censiti · **5** attività aperte con ID · **10** schede con build_ref valorizzato · **4** progetti con una GitHub Release esplicita nei diari.
 
 build_ref valorizzato è un indicatore documentale esistente, non un conteggio di build verificate. La definizione di artefatto identificato resta da approvare.
 
-**Impronta fonti dashboard (SHA-256):** a472519dc1da. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
+**Impronta fonti dashboard (SHA-256):** a557719cf970. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
 
 Cicli di feedback, tempo di sviluppo e token: **non misurati**. Nessun dato privato viene esportato su profili pubblici.
 

@@ -1,13 +1,13 @@
 ---
 project: "INDEX HTML"
 phase: "FINAL"
-work_state: "TO_PREPARE"
+work_state: "DONE"
 next_owner: "MATTE"
 priority: "MEDIUM"
 effort: "S"
-observed_at: "2026-12-16"
+observed_at: "2026-12-23"
 build_ref: "0.27.0 FINAL / Benchmark 0.4.2 (58 tool)"
-next_action: "INDEX-002 — Valutare il mandato CF-001"
+next_action: "Nessuna attività aperta nel perimetro documentato."
 ---
 
 ## INDEX-002 chiusa · 23/12/2026
