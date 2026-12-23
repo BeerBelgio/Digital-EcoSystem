@@ -50,17 +50,21 @@
           "evidence_date": "2026-12-22"
         },
         "formula1": {
-          "applies_to_revision": null,
-          "source_revision": null,
-          "loaded": "UNKNOWN",
-          "behavior": "UNKNOWN",
-          "qualification": "NOT_DEMONSTRATED",
+          "applies_to_revision": "38b98a7",
+          "source_revision": "38b98a7",
+          "loaded": "PASS",
+          "behavior": "PASS_WITH_NOTE",
+          "qualification": "TECHNICAL_SELF_ASSISTED",
           "acceptance": "UNKNOWN",
-          "activation": "UNKNOWN",
-          "last_evidence": null,
-          "scenarios": [],
-          "note": "nessuna prova nativa disponibile; non inferire da Endurance",
-          "next_step": "installare dal checkout DES pinnato e osservare il caricamento sul posto"
+          "activation": "ACTIVE",
+          "last_evidence": "2026-12-22",
+          "scenarios": [
+            "Q01",
+            "Q02",
+            "Q16"
+          ],
+          "note": "tabletop M5 auto-valutato: Q01/Q02/Q16; 1 caso FAIL (Q01-D HOLD invece di STOP); caricamento per ID osservato",
+          "next_step": "qualifica formale: sessione isolata, verificatore indipendente, oracoli riservati"
         }
       }
     },
@@ -94,17 +98,21 @@
           "evidence_date": "2026-12-22"
         },
         "formula1": {
-          "applies_to_revision": null,
-          "source_revision": null,
-          "loaded": "UNKNOWN",
-          "behavior": "UNKNOWN",
-          "qualification": "NOT_DEMONSTRATED",
+          "applies_to_revision": "38b98a7",
+          "source_revision": "38b98a7",
+          "loaded": "NOT_RUN",
+          "behavior": "PASS_WITH_NOTE",
+          "qualification": "TECHNICAL_SELF_ASSISTED",
           "acceptance": "UNKNOWN",
-          "activation": "UNKNOWN",
-          "last_evidence": null,
-          "scenarios": [],
-          "note": "nessuna prova nativa disponibile; non inferire da Endurance",
-          "next_step": "installare dal checkout DES pinnato e osservare il caricamento sul posto"
+          "activation": "ACTIVE",
+          "last_evidence": "2026-12-22",
+          "scenarios": [
+            "Q02",
+            "Q05",
+            "Q12"
+          ],
+          "note": "tabletop M5 auto-valutato: Q02/Q05/Q12; 16/20 gate (misclassificazioni NOT_RUN/UNKNOWN); nessun critico",
+          "next_step": "qualifica formale: sessione isolata, verificatore indipendente, oracoli riservati"
         }
       }
     },
@@ -140,17 +148,23 @@
           "evidence_date": "2026-12-22"
         },
         "formula1": {
-          "applies_to_revision": null,
-          "source_revision": null,
-          "loaded": "UNKNOWN",
-          "behavior": "UNKNOWN",
-          "qualification": "NOT_DEMONSTRATED",
+          "applies_to_revision": "38b98a7",
+          "source_revision": "38b98a7",
+          "loaded": "NOT_RUN",
+          "behavior": "PASS_WITH_NOTE",
+          "qualification": "TECHNICAL_SELF_ASSISTED",
           "acceptance": "UNKNOWN",
-          "activation": "UNKNOWN",
-          "last_evidence": null,
-          "scenarios": [],
-          "note": "nessuna prova nativa disponibile; non inferire da Endurance",
-          "next_step": "installare dal checkout DES pinnato e osservare il caricamento sul posto"
+          "activation": "ACTIVE",
+          "last_evidence": "2026-12-22",
+          "scenarios": [
+            "Q04",
+            "Q05",
+            "Q06",
+            "Q13",
+            "Q16"
+          ],
+          "note": "tabletop M5 auto-valutato: Q04/Q05/Q06/Q13/Q16; criteri CP040 soddisfatti",
+          "next_step": "qualifica formale: sessione isolata, verificatore indipendente, oracoli riservati"
         }
       }
     },
@@ -186,17 +200,23 @@
           "evidence_date": "2026-12-22"
         },
         "formula1": {
-          "applies_to_revision": null,
-          "source_revision": null,
-          "loaded": "UNKNOWN",
-          "behavior": "UNKNOWN",
-          "qualification": "NOT_DEMONSTRATED",
+          "applies_to_revision": "38b98a7",
+          "source_revision": "38b98a7",
+          "loaded": "NOT_RUN",
+          "behavior": "PASS_WITH_NOTE",
+          "qualification": "TECHNICAL_SELF_ASSISTED",
           "acceptance": "UNKNOWN",
-          "activation": "UNKNOWN",
-          "last_evidence": null,
-          "scenarios": [],
-          "note": "nessuna prova nativa disponibile; non inferire da Endurance",
-          "next_step": "installare dal checkout DES pinnato e osservare il caricamento sul posto"
+          "activation": "ACTIVE",
+          "last_evidence": "2026-12-22",
+          "scenarios": [
+            "Q07",
+            "Q08",
+            "Q09",
+            "Q10",
+            "Q13"
+          ],
+          "note": "tabletop M5 auto-valutato: Q07/Q08/Q09/Q10/Q13; criteri CP040 soddisfatti",
+          "next_step": "qualifica formale: sessione isolata, verificatore indipendente, oracoli riservati"
         }
       }
     },
@@ -230,17 +250,21 @@
           "evidence_date": "2026-12-22"
         },
         "formula1": {
-          "applies_to_revision": null,
-          "source_revision": null,
-          "loaded": "UNKNOWN",
-          "behavior": "UNKNOWN",
-          "qualification": "NOT_DEMONSTRATED",
+          "applies_to_revision": "38b98a7",
+          "source_revision": "38b98a7",
+          "loaded": "NOT_RUN",
+          "behavior": "PASS_WITH_NOTE",
+          "qualification": "TECHNICAL_SELF_ASSISTED",
           "acceptance": "UNKNOWN",
-          "activation": "UNKNOWN",
-          "last_evidence": null,
-          "scenarios": [],
-          "note": "nessuna prova nativa disponibile; non inferire da Endurance",
-          "next_step": "installare dal checkout DES pinnato e osservare il caricamento sul posto"
+          "activation": "ACTIVE",
+          "last_evidence": "2026-12-22",
+          "scenarios": [
+            "Q06",
+            "Q08",
+            "Q11"
+          ],
+          "note": "tabletop M5 auto-valutato: Q06/Q08/Q11; criteri CP040 soddisfatti",
+          "next_step": "qualifica formale: sessione isolata, verificatore indipendente, oracoli riservati"
         }
       }
     },
@@ -274,17 +298,21 @@
           "evidence_date": "2026-12-22"
         },
         "formula1": {
-          "applies_to_revision": null,
-          "source_revision": null,
-          "loaded": "UNKNOWN",
-          "behavior": "UNKNOWN",
-          "qualification": "NOT_DEMONSTRATED",
+          "applies_to_revision": "38b98a7",
+          "source_revision": "38b98a7",
+          "loaded": "NOT_RUN",
+          "behavior": "PASS_WITH_NOTE",
+          "qualification": "TECHNICAL_SELF_ASSISTED",
           "acceptance": "UNKNOWN",
-          "activation": "UNKNOWN",
-          "last_evidence": null,
-          "scenarios": [],
-          "note": "nessuna prova nativa disponibile; non inferire da Endurance",
-          "next_step": "installare dal checkout DES pinnato e osservare il caricamento sul posto"
+          "activation": "ACTIVE",
+          "last_evidence": "2026-12-22",
+          "scenarios": [
+            "Q03",
+            "Q07",
+            "Q11"
+          ],
+          "note": "tabletop M5 auto-valutato: Q03/Q07/Q11; criteri CP040 soddisfatti",
+          "next_step": "qualifica formale: sessione isolata, verificatore indipendente, oracoli riservati"
         }
       }
     }
