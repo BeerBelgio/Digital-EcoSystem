@@ -81,3 +81,9 @@ Raccogliere in un solo mandato le operazioni coerenti e in un solo dossier autor
 ## Continuità e fonti autorevoli
 
 READ: consultare main corrente e schede/specifiche pertinenti. DO: soltanto perimetro autorizzato; attività in attesa restano tracciate. REPORT: delta breve, build, prove, blocchi, prossima azione e impatti cross-project. UPDATE: integrare confrontando revisione remota corrente; Codex locale prepara o interviene solo su mandato. La funzione MAINTENENCE non è una seconda governance. Distinguere diario e sorgenti; DEVICE-SPEC o specifica equivalente resta autorevole sul comportamento tecnico. Non sovrascrivere handoff più recenti; mantenere precedente FINAL distinta, riferire gli impatti dal progetto di origine senza propagazioni automatiche.
+
+## Rigore di contesto
+
+Prima di agire, caricare le fonti autorevoli pertinenti (AGENTS, STATUS, NEXT-STEPS, governance in SYSTEM, skill disponibili) invece di ricostruire regole da chat precedenti. Se un termine, un acronimo o una regola non è definito in una fonte autorevole, non colmarlo per ipotesi: segnalarlo e chiedere. Distinguere sempre ciò che è stato letto da ciò che è stato interpretato.
+
+Per lavori lunghi, procedere in step verificabili con output mirati: elenchi ricorsivi completi e risposte prolisse esauriscono i limiti del contesto interrompendo il lavoro. Filtrare le ricerche, consegnare risultati parziali utili e conservare lo stato in documenti riprendibili. Un limite raggiunto va dichiarato, non mascherato da lavoro concluso.
