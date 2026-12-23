@@ -5,7 +5,7 @@
 >
 > History of the research gates from October to 23/12/2026.
 >
-> Latest event (23/12): G1-TIME-MARKERS reconstructed; MARKERS_PARTIAL with sub-vector, non-accumulating jitter, accepted by the owner. No rate drift measured. Next gate: known capture → buffer → WAV in STOP, with sample-rate concordance.
+> Latest event (23/12): G1-TIME-MARKERS reconstructed; MARKERS_PARTIAL with sub-vector, non-accumulating jitter, accepted by the owner. No rate drift measured. WR-001 known-signal controlled capture PASSED (buffer verified before a single export).
 >
 > Before: Gate A static ALS PASS, Gate B complete acquisition but relative method FAIL at phase edges and absolute BLOCKED, read-audit with READ_RESPONSE_PARTIAL. A failure does not cancel the synthetic I/O or ALS proofs already concluded in their scopes.
 <!-- plain:end -->
@@ -14,6 +14,7 @@ Cronologia consolidata del progetto; non costituisce una nuova release o un cont
 
 ## 2026-12-23
 - G1-TIME-MARKERS ricostruito dal metodo congelato e dal device sorgente recuperato (31 oggetti/21 cavi). Nuova prova: `MARKERS_PARTIAL` accettato dall'owner (A). Jitter sub-vector ~0,7 ms non cumulativo; span 28 quarti −1 campione, nessuna deriva. Prerequisito: `buffer~` allineato al clock MSP.
+- WR-001 cattura controllata a segnale noto: PASS. CHECK.wav 5 s 4ch 44100; canali 1-3 noti costanti, pilota contiguo; buffer pre-export positivo, unico export, RIFF/payload coerenti.
 
 ## 2026-11-24
 - G1-TIME-MARKERS-01 MARKERS_INCONCLUSIVE: WAV 4ch all-zero e RIFF incoerente; non prova timing. Prossimo gate cattura nota → buffer → WAV in STOP.
