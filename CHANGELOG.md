@@ -139,3 +139,8 @@ Ricostruzione del nucleo DES pubblico: Foundation e governance comuni, diari con
 - Preparazione coordinata DataBrag 0.11.0 e DiGEST 0.17.0 come pre-release sorgente; B4~M4L 0.13.4 come PATCH del solo sito. Pubblicazione owner separata dopo verifica produttiva e dei rispettivi gate. Governance 0.4.1 in vigore, candidate 0.4.2/0.4.3 e policy di attribuzione invariate.
 
 - DATABRAG-002 e DIGEST-002: presa d’atto esplicita di Matte il 22/12/2026, OWNER ACCEPTED / DONE sulle prove originali. Fasi CANDIDATE/STAGING preservate; validatore Control Room corretto per il perimetro di lavoro DONE senza attività aperte, requisito FINAL per COMPLETED invariato. Nessun nuovo stato o task. Roadmap riallineata alle release già pubblicate e alle quattro revisioni integrate; rilascio e rebind ancora HOLD.
+
+## 23/12/2026 — Rigore di contesto / revisione normativa 0.4.4 candidata
+
+- [WORKFLOW](SYSTEM/WORKFLOW.md#rigore-di-contesto): caricare le fonti autorevoli prima di agire, non colmare per ipotesi termini o regole non definiti, lavorare in step verificabili con output mirati per non esaurire il contesto. Rinvio in [AGENTS](AGENTS.md) alla sezione.
+- Revisione di governance 0.4.4 candidata, numerazione confermata dall'owner il 23/12/2026, soggetta ad accettazione e merge owner (non attiva le candidate recovery 0.4.2 e communication 0.4.3). Nessuna release, cutover, nuovo credito o modifica ai prodotti.
