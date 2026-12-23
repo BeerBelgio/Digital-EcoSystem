@@ -3,17 +3,17 @@
 <!-- plain:begin -->
 > **In plain words** (English, non-normative) · revised 2026-12-23
 >
-> Next action INDEX-002: evaluate the CF-001 mandate, which remains the only open ID with unchanged identity. Owner: MATTE → CODEX, state TO_PREPARE.
+> No open immediate action: INDEX-002 is closed (CF-001 diagnosed and fixed in Cellular Field v1.6).
 >
 > The 0.23.0 / Benchmark 0.4.0 cycle is concluded: preserve baseline and OpenMosh provenance, no new benchmark without concrete regression or engine change.
 >
 > Bridge handoff delivered: porting and host certification are separate. Two FX in the same layer remain HOLD.
 <!-- plain:end -->
 
-## Azione immediata — INDEX-002 / Valutare il mandato CF-001
-- **Owner:** MATTE → CODEX · **Stato:** TO_PREPARE · **Priorità:** MEDIUM.
+## Chiuso — INDEX-002 / Valutare il mandato CF-001 · 2026-12-23
+- **Esito:** CF-001 diagnosticato (precisione float dell'hash GLSL su GPU Intel) e corretto in Cellular Field v1.6 ([index-html PR #36](https://github.com/BeerBelgio/index-html/pull/36) mergiata). Su M5 il difetto non si manifesta. Workaround storico: Playground o Bridge su Intel.
 
-INDEX-002 / CF-001 resta aperto con identità invariata.
+INDEX-002 chiusa: CF-001 diagnosticato e corretto; nessun nuovo ID aperto.
 
 ### Priorità operativa INDEX (non nuovo ID censito)
 
