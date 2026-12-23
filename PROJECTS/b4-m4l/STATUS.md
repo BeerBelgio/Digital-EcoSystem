@@ -12,6 +12,16 @@ next_action: "Nessuna attività aperta nel perimetro documentato."
 
 # B4~M4L — Stato
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> B4~M4L is at build 0.13.3 FINAL and the documented work is concluded: no open activity.
+>
+> The documentation site is self-contained and PR #8 is merged; the HELP verification of CONSEQUENCE OF TIME 0.1.7 was done according to the owner.
+>
+> There are no new site activities. The baseline is a checkpoint of 20/11/2026, not a live verification of today.
+<!-- plain:end -->
+
 ## Checkpoint 22/12/2026 — preparazione 0.13.4
 
 Consolidamento documentale e manutenzione del sito successiva alla 0.13.3: Open Graph, navigazione e HELP Bridge/COT già registrati; [PR #14](https://github.com/BeerBelgio/b4-m4l/pull/14) allineamento diritti e README. [PR #15](https://github.com/BeerBelgio/b4-m4l/pull/15) integrata: 0.13.4 PATCH del solo sito, release HOLD fino alla verifica Pages e ai gate coordinati; nessuna promozione o distribuzione device. La 0.13.3 resta la baseline FINAL pubblicata a questa data.

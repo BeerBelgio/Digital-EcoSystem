@@ -1,5 +1,15 @@
 # Changelog — Window Recorder
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> History of the research gates from October to 24/11/2026.
+>
+> Latest event: G1-TIME-MARKERS-01 MARKERS_INCONCLUSIVE - the 4-channel WAV is all zero and the RIFF is inconsistent, so it does not prove timing. Next gate: known capture → buffer → WAV in STOP.
+>
+> Before: Gate A static ALS PASS, Gate B complete acquisition but relative method FAIL at phase edges and absolute BLOCKED, read-audit with READ_RESPONSE_PARTIAL. A failure does not cancel the synthetic I/O or ALS proofs already concluded in their scopes.
+<!-- plain:end -->
+
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
 
 ## 2026-11-24

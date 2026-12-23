@@ -1,5 +1,15 @@
 # Changelog — Bridge
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> History from the October baseline to 01/12/2026. 1.3 Testing is sealed: 5 UI, adjacent Support, functional Intel accepted, while User Library and independent hash are not proven.
+>
+> Latest events: implementative independence approved (stock audit in the future B0, BRIDGE-003 open, no change to 1.3 nor B1 authorization); INDEX 0.23.0 / Benchmark 0.4.0 FINAL handoff with read-only B0 survey and local verification of the derivative still to be completed.
+>
+> The consolidated technical details are not new events: BRIDGE-006/007/008 accepted in their respective perimeters, API v2 `fragment-webgl2` not supported by the host, redistribution rights UNKNOWN.
+<!-- plain:end -->
+
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
 
 ## 2026-12-11

@@ -1,5 +1,17 @@
 # Cross-repo attribution
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> Study on the attribution of events across different repositories, without automatic attribution and without extending the MERGES metric: registry by repository ID and keys repo+PR+event, common engine but specific evidence.
+>
+> Historical results: C2a 42/42 INDEX events identified (33 branch commits, 4 signed owner merges, 4 successful deploys, 1 release); C2b 17/17 expected cases with a reproduced time gap; C2c 22/22 on fixtures, with B2 (receipt on private issue) still to be examined; C2d 20/20 synthetic, real proof to be authorized. The Git signature alone does not prove temporal precedence.
+>
+> Types of proof required: A (commitment in the final commit), B1 (run/job anchored to an immutable commit, exact head and time before the merge), B2 (receipt on an authorized private issue, server time, binding repo/PR/head, nonce, lineage and owner merge). None is yet adopted for all repos; B2 is not an independent cryptographic attestation.
+>
+> Candidate gate of the new DES: separate declaration, pre-merge validation and post-merge adoption; the verifier comes from a trusted base and reads the candidate as data, without executing it. Policy 2.3 of the historical DES is not automatically active on the new ID: a new normative decision is needed. AG-01 local, AG-02 closed (Draft #6 without merge, one SUCCESS run and one expected FAILURE), AG-03a activated with #7, AG-03b/04 with #8: the production contract is not yet qualified.
+<!-- plain:end -->
+
 C0/C2a: 42/42 eventi INDEX identificati nel perimetro storico, nessuna attribuzione automatica. Registry per ID repository e chiavi repo+PR+event; engine comune, evidenza specifica; nessuna estensione automatica della metrica MERGES. C2b: 17/17 casi attesi, gap temporale riprodotto; firma Git non prova da sola precedenza temporale. C2c: 22/22 casi attesi su fixture; B2 (ricevuta su issue privata) direzione da approfondire, A commitment fallback e B1 run/job solo se riusabile. Exact head, lineage, identità attore, autorizzazione, tempo server, no replay; edit/delete, ambiguità e stesso secondo → review. C2d: 20/20 sintetici, prova reale da autorizzare. Non fabbricare mandati retroattivi.
 
 PR esterna reale INDEX #16: preservare provenienza, commit e merge distinti; contributo esterno non è credito personale. Striature nel nucleo pertinente solo da prova verificata, senza promessa di identità complessiva del Garden in presenza di altre attività. Policy 2.3 corrente invariata; il motore generico DataBrag non decide l'attribuzione.

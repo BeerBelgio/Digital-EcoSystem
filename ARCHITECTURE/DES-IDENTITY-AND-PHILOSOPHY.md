@@ -1,5 +1,17 @@
 # Identity & Philosophy
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> It is the operating memory of the BeerBelgio digital ecosystem: not a place to duplicate everything, but where to keep what one cannot afford to forget.
+>
+> Five responsibilities: Governance (how we work), Operations (on what), Research & Labs (what we explore), Evidence (on which proofs), Roadmap (what we intend to develop). The Control Room tells the state, the Garden tells the growth. Tools and agents change; knowledge remains under the owner's control and the DES provides agents with the necessary context.
+>
+> Growth, transformation and regeneration: facts and provenance are kept, distinguishing verified deletion, observed absence and correction. History of facts, artistic memory of the renderer and simulated time are distinct; a new work can reproduce the verified history or migrate explicitly without deleting it. No automatic reinterpretation of the history.
+>
+> Conceptual note (not an official claim): music can generate images not only from sound but from the history of its creation; any observable process can become the material of a work, keeping observation, interpretation and representation distinct.
+<!-- plain:end -->
+
 The operating memory of the BeerBelgio digital ecosystem.
 
 Not a place to duplicate everything I do, but a place to preserve everything I cannot afford to forget.

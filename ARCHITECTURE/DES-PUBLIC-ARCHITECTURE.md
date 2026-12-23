@@ -1,5 +1,17 @@
 # Architettura di destinazione
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> Roles: owner and Echo classify and update the sources, Codex executes delimited mandates. The new public DES is the center of governance, Foundation, documentation and shareable flows; DESp is the versioned private extension (only what is not publishable, without a second governance, Control Room or Actions by default, with agent access only if authorized). DataBrag and DiGEST are independent software, not subfolders or mandatory dependencies.
+>
+> Semantic Flow is an internal research line: authoritative documentary sources → derived and reconstructible semantic index → consultative frontend. Identity, relations and provenance are independent of graphical geography; no second governance, new repository or mandatory dependency on the engines, and no access to DESp. Lock and index are in staging outside the tree to avoid self-reference; integration and deployment are authorized separately.
+>
+> The flow is Owner and Echo → classification/review → public DES and DESp → DataBrag → authorized projection → DiGEST → Garden LIVE. The new DES will contribute with new eligible events; DESp remains outside future ordinary collection, preserving past facts, with distinct source ID, cutoff and bootstrap deduplication and no retroactive change.
+>
+> Documentary publication is separate from cutover: the new DES is public since 01/12/2026 with the documentary release 0.3.0, without replacing the Garden or transferring the engines. The historical recovery is completed and verified; DESp is frozen with Actions disabled and the historical renderer remains preserved until an accepted cutover.
+<!-- plain:end -->
+
 Owner ed Echo classificano e aggiornano le fonti; Codex esegue mandati delimitati. DES pubblico nuovo, con storico pulito, è centro di governance, Foundation, documentazione e flussi condivisibili. DESp è l'estensione privata versionata dell'attuale repository: solo informazioni utili non pubblicabili, niente seconda governance, Control Room o Actions per default. Accesso degli agenti solo autorizzato. DataBrag e DiGEST sono software indipendenti, non sottocartelle o dipendenze obbligatorie.
 
 [Semantic Flow](../RESEARCH/SEMANTIC-FLOW.md) è una linea di ricerca interna al DES pubblico: fonti documentali autorevoli → Semantic Index derivato e ricostruibile → frontend consultivo. Identità, relazioni e provenienza indipendenti dalla geografia grafica. Nessuna seconda governance, nuova repository o dipendenza obbligatoria dai motori; nessun accesso DESp. SF-A3 accettato nel perimetro sperimentale; SF-A4 refresh controllato verificato sul pin pubblico originale, nuovo snapshot e browser senza cache da qualificare. Lock e indice derivati previsti insieme in staging esterno al tree sorgente per evitare autoriferimento; nessun refresh implicito. Integrazione applicativa e deployment da autorizzare separatamente.

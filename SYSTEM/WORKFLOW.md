@@ -1,5 +1,21 @@
 # Metodo operativo
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> Operating method of the DES: the owner decides priorities, approvals and acceptances; Echo does analysis, design, development and verification where it is reproducible; Codex receives delimited assignments. They are not mandatory phases in series and are assigned by capability, environment, risk, cost and authorization.
+>
+> Cycle: intake → source and pin → perimeter and criteria → isolated candidate → relevant tests → review → owner decision → authorized integration → post-integration verification → diary. Each mandate states model, effort and motivation.
+>
+> Distinct states: for builds STAGING, CANDIDATE, PENDING, FINAL (separate version number); for activities TO_PREPARE, READY_FOR_CODEX, IN_CODEX, CODEX_DELIVERED_REVIEW, AWAITING_MATTE_TEST, FEEDBACK_READY, PAUSED, DONE/COMPLETED. DONE of an activity is not FINAL of the product; static PASS is not a native test; FAIL, BLOCKED, NOT_RUN and UNKNOWN do not become PASS by omission.
+>
+> Preservation before privacy: integrate legacy knowledge into current documents, without a second governance or redundant copies; preserve authoritative sources, proofs, oracles, checkpoints and rollback. A normative update is operational only after approval and authorized publication.
+>
+> In mandates and handoffs intended for an agent, the 'Recommended AI configuration' is stated (model, reasoning, why), with the minimum sufficient level. Prefer reversible setups and compatible environments, without silent installations or global changes.
+>
+> The rest of the document details: commands of the local Control Room (build_dashboard, --check, test), minimal pipeline of read-only documentary CI with a separate attribution gate, proportionality of verifications, rules of 'Understandable communication' (write for those who must understand or decide, in Italian toward Matte and in English toward the outside), and continuity of authoritative sources (consult main, act only within the perimeter, report delta, proofs, blocks, next action).
+<!-- plain:end -->
+
 ## Responsabilità e assegnazione
 Owner: priorità, approvazioni e collaudi reali. Echo: analisi, progettazione, sviluppo e verifica dove riproducibili, documentazione. Codex: incarichi delimitati, soprattutto workspace, applicazioni native e hardware. Non sono fasi obbligatorie in serie. Assegnare per capacità, ambiente, rischio, costo, autorizzazione. L'indisponibilità di un agente non blocca attività indipendenti.
 

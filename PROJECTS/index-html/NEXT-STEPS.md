@@ -1,5 +1,15 @@
 # INDEX HTML — Prossimi passi
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> Next action INDEX-002: evaluate the CF-001 mandate, which remains the only open ID with unchanged identity. Owner: MATTE → CODEX, state TO_PREPARE.
+>
+> The 0.23.0 / Benchmark 0.4.0 cycle is concluded: preserve baseline and OpenMosh provenance, no new benchmark without concrete regression or engine change.
+>
+> Bridge handoff delivered: porting and host certification are separate. Two FX in the same layer remain HOLD.
+<!-- plain:end -->
+
 ## Azione immediata — INDEX-002 / Valutare il mandato CF-001
 - **Owner:** MATTE → CODEX · **Stato:** TO_PREPARE · **Priorità:** MEDIUM.
 

@@ -1,5 +1,15 @@
 # winREC / Window Recorder — Roadmap
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> Goal: independent offline recorder (optional Bridge interface), manual START/END in bars, target 4K60 primary and 1080p30 secondary, without persistent PNG sequences. Audio/encoder and portability to be verified.
+>
+> Approved requirements D-01–D-14 (26/10): export the ideal performance written in Arrangement, not the preview; manual START/END sufficient for the MVP; repeatable initial state and canonical step distinct from FPS; cover all influential controls; first circumscribed export then progressive complexity; cut at the musical boundary with approved CFR rule.
+>
+> Distinguish the different time domains (musical position, sample, event instant, simulation step, frame grid). The next test remains controlled capture: the previous all-zero WAV does not authorize new marker tests. No offline rendering or encoder is qualified.
+<!-- plain:end -->
+
 Recorder offline indipendente, eventuale interfaccia Bridge opzionale, START/END manuali in battute, 4K60 target primario e 1080p30 secondario, niente sequenze PNG persistenti. Audio/encoder e portabilità da verificare.
 
 Non equivale a funzionalità implementate o mandato.

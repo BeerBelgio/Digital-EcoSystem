@@ -1,5 +1,15 @@
 # Changelog — B4~M4L
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> Project history, from 0.13.1 to 0.13.3 FINAL (23/10/2026) up to the documentary alignments of November.
+>
+> Latest events: PR #8 of alignment after the Bridge/COT navigation; HELP COT H4 accepted according to the owner, without promoting device 0.1.7. The DES-F web QA is acquired and the remaining observations were accepted without reopening the FINAL 0.13.3.
+>
+> It is not a new release nor a count of acquired events.
+<!-- plain:end -->
+
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
 
 ## 2026-12-22

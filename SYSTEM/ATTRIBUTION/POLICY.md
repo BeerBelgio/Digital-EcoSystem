@@ -1,5 +1,17 @@
 # DES Attribution Policy 1.0
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> This is the DES Attribution Policy 1.0 (governance version 0.4.0), valid only for the new public DES, repository ID 1478953693. It takes effect after owner acceptance and verification of the activation merge with two parents and a verified GitHub signature. The PR that introduces it is bootstrap.
+>
+> Ordinary procedure: Draft with a numbered manifest, Ready, documentary CI and receipt of the trusted workflow `attribution-probe.yml` both SUCCESS on the same base/head. Draft, fork, mixed contributions or ambiguous identities do not produce an adoptable PASS; a skipped job is not PASS. The verification is procedural: it is not a required check nor branch protection.
+>
+> The merge must be by the owner, authenticated and signed, with two parents (base and head verified). Squash, rebase, unclear co-authors and ambiguous cases go to review: the merge is an acceptance, not proof of the material author.
+>
+> AG-03 introduces the procedure and the pre-merge receipt, not a writer. AG-04 is a separate gate (trusted proof after activation and before merge, verifier identity, digest, lineage, preservation of evidence): a hash does not prove authenticity alone. The eight aggregates, the DESp history and the MERGES perimeter do not change.
+<!-- plain:end -->
+
 **Versione governance 0.4.0. Perimetro:** esclusivamente il nuovo DES pubblico, repository ID 1478953693. Questa candidata entra in vigore solo dopo esplicita accettazione owner e verifica del merge di attivazione a due genitori sul main autorevole, con attore di merge owner verificato da API e firma GitHub verificata. Identificare PR, base, head, merge e blob della policy tramite Git e metadata GitHub; la PR che introduce la policy è bootstrap, non soggetta retroattivamente alla stessa. Nessuna riscrittura dello storico, nessun credito automatico fino ad AG-04.
 
 ## Procedura ordinaria

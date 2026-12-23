@@ -1,5 +1,17 @@
 # Brand Foundation
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> Distinct identities: BeerBelgio (electronic music, sound design, creative instruments), sonoDGTL (digital strategy and marketing consulting), DES (operating memory, not a new music brand). Creative principle: “Fun is a serious thing.”
+>
+> Approved BeerBelgio palette with base black #1C1713, oranges #EC6B2D / #C94B2E / #F28A3D, greens #6A9E5D / #3F7446 / #88B774, bone whites #E8DDC8 and light #EEE7DA.
+>
+> Wordmark: keep the original master as source; light/dark variants only for presentation, same geometry and attribution, passive SVG without binary fonts, with real GitHub light/dark/mobile check before adoption. INDEX, B4~M4L and DiGEST in the next useful cycles, not with standalone PRs; DataBrag already in place; DES with new owner wordmark and hosted verification pending; HUB, signatures and Garden profile excluded.
+>
+> Fonts M PLUS Rounded 1c and Barlow Condensed where documented, respecting licenses and attribution per artifact. The approved copy (bio, Instagram) is the baseline of 22/10/2026, not a proof of what is online. No arbitrary change for uniformity.
+<!-- plain:end -->
+
 BeerBelgio: musica elettronica, sound design, strumenti creativi. sonoDGTL: consulenza indipendente di strategia digitale e marketing. DES: memoria operativa, non un nuovo marchio musicale. Principio creativo: “Fun is a serious thing.”
 
 ## Palette approvata BeerBelgio

@@ -12,6 +12,16 @@ next_action: "Nessuna attività aperta nel perimetro documentato."
 
 # Firme email — Stato
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> Email signatures is at 0.1.2 FINAL and the perimeter was closed by the owner: three official signatures published.
+>
+> Compatibility with undocumented mail clients is not verified.
+>
+> The baseline is a checkpoint of 15/11/2026, not a live verification of today.
+<!-- plain:end -->
+
 **Baseline documentale:** 15/11/2026 (checkpoint, non verifica live attuale). **Build:** 0.1.2 FINAL. **Stato lavoro di riferimento:** COMPLETED.
 
 Tre firme ufficiali pubblicate, perimetro chiuso da owner. Compatibilità client non documentati non verificata.

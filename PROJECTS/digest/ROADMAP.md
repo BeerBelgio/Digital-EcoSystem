@@ -1,5 +1,15 @@
 # DiGEST — Roadmap
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> F0–F4 are closed in the local application perimeter. G Inspector: validation by format, real import only after separate acceptance; approved data preserved without rerender, artistic memory distinct from the counters, missing distinct from zero.
+>
+> DataBrag is an optional source; Chronicle 0.2 is qualified only with stateless fixtures. Real data, stateful Chronicle, recursive forks, preset editing or migration, LIVE writer, historical XML/raster oracle and Garden cutover remain separate. INDEX is PUBLIC but not LIVE.
+>
+> DES convergence: real contract distinct from Chronicle (stable mapping, observations, cycles, state, provenance, coverage, boolean collaborative signal). Eight original nuclei and the current project count are not interchangeable: private Shadow before assisted LIVE, automation and publication separate.
+<!-- plain:end -->
+
 ## Direzione corrente — 22/12/2026
 
 Garden 8/8 LIVE; footer diagnostico rimosso dalla sola resa live e report canonico su tre righe. Sorgente 0.17.0 integrata (#36), release HOLD; applicazione 0.14.0 STAGING/PARTIAL, core 0.13.0 congelato. DIGEST-002 chiusa con presa d’atto owner del ciclo originale. Attendere riallineamento coordinato e readback della nuova pubblicazione; Evolution/Workbench/labor limae HOLD. Nessun nuovo cantiere o GO implicito.

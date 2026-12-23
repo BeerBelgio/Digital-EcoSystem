@@ -1,5 +1,17 @@
 # Data Acquisition Lab — conoscenza consolidata
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> Consolidated knowledge of the Data Acquisition Lab. DataBrag is neutral with respect to the source: facts, identities, observations, receipts, coverage, corrections, verified removals and checkpoints. Full and delta are compared on the same cutoff and on the logical history, not only on the counters. An absence or an API error does not prove a deletion.
+>
+> Key observations: FIRST_OBSERVED does not mean CREATED; UPDATED does not invent intermediate events; REMOVED requires proof; UNREACHABLE is not destruction; uncertain absence is REVIEW_REQUIRED. Append-only adjustments, checkpoint with CAS revision, bootstrap once and reconciliation on anomaly, not new periodicity. Local SQLite does not prove distributed atomicity.
+>
+> E3 recovery studies: E3-A CLOSED/PARTIAL (equivalence on retained data and synthetic tapes, not real coverage); E3-B CLOSED/REVIEW_REQUIRED (16/16 faults intercepted, 14/14 equivalent recoveries, but a counterexample propagated a pre-staged foreign file), with targeted hardening approved and no proof of multi-file atomicity.
+>
+> Pilot P02–P04 on fixtures: simulated measurements (GET and bytes), not network or real billing savings. B03–B05 accepted at pin 0.7.1 in their respective perimeters; B02 BLOCKED QUOTA_DRIFT. B06/B06-B accepted, B06-C0 reuses AG-04 for the Shadow contract: no new acquisition authorized.
+<!-- plain:end -->
+
 DataBrag è source-neutral: fatti, identità, osservazioni, ricevute, coverage, correzioni, rimozioni verificate, checkpoint. Full e delta si confrontano sullo stesso cutoff e sulla storia logica, non solo sui contatori. Assenza o errore API non dimostrano cancellazione. DA-01 distingue current, retained, evidenza e memoria storica. Chronicle 0.2 minimizzato e Consumer Interface non trasferiscono DB privati o token. Adapter opzionali; non incorporare la policy DES nel motore.
 
 Checkpoint storico antecedente a B03–B06 (vedere consolidamento in fondo). Mandato B: regressioni offline e restore verificati nei rispettivi dossier. DB-EVID-001 199/199 offline alla 0.7.0. R1/R1-DIAG e AUTH-ISOLATION conclusi nei loro scope. B02 BLOCKED QUOTA_DRIFT dopo due GET HTTP 200: nessuna baseline o comparazione FULL/DELTA validata. DB-QUOTA-001 D accettato e integrato nella 0.7.1 (vedi checkpoint); REST quota distinta da Actions. Pilot reale, equivalenza Collector, rimozioni reali e distribuzione non dimostrati. Vedi [DataBrag](../PROJECTS/databrag/STATUS.md).

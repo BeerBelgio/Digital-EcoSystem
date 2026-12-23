@@ -1,5 +1,17 @@
 # Web Foundation
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> Independent sites with semantic structure, consistent language/canonical/hreflang, navigation and accessibility. HUB coordinates the sitemap and links to the projects without duplicating the catalogs of the others. Footer, privacy, contacts and rights must describe actual services; no unnecessary tracking or banners; approved copy and social artwork.
+>
+> Quality checklist: desktop/mobile portrait and landscape, touch and pointer, keyboard, contrast, focus, reduced motion, layout shift, cache, images, licensed local fonts, fallback and performance. Distinguish laboratory Lighthouse, PageSpeed and field Core Web Vitals: the presence of a sitemap does not prove indexing. No automatic design change for a score.
+>
+> Isolated preview, test on the exact build, links and regressions before FINAL; do not remove historical fonts or assets without proof of uselessness.
+>
+> Inventory to preserve: HUB/sonoDGTL with M PLUS Rounded 1c; INDEX and B4~M4L with M PLUS Rounded 1c + Barlow Condensed (historical TTFs kept). HUB coordinates the central sitemap; canonical/hreflang verified only on historical samples. The approved exceptions of each site prevail over the common default.
+<!-- plain:end -->
+
 Siti indipendenti con struttura semantica, lingua/canonical/hreflang coerenti, navigazione e accessibilità. HUB coordina sitemap e link ai progetti senza duplicare i rispettivi cataloghi. Footer, privacy, contatti e diritti devono descrivere servizi effettivi. Niente tracking o banner non necessari. Open Graph e anteprime social: copy e artwork approvati, URL assoluti pubblici; verificare piattaforme pertinenti.
 
 Qualità: desktop/mobile portrait/landscape, touch e pointer, tastiera, contrasto, focus, reduced motion, layout shift, cache, immagini, font locali licenziati, fallback e performance. Distinguere Lighthouse di laboratorio, PageSpeed e Core Web Vitals di campo; presenza di sitemap non prova indicizzazione. Nessuna modifica automatica del design per un punteggio. Preview isolata, test su build esatta, link e regressioni prima di FINAL. Non rimuovere font o asset storici senza prova di inutilità. Font e licenze per artefatto in Brand e nelle fonti dei siti.

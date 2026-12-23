@@ -12,6 +12,20 @@ next_action: "INDEX-002 — Valutare il mandato CF-001"
 
 # INDEX HTML — Stato
 
+<!-- plain:begin -->
+> **In plain words** (English, non-normative) · revised 2026-12-23
+>
+> **Event in brief:** Next action INDEX-002: evaluate the CF-001 mandate.
+>
+> INDEX HTML is at 0.23.0 FINAL, with INDEX Benchmark 0.4.0 FINAL; the release is verified on main and PR #16–#20 are merged.
+>
+> What has been proven: 20 original generators and 38 OpenMosh FX with preserved provenance; Global Intel/M5 980/980 each, Serial 172/172 each; dataset of 2,308 records PASS with 58 revisions classified.
+>
+> What is not proven: extended GPU/browser parity, Bridge/FX compatibility, CF-001 and double FX in the same layer remain separate.
+>
+> The results apply to two environments and the FHD60 default: the FPS pipeline is not the FPS monitor.
+<!-- plain:end -->
+
 ## Checkpoint 16/12/2026 — 0.27.0 FINAL
 
 [Release 0.27.0 — Advanced FX Engine](https://github.com/BeerBelgio/index-html/releases/tag/0.27.0) pubblicata il 16/12/2026, tag e main `9fb05db74e4308515f12ff3fe457a9d3240436cf` identici. [Release 0.26.0](https://github.com/BeerBelgio/index-html/releases/tag/0.26.0) pubblicata il 15/12; il nuovo ciclo introduce Ink Fade, Motion Mask, Datamosh e Tracking (massimo 48 target), 20 GEN e 42 FX, editorial v13 (62 tool e 424 controlli). [Note AFE](https://github.com/BeerBelgio/index-html/blob/9fb05db74e4308515f12ff3fe457a9d3240436cf/docs/releases/0.27.0.md) conservano l'intestazione candidata precedente alla promozione. Standalone RC2 12/12 Intel e M5; AFE-MQ-01 408 controlli funzionali PASS, 482/524 confronti pixel PASS e 42 REVIEW (21 duplicati); regressione finale 82/82 exact. Motion Mask I2 con riserva M5 accettata, non parità universale; limite texture 128 MiB, context loss non integralmente qualificato. Generator v1.0, BG e Dual FX preservati. Benchmark 0.4.2 resta a 58 tool e 4.046 osservazioni; i test AFE non sono misure Benchmark. MC02 NO_CREDIT, porting Bridge separato.
