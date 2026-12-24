@@ -5,9 +5,9 @@ work_state: "TO_PREPARE"
 next_owner: "MATTE / ECHO"
 priority: "UNVERIFIED"
 effort: "UNVERIFIED"
-observed_at: "2026-11-22"
+observed_at: "2026-12-22"
 build_ref: "0.4.4 CANDIDATE"
-next_action: "BENCH-001 — progettazione P2-C2 A/B guidata dentro Observer"
+next_action: "BENCH-001 — Preparare il mandato esecutivo P2-C2 per il confronto A/B"
 ---
 
 ## Ripresa 22/12/2026
@@ -20,15 +20,9 @@ Prossimo gate: mandato esecutivo con ambito e gate G0–G9. Nessuna implementazi
 # Bench4B — Stato
 
 <!-- plain:begin -->
-> **In plain words** (English, non-normative) · revised 2026-12-23
+> **In plain words** (English, non-normative) · revised 2026-12-24
 >
-> **Event in brief:** The benchmark is at candidate 0.4.4 and is to be prepared: the next step is BENCH-001, the design of the A/B comparison inside Observer.
->
-> What works: the core is in C++17 with a C interface and a SwiftUI shell; on two Macs of different architectures, 24/24 real exports were run.
->
-> What is not proven: the A/B comparisons on CONSEQUENCE OF TIME are descriptive, they do not prove causality per device, and repeatability has not been proven.
->
-> There is no public FINAL release.
+> Bench4B 0.4.4 remains a candidate. The guided A/B design was prepared on 22 December. The next step is to define the implementation scope and tests. Implementation still needs approval.
 <!-- plain:end -->
 
 **Baseline documentale:** 22/11/2026 (checkpoint, non verifica live attuale). **Build:** 0.4.4 CANDIDATE. **Stato lavoro di riferimento:** TO_PREPARE.

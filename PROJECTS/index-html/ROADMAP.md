@@ -1,13 +1,9 @@
 # INDEX HTML — Roadmap
 
 <!-- plain:begin -->
-> **In plain words** (English, non-normative) · revised 2026-12-23
+> **In plain words** (English, non-normative) · revised 2026-12-24
 >
-> INDEX 0.23.0 and Benchmark 0.4.0 are FINAL. It is a static tool running in the browser (Single, Paired FX, Standard, Global, Serial); the experimental A/B only on trusted local copies, it is not a security sandbox. Voluntary exports and maintainer import, no automatic community collection.
->
-> Global/Serial Intel and M5 accepted; the classes are tied to revisions and cohorts. Subsequent optimizations: Lava Lamp, Cassini Flow, Topographic Mask, Syn Division, Topographic and Electrostatic Field; FX Relief, Blur and Fiber Displace.
->
-> Bridge porting is after consolidation with independent host gates; serial on consecutive layers does not certify two FX in the same layer, which remains HOLD.
+> INDEX 0.27.0 includes Advanced FX. Benchmark 0.4.2 stays reproducible. The Intel fix is in Cellular Field v1.6. Bridge requires separate host tests.
 <!-- plain:end -->
 
 [0.27.0 FINAL](STATUS.md#checkpoint-16122026--0270-final): AFE integrato e pubblicato nel perimetro accettato. Porting Bridge e ampliamento Benchmark restano distinti; nessun nuovo ID o GO implicito.
@@ -20,4 +16,4 @@
 - Native Audio-Driven Tools con ingresso audio diretto, waveform e FFT, distinti dall’attuale `audio[]`.
 - Porting Bridge con gate indipendenti. Background e Dual FX sono qualificati in INDEX nel perimetro accettato, senza estensione automatica al doppio FX Bridge. 4K resta fuori dai requisiti del sito.
 
-CF-001 resta aperto. Le direzioni di lavoro non creano nuovi ID né assegnazioni.
+CF-001 è corretto nel file v1.6. La distribuzione richiede una verifica separata. Le direzioni di lavoro non creano nuovi ID né assegnazioni.

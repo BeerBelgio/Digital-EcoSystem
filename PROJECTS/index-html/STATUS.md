@@ -5,36 +5,26 @@ work_state: "DONE"
 next_owner: "MATTE"
 priority: "MEDIUM"
 effort: "S"
-observed_at: "2026-12-23"
+observed_at: "2026-12-24"
 build_ref: "0.27.0 FINAL / Benchmark 0.4.2 (58 tool)"
 next_action: "Nessuna attività aperta nel perimetro documentato."
 ---
 
-## INDEX-002 chiusa · 23/12/2026
-CF-001 è diagnosticato: precisione float di `hash21` sulla GPU Intel; v1.4 e v1.5 ugualmente difettose, M5 regolare, variante con hash stabile regolare su Intel. Correzione in `Cellular_Field-v1.6.html` (index-html PR #36 mergiata), con vignetta invertita corretta e default Membrane allineato. INDEX-002 verificata e superata.
-
-
-## CF-001 · diagnosi e correzione (23/12/2026)
-CF-001 (Cellular Field, discontinuità del rendering standalone su Intel) è diagnosticato: è la precisione float di `hash21` sulla GPU Intel (Chrome, ANGLE Metal, Intel UHD Graphics 630). Su Intel la v1.4 è difettosa quanto la v1.5; su M5 la v1.5 è regolare; la variante con hash a precisione stabile è regolare su Intel.
-Correzione in [index-html PR #36](https://github.com/BeerBelgio/index-html/pull/36): `Cellular_Field-v1.6.html` con hash stabile, vignetta invertita corretta (`1.0 - smoothstep(0.20, 1.25, x)`) e default Membrane allineato al codice (5).
-Esito: difetto di portabilità ereditato, non una regressione della v1.5. Workaround esistente: Playground o Bridge su Intel. INDEX-002 diagnosticato, non blocco di release.
-
-
 # INDEX HTML — Stato
 
 <!-- plain:begin -->
-> **In plain words** (English, non-normative) · revised 2026-12-23
+> **In plain words** (English, non-normative) · revised 2026-12-24
 >
-> **Event in brief:** Next action INDEX-002: evaluate the CF-001 mandate.
->
-> INDEX HTML is at 0.23.0 FINAL, with INDEX Benchmark 0.4.0 FINAL; the release is verified on main and PR #16–#20 are merged.
->
-> What has been proven: 20 original generators and 38 OpenMosh FX with preserved provenance; Global Intel/M5 980/980 each, Serial 172/172 each; dataset of 2,308 records PASS with 58 revisions classified.
->
-> What is not proven: extended GPU/browser parity, Bridge/FX compatibility, CF-001 and double FX in the same layer remain separate.
->
-> The results apply to two environments and the FHD60 default: the FPS pipeline is not the FPS monitor.
+> INDEX 0.27.0 FINAL has 20 generators and 42 FX. Benchmark 0.4.2 covers 58 historical revisions. INDEX-002 is closed. Cellular Field v1.6 fixes the Intel issue in the standalone file. Public catalogue integration needs its own check.
 <!-- plain:end -->
+
+## INDEX-002 chiusa · 23/12/2026
+
+Su Intel UHD Graphics 630 con Chrome e ANGLE Metal, la precisione di `hash21` provocava discontinuità in Cellular Field v1.4 e v1.5. Su M5 la v1.5 era regolare. La [PR #36](https://github.com/BeerBelgio/index-html/pull/36) ha aggiunto `Cellular_Field-v1.6.html` con hash stabile, vignetta corretta (`1.0 - smoothstep(0.20, 1.25, x)`) e valore iniziale di Membrane pari a 5.
+
+## Distribuzione · 24/12/2026
+
+Il catalogo pubblico su main selezionava ancora la v1.5 alla verifica del 24/12. Controllare anteprima, Playground e download dopo l’integrazione. Il Benchmark 0.4.2 conserva i dati della v1.5. La diagnosi Intel rimane chiusa.
 
 ## Checkpoint 16/12/2026 — 0.27.0 FINAL
 
@@ -50,6 +40,8 @@ Checkpoint accettato sul [main INDEX](https://github.com/BeerBelgio/index-html/t
 
 **Checkpoint 13/12/2026 — MC02 producer.** [PR #29](https://github.com/BeerBelgio/index-html/pull/29) integrata dall'owner, AG-04 accettato; merge `d4a4159863f3e9b2c230a2d0245cac5a2c772e4e`, [Pages](https://github.com/BeerBelgio/index-html/actions/runs/49108744399) SUCCESS. Runner locale A/B opzionale e additivo, distinto dal benchmark pubblicato; admission REV3 e cross-check sintetico con DataBrag accettati per esiti conclusivi alternativi PASS/FAIL, replay senza duplicati. Preflight filesystem/toolchain Intel e M5 accettato, non prova una nuova sessione WebGL2. Nessuna nuova sessione autentica, epoch o credito MC02. OPT-014 e sviluppo creativo ordinario NO_CREDIT; nessuna attesa dell'epoch per il lavoro INDEX. Al checkpoint del 13/12 i riferimenti di rilascio erano 0.25.0 FINAL e Benchmark 0.4.0 FINAL.
 
+## Storico del 10/12/2026
+
 **Baseline documentale:** 10/12/2026. **Build:** 0.25.0 FINAL; INDEX Benchmark 0.4.0 FINAL. **Stato lavoro:** TO_PREPARE.
 
 [Precedente release 0.23.0](https://github.com/BeerBelgio/index-html/releases/tag/0.23.0), tag verificato sul [main](https://github.com/BeerBelgio/index-html/tree/84a4f98e7d17ece7f05633d69984bac21523f828), [#16](https://github.com/BeerBelgio/index-html/pull/16) OpenMosh, [#17](https://github.com/BeerBelgio/index-html/pull/17) integrazione, [#18](https://github.com/BeerBelgio/index-html/pull/18) QA, [#19](https://github.com/BeerBelgio/index-html/pull/19) benchmark e [#20](https://github.com/BeerBelgio/index-html/pull/20) release integrate. Relay legacy assente dal tree finale. 20 generatori originali e 38 FX OpenMosh MIT con provenienza esterna preservata; cinque layer, API FX v2 provvisoria, toggle/choice. Contratto generatori v1.0 invariato.
@@ -60,7 +52,7 @@ Editorial Completion, INDEX-BG-001 e INDEX-DUAL-FX-001/FIX01 conclusi: overlay e
 
 QA-02.1: 1.402 acquisizioni storiche, 38/38 FX visibili almeno in una configurazione. Global Intel/M5 980/980 ciascuno; Serial 172/172 ciascuno; paired Intel 4/4. Dataset accettato: 2.308 record PASS, 58 revisioni, classificazione approvata (generatori 8 Light, 2 Moderate, 4 Heavy, 6 Intensive; FX 26/9/2/1). Risultati circoscritti a due ambienti e default FHD60; pipeline FPS non equivale a monitor FPS. [Dataset e metodologia](https://github.com/BeerBelgio/index-html/blob/7a4925af0fa053a01c99ac0dc6b96784a6558269/performance/COMPARISON.md).
 
-Benchmark 0.4.0 FINAL, browser-local, export volontari, import maintainer; raccolta comunitaria automatizzata cancellata. UI accettata, gate integrazione 92/92 documentato; nessuna nuova matrice o prova A/B implicita. Compatibilità Bridge/FX e parità GPU/browser estesa non certificate. Dual FX nello stesso layer è accettato in INDEX 0.25.0, non in Bridge. CF-001 resta aperto, senza diagnosi causale definitiva. Il ciclo release INDEX è concluso; ottimizzazione e nuovi strumenti sono direzioni successive.
+Benchmark 0.4.0 FINAL, browser-local, export volontari, import maintainer; raccolta comunitaria automatizzata cancellata. UI accettata, gate integrazione 92/92 documentato; nessuna nuova matrice o prova A/B implicita. Compatibilità Bridge/FX e parità GPU/browser estesa non certificate. Dual FX nello stesso layer è accettato in INDEX 0.25.0, non in Bridge. Al 10/12 la causa di CF-001 era ancora da identificare. La diagnosi del 23/12 è riportata sopra. Il ciclo release INDEX è concluso; ottimizzazione e nuovi strumenti sono direzioni successive.
 
 [Prossimi passi](NEXT-STEPS.md) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md)
 

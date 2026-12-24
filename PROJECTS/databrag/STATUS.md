@@ -5,28 +5,26 @@ work_state: "DONE"
 next_owner: "MATTE"
 priority: "UNVERIFIED"
 effort: "UNVERIFIED"
-observed_at: "2026-12-22"
-build_ref: "MC02 Patrimony · Garden 8/8 LIVE"
+observed_at: "2026-12-24"
+build_ref: "0.11.0 · Garden verificato al 22/12"
 next_action: "Nessuna attività aperta nel perimetro documentato."
 ---
 
 # DataBrag — Stato
 
 <!-- plain:begin -->
-> **In plain words** (English, non-normative) · revised 2026-12-23
+> **In plain words** (English, non-normative) · revised 2026-12-24
 >
-> **Event in brief:** Next action DATABRAG-001: agree on the Shadow B06-C0 contract and the incremental update.
->
-> 0.8.0 is candidate and public as a source pre-release, not FINAL. Main and tag are verified.
->
-> What works: 237 regressions for each of four runtimes in the accepted staging, 237/237 on Linux in the final consolidation; reader compatibility 0.6.0–0.8.0 and writer 0.8.0.
->
-> What has been accepted: the real evidence B03–B05 (FULL/DELTA equivalence, persistence/restore, independent consumer) and B06/B06-B in the comparative perimeter.
->
-> What is missing: independent anonymous verification of the distribution; Shadow B06-C0 contract. New acquisition, real import and cutover are in HOLD.
+> Refreshes stopped on 23 December. The last verified snapshot remains available. Check the merge evidence and the independent census before resuming. Source 0.11.0 is on main. The last published source release is 0.10.0. The owner accepted DATABRAG-002 on 22 December.
 <!-- plain:end -->
 
-## Checkpoint 22/12/2026 — Shiny Cleanup e preparazione 0.11.0
+## Verifica del 24/12/2026
+
+Ultimo ciclo riuscito il 22/12 ([DataBrag](https://github.com/BeerBelgio/DataBrag/actions/runs/51143429953), [DiGEST](https://github.com/BeerBelgio/DiGEST/actions/runs/51144134333)). Il 23/12 sono falliti 14 tentativi. La [verifica dei merge](https://github.com/BeerBelgio/DataBrag/actions/runs/51410604737) rileva che la base verificata per la PR DES #43 è cambiata dopo la #44. Il censimento è riuscito in 8 tentativi su 14. Per gli altri 6 la causa è ancora da isolare. Conservare la pubblicazione valida e le prove originali. DATABRAG-002 resta conclusa.
+
+Il [riallineamento del 22 dicembre](https://github.com/BeerBelgio/DataBrag/actions/runs/51094044976) è riuscito dopo la [PR #48](https://github.com/BeerBelgio/DataBrag/pull/48). La generazione COMMITS è passata da 12 a 13 e la milestone da 13 a 14. Alle 19:02:21 UTC il [profilo](https://github.com/BeerBelgio/beerbelgio/commit/e5a57a339b994db4d2891362d4d9afe3d0de0129) riportava 1.461 commit, 147 merge e 26 release.
+
+## Storico del 22/12/2026 prima del riallineamento — Shiny Cleanup e preparazione 0.11.0
 
 S3 correttivo [Intake 51015044375](https://github.com/BeerBelgio/DataBrag/actions/runs/51015044375) qualificato; COMMITS 12, milestone 13. Ultimo snapshot pubblicato al cutoff 10:17:28 UTC: COMMITS 1430, MERGES 139, RELEASES 26. [PR #44](https://github.com/BeerBelgio/DataBrag/pull/44) collector portabile, [#45](https://github.com/BeerBelgio/DataBrag/pull/45) ritiro shadow R3, [#46](https://github.com/BeerBelgio/DataBrag/pull/46) correzione compatibilità del checkpoint con [CI](https://github.com/BeerBelgio/DataBrag/actions/runs/51060816596) SUCCESS, merge owner verificato. Preflight owner 22/12 PASS: riferimenti ancora ancorati a PR43; ultimo Garden integro, rebind 12→13 / 13→14 e nuovo Intake HOLD. [PR #47](https://github.com/BeerBelgio/DataBrag/pull/47) integrata: sorgente 0.11.0 su main; pre-release non ancora pubblicata, distinta dalla qualifica produttiva e dalla fase CANDIDATE.
 

@@ -5,28 +5,26 @@ work_state: "DONE"
 next_owner: "MATTE"
 priority: "UNVERIFIED"
 effort: "UNVERIFIED"
-observed_at: "2026-12-22"
-build_ref: "MC02 Patrimony · Garden 8/8 LIVE"
+observed_at: "2026-12-24"
+build_ref: "0.17.0 · Garden verificato al 22/12"
 next_action: "Nessuna attività aperta nel perimetro documentato."
 ---
 
 # DiGEST — Stato
 
 <!-- plain:begin -->
-> **In plain words** (English, non-normative) · revised 2026-12-23
+> **In plain words** (English, non-normative) · revised 2026-12-24
 >
-> **Event in brief:** Next action DIGEST-001: accept Inspector and connect the DES intake.
->
-> Build 0.14.0 is STAGING / PARTIAL: public repository, not FINAL and not Garden LIVE. The last source pre-release is 0.13.0.
->
-> What is accepted: F0–F4 in the local application perimeter (Playground, Library, LIVE of confirmed works); D/E closed in the synthetic scope.
->
-> What is missing: real entry, botanical continuity, collaborative signal and Shadow; the native/browser acceptance of the Inspector is in progress.
->
-> The local LIVE is not equivalent to the public Garden; historical XML/raster remains BLOCKED / NOT_RUN.
+> The last successful render matches the 22 December snapshot. DiGEST is waiting for new verified input from DataBrag. Source 0.17.0 is on main. The last published source release is 0.16.0. The owner accepted DIGEST-002 on 22 December.
 <!-- plain:end -->
 
-## Checkpoint 22/12/2026 — Shiny Cleanup e preparazione 0.17.0
+## Verifica del 24/12/2026
+
+Il [ciclo del 22/12](https://github.com/BeerBelgio/DiGEST/actions/runs/51144134333) ha pubblicato il Garden. Il [blocco a monte](../databrag/STATUS.md) impedisce di considerare aggiornati i dati sul profilo. DIGEST-002 resta conclusa. Verificare insieme snapshot, ricevuta, SVG e rapporto alla ripresa.
+
+Il [riallineamento del 22 dicembre](https://github.com/BeerBelgio/DiGEST/actions/runs/51095344611) è riuscito. L’ultimo aggiornamento verificato della giornata è quello delle 19:02:21 UTC.
+
+## Storico del 22/12/2026 prima del riallineamento — Shiny Cleanup e preparazione 0.17.0
 
 [PR #34](https://github.com/BeerBelgio/DiGEST/pull/34) leggibilità del Garden; [#35](https://github.com/BeerBelgio/DiGEST/pull/35) footer diagnostico rimosso dal pannello attivo, report a tre righe. [Run 51032459650](https://github.com/BeerBelgio/DiGEST/actions/runs/51032459650) render/publish SUCCESS; SVG e ricevuta coerenti al cutoff 10:17:28 UTC. Riferimenti produttivi da riallineare con DataBrag; nuovo ciclo HOLD. [PR #36](https://github.com/BeerBelgio/DiGEST/pull/36) integrata: sorgente 0.17.0 su main, pre-release non ancora pubblicata; applicazione locale 0.14.0 e core 0.13.0 invariati, fase STAGING/PARTIAL.
 

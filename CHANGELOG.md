@@ -157,3 +157,7 @@ Ricostruzione del nucleo DES pubblico: Foundation e governance comuni, diari con
 
 - [PROJECTS](PROJECTS/README.md): la regola si applica a ogni progetto, presente e futuro, con rinvio alla fonte unica in [WORKFLOW](SYSTEM/WORKFLOW.md#rigore-di-contesto); [_TEMPLATE/NEXT-STEPS](PROJECTS/_TEMPLATE/NEXT-STEPS.md) la eredita per i nuovi progetti. Nessun AGENTS.md duplicato per progetto.
 - Schema, marker del parser, fasi, stati e ID dei progetti invariati.
+
+## 24/12/2026 — Allineamento dei diari
+
+Riepiloghi aggiornati alle verifiche registrate. BRIDGE-011 conclusa nel perimetro M5, BRIDGE-003 in pausa. Distinte la correzione di Cellular Field e la distribuzione. Registrato il blocco degli aggiornamenti Garden. Nessuna modifica normativa.

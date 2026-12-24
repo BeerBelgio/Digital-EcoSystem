@@ -1,13 +1,9 @@
 # INDEX HTML — Prossimi passi
 
 <!-- plain:begin -->
-> **In plain words** (English, non-normative) · revised 2026-12-23
+> **In plain words** (English, non-normative) · revised 2026-12-24
 >
-> No open immediate action: INDEX-002 is closed (CF-001 diagnosed and fixed in Cellular Field v1.6).
->
-> The 0.23.0 / Benchmark 0.4.0 cycle is concluded: preserve baseline and OpenMosh provenance, no new benchmark without concrete regression or engine change.
->
-> Bridge handoff delivered: porting and host certification are separate. Two FX in the same layer remain HOLD.
+> INDEX-002 is closed. Check that the public preview and downloads serve Cellular Field v1.6. Keep the existing Benchmark 0.4.2 measurements tied to v1.5.
 <!-- plain:end -->
 
 ## Chiuso — INDEX-002 / Valutare il mandato CF-001 · 2026-12-23
@@ -17,7 +13,7 @@ INDEX-002 chiusa: CF-001 diagnosticato e corretto; nessun nuovo ID aperto.
 
 ### Priorità operativa INDEX (non nuovo ID censito)
 
-Il [checkpoint 0.26.0 / Benchmark 0.4.2](STATUS.md#checkpoint-14122026--0260-e-benchmark-042) chiude l’ottimizzazione degli undici generatori nel perimetro accettato. Tenere separata l’indagine scheduler sulla cadence M5 intermittente dalle ottimizzazioni creative, preservando tutte le misure e i due esiti Intel esclusi. 0.26.0 e [0.27.0 FINAL](STATUS.md#checkpoint-16122026--0270-final) pubblicate; AFE integrato nel perimetro qualificato. Nessuna nuova release necessaria al checkpoint. Le direzioni concordate su FX, audio nativo e porting restano nella [roadmap](ROADMAP.md). CF-001 rimane il solo ID aperto.
+Il [checkpoint 0.26.0 / Benchmark 0.4.2](STATUS.md#checkpoint-14122026--0260-e-benchmark-042) chiude l’ottimizzazione degli undici generatori nel perimetro accettato. Tenere separata l’indagine scheduler sulla cadence M5 intermittente dalle ottimizzazioni creative, preservando tutte le misure e i due esiti Intel esclusi. 0.26.0 e [0.27.0 FINAL](STATUS.md#checkpoint-16122026--0270-final) pubblicate; AFE integrato nel perimetro qualificato. Nessuna nuova release necessaria al checkpoint. Le direzioni concordate su FX, audio nativo e porting restano nella [roadmap](ROADMAP.md). Per la distribuzione della v1.6 verificare la versione effettivamente caricata dal sito e scaricata nello ZIP.
 
 MC02 producer #29 integrato. Nessun nuovo incarico infrastrutturale INDEX: proseguire ottimizzazioni ordinarie, OPT-014 NO_CREDIT. Una futura sessione nativa autentica richiede prima epoch, reservation, disgiunzione e GO separati. Nessun credito retroattivo.
 

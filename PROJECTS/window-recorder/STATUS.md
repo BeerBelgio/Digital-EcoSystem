@@ -20,15 +20,9 @@ WR-001 cattura controllata a segnale noto: PASS (buffer positivo prima dell'expo
 # winREC / Window Recorder — Stato
 
 <!-- plain:begin -->
-> **In plain words** (English, non-normative) · revised 2026-12-23
+> **In plain words** (English, non-normative) · revised 2026-12-24
 >
-> **Event in brief:** WR-001 closed: controlled capture PASS. Next action: define the next technical mandate.
->
-> There is no released standalone device: winREC is in research, with build UNVERIFIED.
->
-> What has been verified: Gate A PASS_ALS_STATIC_P03; Gate B circumscribed acquisition PASS; controlled known-signal capture PASS (23/12).
->
-> What is missing or failed: the relative method is FAIL and the absolute anchor is BLOCKED. G1-TIME-MARKERS was reconstructed on 23/12: MARKERS_PARTIAL with sub-vector, non-accumulating jitter, accepted by the owner; no rate drift was measured.
+> The known-signal recording passed on 23 December. The owner accepted partial marker timing with bounded jitter. WR-001 remains open only to define the next assignment. No standalone device has been released.
 <!-- plain:end -->
 
 **Baseline documentale:** 23/12/2026 (checkpoint, non verifica live attuale). **Build:** UNVERIFIED · ricerca. **Stato lavoro di riferimento:** TO_PREPARE.

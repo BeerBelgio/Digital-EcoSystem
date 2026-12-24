@@ -1,11 +1,9 @@
 # winREC / Window Recorder — Prossimi passi
 
 <!-- plain:begin -->
-> **In plain words** (English, non-normative) · revised 2026-12-23
+> **In plain words** (English, non-normative) · revised 2026-12-24
 >
-> WR-001 closed (23/12): the known-signal controlled capture PASSED - buffer verified positive before a single export, RIFF and payload consistent. The marker chain is also qualified: residual jitter is sub-vector and non-accumulating, accepted by the owner. Enforce sample-rate concordance (buffer aligned with the MSP clock) before ARM.
->
-> Next action: define the next technical mandate (owner MATTE).
+> The known-signal recording passed on 23 December. The owner accepted partial marker timing with bounded jitter. WR-001 remains open only to define the next assignment. No standalone device has been released.
 <!-- plain:end -->
 
 ## Azione immediata — WR-001 / Definizione del prossimo mandato

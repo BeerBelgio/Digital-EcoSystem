@@ -1,15 +1,9 @@
 # Bridge — Roadmap
 
 <!-- plain:begin -->
-> **In plain words** (English, non-normative) · revised 2026-12-23
+> **In plain words** (English, non-normative) · revised 2026-12-24
 >
-> Functional contract of Bridge: standalone host with five layers of interleavable generators/FX, a single WebGL2 compositor, one frame authority; multi-pass and history per instance. It is an approved address, not a property already proven in 1.3.
->
-> It defines the required behaviors for PLAY/STOP, seek/loop, cold recall, RESET HISTORY, CLEAR/EMPTY, shader/GPU errors and resize; Max/Live keeps control, automation, MIDI, Remote/Mod and state.
->
-> The technical gates are distinct: package/ABI, frame ownership and lifecycle, mapping/UI, performance, runtime/portability/rights/HELP before distribution.
->
-> BRIDGE-009 takes in the INDEX evolutions (38 OpenMosh FX, adapter v2, history) after consolidation; two FX in serial layers is different from two FX in the same layer, which remains HOLD.
+> The owner accepted BRIDGE-011 in the tested M5 scope on 22 December. Intel and native pixel comparisons remain unverified. BRIDGE-003 is paused pending the rights review. No release or distribution is authorized.
 <!-- plain:end -->
 
 Funzioni e rendering dopo INDEX; benchmark comparabile, portabilità, diritti, eventuale standalone/VST3/AU. winREC indipendente, Creative Chronicle solo dopo aggiornamenti Bridge.
@@ -53,13 +47,15 @@ Distinguere due FX in **due layer seriali** (A→B nel composito, ordine reversi
 
 Raccordo INDEX QA-03.1 (30/11/2026): 172/172 Serial Matrix riportati nel laboratorio INDEX, non test Bridge. Nel futuro gate serial FX preservare l’ordine dei due layer FX, l’identità e la history per istanza, l’isolamento degli errori e il budget/frame pacing; confrontare dry, singolo e seriale a risoluzione effettiva. Riutilizzare la metodologia INDEX e Bench4B senza assumere equivalenza fra browser standalone e host Max/Live. Doppio FX nello stesso layer richiede contratto distinto. Integrazione dei 38 FX solo dopo consolidamento INDEX e audit MIT/notice; nessun import automatico.
 
-## Dopo BRIDGE-010 — BRIDGE-011 History e gate successivi
+## Piano storico dopo BRIDGE-010
+
+BRIDGE-011 è stata accettata il 22/12 nel perimetro M5. Per i risultati successivi e i limiti vedere lo [stato aggiornato](STATUS.md). Il piano originario segue per tracciabilità.
 
 Mirror v1.0 ha concluso BRIDGE-009; BRIDGE-010 Stateless Controls & Color è OWNER ACCEPTED su M5 Testing. Quattro FX API v2 ammessi nel perimetro single-pass stateless: Mirror, Channel Split (choice), Grain (toggle/choice e tempo) e Duotone (due colori) v1.0; altri 34 respinti. Mapping discreto/colore qualificato nel perimetro BRIDGE-010. BRIDGE-011 History: sottogate A Feedback v1.0, poi B Melt v1.0 solo dopo A PASS, con pin esatti, parity temporale INDEX 0.23.0 e history per istanza secondo il contratto lifecycle sopra. Considerare isolamento errori; nessuna qualifica implicita di Wet, clock transport, UI reset o serial FX. Seguono Blur multipass, FX seriali fra layer e poi Dual FX host. Wet e i nuovi lifecycle restano da qualificare. I 38 FX entrano progressivamente in base alle capacità verificate. Il benchmark Bridge misurerà il comportamento dell’host. Intel rimane PENDING. La combinazione di due FX nello stesso layer rimane in HOLD per Bridge, pur essendo accettata in INDEX 0.25.0. Censimento dei 38 manifest completato; direzione owner: allocazione dinamica condivisa dei controlli entro il budget host, non due banche rigide da sei. Il [consolidamento INDEX](https://github.com/BeerBelgio/index-html/blob/81cf40aa1195c562eef03cb6e01339b526c81cdc/docs/releases/0.25.0.md) riporta 673/703 coppie distinte non ordinate compatibili con l'ipotesi di 12 slot numerici, esclusi i budget separati colore e Wet. Non è un'ammissione prestazionale o una qualifica di mapping e recall host. Casi fuori budget richiedono una decisione esplicita; nessuna riduzione silenziosa dei controlli. Mirror resta il riferimento del primo pilot concluso e rollback immediato della derivata BRIDGE-010; BRIDGE-011 è il prossimo gate.
 
-### Background globale approvato, da implementare
+### Specifica originaria del background globale
 
-Il fondale opaco è opzionale e precede i cinque layer. La versione INDEX 0.25.0 è accettata nel proprio perimetro; il fondale Bridge resta da implementare con il contratto host sottostante (persistenza distinta dallo stato di sessione INDEX). Il toggle e il colore trovano posto in una sezione espandibile del pannello COLOR di L1. Lo stato è globale, persistente e inizialmente a controllo manuale. I parametri e i quattro colori disponibili a ciascun layer restano interamente dedicati al layer. Con BG attivo, un FX in L1 riceve il fondale come composito inferiore. CLEAR o HIDE di L1 agiscono sul layer e conservano il fondale. BG OFF ripristina il composito senza fondale aggiunto.
+Il fondale opaco è opzionale e precede i cinque layer. La versione INDEX 0.25.0 è accettata nel proprio perimetro; il piano prevedeva il fondale Bridge con il contratto host sottostante (persistenza distinta dallo stato di sessione INDEX). Il toggle e il colore trovano posto in una sezione espandibile del pannello COLOR di L1. Lo stato è globale, persistente e inizialmente a controllo manuale. I parametri e i quattro colori disponibili a ciascun layer restano interamente dedicati al layer. Con BG attivo, un FX in L1 riceve il fondale come composito inferiore. CLEAR o HIDE di L1 agiscono sul layer e conservano il fondale. BG OFF ripristina il composito senza fondale aggiunto.
 
 ## Riferimenti INDEX e diritti
 

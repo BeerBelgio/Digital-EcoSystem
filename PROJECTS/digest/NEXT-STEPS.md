@@ -1,16 +1,12 @@
 # DiGEST — Prossimi passi
 
 <!-- plain:begin -->
-> **In plain words** (English, non-normative) · revised 2026-12-23
+> **In plain words** (English, non-normative) · revised 2026-12-24
 >
-> Next action DIGEST-001: complete the native and browser acceptance of G1/G2a without reopening D/E/F, and connect with the DES the External Dataset Inspector contract (specific validators, provenance, coverage, eight counters, stable botanical mapping, phase, observations, cycles, collaborative signal with verified false distinguished from unknown, exact projection authorization).
->
-> Recover the confirmed botanical memory and preserve nuclei and historical mapping; do not modify Studio37 and do not pass real data off as synthetic.
->
-> No real import or publication from this diary; visual acceptance and rollback separate. WildFlowers Legacy does not block the first Shadow.
+> DIGEST-002 is closed. The last successful render matches the 22 December snapshot. DiGEST is waiting for new verified input from DataBrag. Release approval is separate.
 <!-- plain:end -->
 
-Nessuna attività aperta nel perimetro documentato. Il riallineamento produttivo coordinato e le release rimangono soggetti ai gate owner separati.
+Nessuna attività aperta nel perimetro documentato. Per l’incidente successivo alla chiusura vedere lo [stato corrente](STATUS.md). La release richiede una decisione separata.
 
 ## Chiuso — DIGEST-002 / Prendere atto della pubblicazione automatica verificata · 2026-12-22
 
