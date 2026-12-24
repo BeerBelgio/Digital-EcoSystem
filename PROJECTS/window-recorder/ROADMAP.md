@@ -7,7 +7,7 @@
 >
 > Approved requirements D-01–D-14 (26/10): export the ideal performance written in Arrangement, not the preview; manual START/END sufficient for the MVP; repeatable initial state and canonical step distinct from FPS; cover all influential controls; first circumscribed export then progressive complexity; cut at the musical boundary with approved CFR rule.
 >
-> Distinguish the different time domains (musical position, sample, event instant, simulation step, frame grid). The next test remains controlled capture: the previous all-zero WAV does not authorize new marker tests. No offline rendering or encoder is qualified.
+> Distinguish the different time domains (musical position, sample, event instant, simulation step, frame grid). The controlled recording passed on 23 December. The owner will define the next assignment. No offline rendering or encoder is qualified.
 <!-- plain:end -->
 
 Recorder offline indipendente, eventuale interfaccia Bridge opzionale, START/END manuali in battute, 4K60 target primario e 1080p30 secondario, niente sequenze PNG persistenti. Audio/encoder e portabilità da verificare.
@@ -27,7 +27,7 @@ Non equivale a funzionalità implementate o mandato.
 ## Domini temporali e strategia di prova
 Distinguere posizione musicale host, indice di campionamento, istante di efficacia degli eventi, passo simulativo e griglia dei frame esportati. Una lista di valori dei parametri non cattura da sola lo stato dei generatori o degli FX con memoria. Verificare ordine sul confine, history e origine comune. Progressione proposta: costanti/automazione semplice → più eventi e mapping → sorgenti dinamiche → history, variazioni di tempo e range → UHD60 e robustezza. Nessun livello implica automaticamente il successivo.
 
-La prossima prova rimane quella di cattura controllata in [NEXT-STEPS](NEXT-STEPS.md): il precedente WAV all-zero non autorizza una nuova prova marker indiscriminata. Non confondere l'ancora temporale bloccata con i PASS circoscritti di ALS e acquisizione. Nessun rendering offline o encoder qualificato.
+La cattura controllata del 23/12 è riuscita. Il prossimo mandato è da definire in [NEXT-STEPS](NEXT-STEPS.md). Il risultato non qualifica il rendering offline o l’encoder.
 
 ## UX e risultati preliminari da non perdere
 Device View compatta con sorgente Bridge, range, preset video, Render/Abort, indicatore reale dei frame acquisiti, errori leggibili e avanzate espandibili. Non duplicare controlli creativi Bridge. Rilevare frequenza, audio buffer e vettori DSP attivi senza cambiarli; non inferire l'ancora assoluta dal DSP. FORMAT 16:9/1:1/9:16, QUALITY LOFI/HIFI e FPS 30/60 sono riferimenti UX storici, non mapping qualità/codec approvati; output video unico senza PNG persistenti nell'uso ordinario. Target UHD 3840×2160 60 FPS offline, non upscaling della preview; formati, encoder e portabilità da qualificare. Nome winREC di lavoro, branding finale da confermare.

@@ -13,13 +13,9 @@ next_action: "Nessuna attività aperta nel perimetro documentato."
 # B4~M4L — Stato
 
 <!-- plain:begin -->
-> **In plain words** (English, non-normative) · revised 2026-12-23
+> **In plain words** (English, non-normative) · revised 2026-12-24
 >
-> B4~M4L is at build 0.13.3 FINAL and the documented work is concluded: no open activity.
->
-> The documentation site is self-contained and PR #8 is merged; the HELP verification of CONSEQUENCE OF TIME 0.1.7 was done according to the owner.
->
-> There are no new site activities. The baseline is a checkpoint of 20/11/2026, not a live verification of today.
+> The latest published release is 0.13.3 FINAL. PR #15 integrated the 0.13.4 documentation update. Its release needs Pages verification. Device versions are unchanged.
 <!-- plain:end -->
 
 ## Checkpoint 22/12/2026 — preparazione 0.13.4

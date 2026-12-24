@@ -1,16 +1,15 @@
 # Changelog — Benchmark & Performance Tools
 
 <!-- plain:begin -->
-> **In plain words** (English, non-normative) · revised 2026-12-23
+> **In plain words** (English, non-normative) · revised 2026-12-24
 >
-> History from 0.1.0 LAB to 0.4.4 candidate (22/11/2026).
->
-> Latest event: UX direction of the guided A/B comparison in Observer approved, implementation not authorized. 0.4.4 reports 24 real sessions (20 VALID, 4 voluntary PARTIAL) with verified JSON/CSV schema; P2-C1 produced two COT pairs of 60 s with conditions confirmed by the operator, descriptive results and not causality per device.
->
-> It is not a release nor a count of acquired events.
+> Bench4B 0.4.4 remains a candidate. The guided A/B design was prepared on 22 December. The next step is to define the implementation scope and tests. Implementation still needs approval.
 <!-- plain:end -->
 
 Cronologia consolidata del progetto; non costituisce una nuova release o un conteggio di eventi acquisiti.
+
+## 2026-12-22
+- Design P2-C2 pronto. Decisioni registrate nello stato. Implementazione da autorizzare.
 
 ## 2026-11-22
 - P2-C2: direzione UX A/B guidata in Observer approvata, implementazione non autorizzata.

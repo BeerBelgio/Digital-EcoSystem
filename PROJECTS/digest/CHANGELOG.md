@@ -1,16 +1,15 @@
 # Changelog — DiGEST
 
 <!-- plain:begin -->
-> **In plain words** (English, non-normative) · revised 2026-12-23
+> **In plain words** (English, non-normative) · revised 2026-12-24
 >
-> History of the application versions from 0.6.0 to 0.14.0 (01/12/2026), with PR #7–#15.
->
-> Latest events: PR #15 merged, 0.14.0 local application with F0–F4 accepted; Inspector G in offline development, native/browser verification and real DES entry separate. Source pre-release 0.13.0 published with verified tag; STAGING/PARTIAL phase unchanged. Artistic direction: recover WildFlowers as a separate experimental renderer, without changing the published baseline.
->
-> No FINAL or LIVE release and no integration of real data.
+> The owner accepted DIGEST-002 on 22 December. The last successful render matches the 22 December snapshot. DiGEST is waiting for new verified input from DataBrag.
 <!-- plain:end -->
 
 Cronologia consolidata; non costituisce nuove release o eventi attribuiti.
+
+## 2026-12-24
+- Registrato il blocco del 23/12. Vedere verifica e riferimenti. Nessun nuovo credito o rilascio.
 
 ## 2026-12-22
 - **DIGEST-002 OWNER ACCEPTED / DONE**, conferma esplicita di Matte il 22/12/2026.
