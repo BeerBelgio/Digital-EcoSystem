@@ -161,3 +161,9 @@ Ricostruzione del nucleo DES pubblico: Foundation e governance comuni, diari con
 ## 24/12/2026 — Allineamento dei diari
 
 Riepiloghi aggiornati alle verifiche registrate. BRIDGE-011 conclusa nel perimetro M5, BRIDGE-003 in pausa. Distinte la correzione di Cellular Field e la distribuzione. Registrato il blocco degli aggiornamenti Garden. Nessuna modifica normativa.
+
+## 29/12/2026 — Regola pre-merge / revisione normativa 0.4.5 candidata
+
+- [GIT-WORKFLOW](SYSTEM/GIT-WORKFLOW.md#regola-pre-merge-revisione-045-candidata): regola exact base/head per ogni PR DES ordinaria — branch lineare dalla `main` corrente, un solo esecutore responsabile, divieto di modificare file produttivi protetti senza richiesta coordinata, CI documentale e ricevuta fidata `SUCCESS` sulla stessa coppia base/head, riqualifica se `main` o `head` cambiano, una PR per volta.
+- Il controllo pre-merge è locale e in sola lettura, eseguito subito prima del merge dall'owner o dall'operatore autorizzato; integra e non sostituisce CI e gate di attribuzione GitHub. Dopo il `PASS` l'owner esegue subito il merge commit e verifica gli effetti a valle.
+- Revisione di governance 0.4.5 candidata (numerazione proposta il 29/12/2026), soggetta ad accettazione e merge owner; 0.4.1 resta in vigore, le candidate 0.4.2, 0.4.3 e 0.4.4 sono preservate. Nessuna release, modifica a Policy 1.0, workflow, script di attribuzione, crediti o prodotti.

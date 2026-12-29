@@ -1,13 +1,15 @@
 # Git, versioning e rilascio
 
 <!-- plain:begin -->
-> **In plain words** (English, non-normative) · revised 2026-12-23
+> **In plain words** (English, non-normative) · revised 2026-12-29
 >
 > Main is the authoritative source; work is done on isolated branches. A branch is deleted only after integration and positive verification, never if it contains unmerged work or a necessary rollback.
 >
 > Versioning MAJOR.MINOR.PATCH with the phase (STAGING/CANDIDATE/PENDING/FINAL) as separate metadata, not a suffix. A sealed artifact is never overwritten with the same name/version: a new bump is needed. The governance version changes for norms, not for ordinary diaries.
 >
 > PR in Draft before GO. Before merge, documentary CI SUCCESS and the trusted receipt on the current base/head are needed, distinct from CI. Declared roles: OWNER, OWNER_DELEGATED, canonical internal collaboration Codex/Echo/INTERNAL, single agent NONE_DECLARED; mixed or external cases in review. Owner merge; post-merge and release promotion are distinct. Private proofs do not go in public manifests.
+>
+> Pre-merge rule (governance revision 0.4.5 candidate): work from current main on one isolated linear branch with one responsible executor. Do not modify protected attribution, workflow or runtime files in an ordinary PR; coordinate them separately with DataBrag/DiGEST and the owner. Documentary CI and the trusted receipt must both be SUCCESS on the exact same base/head. Skipped, failed, cancelled, rerun or stale-base/head runs do not qualify; if main or the PR head changes, re-qualify before merge. Keep one PR at a time. The read-only local owner check runs immediately before merge against the current base/head; after PASS the owner merges at once with a merge commit and verifies the result. It supplements, and does not replace, GitHub CI and the attribution gate.
 >
 > Actions runtime: for the DES JS workflows, Node 24 is declared with updated Actions, without suppressing warnings; the rule applies only to the DES, not to the product repos. Continuity rules: the PR and the commit/tag preserve traceability even if the temporary branch is deleted; do not enable automatic deletion as a substitute for post-merge verification; forbid force-push and deletion of main, verifying the protections actually active separately.
 <!-- plain:end -->
@@ -17,6 +19,16 @@
 - PR Draft prima del GO. Nel DES storico, manifest `mandates/pr-<NUMERO>.json` sulla revisione esatta secondo policy 2.3 vigente; nel nuovo DES, [Attribution Policy 1.0](ATTRIBUTION/POLICY.md) dalla verifica del merge di attivazione 0.4.0. Prima del merge verificare la ricevuta fidata sul base/head corrente, distinta dalla CI documentale; adozione produttiva AG-04 separata. Executor reale: OWNER / BeerBelgio oppure OWNER_DELEGATED; collaborazione interna canonica Codex, Echo e INTERNAL; singolo agente NONE_DECLARED. Casi misti/esterni o ambigui in review; non dichiarare INTERNAL per terzi. Validare attivazione, base, lineage, head e CI definitivo SUCCESS (non skipped). Merge owner; post-merge e promozione release distinti. Non pubblicare prove private in manifest pubblico: applicare lo schema minimo e conservare separatamente le evidenze.
 - Preview web isolata realmente testabile prima di pubblicare. Release solo dopo verifica degli artefatti finali, compatibilità, diritti e accettazione. Runner Node 24 per la CI DES esistente; nessun cambio runtime/gate implicito.
 - Per il DES nuovo: repository con storico pulito; bootstrap unico, niente import indiscriminato dello storico privato. Registro identità e cutoff prima di avviare raccolta o relay; preservare storia pregressa. Nessun cambio di visibilità o rinomina fino al GO.
+
+## Regola pre-merge (revisione 0.4.5 candidata)
+
+Regola per ogni PR DES ordinaria; integra il gate exact-head già richiesto e non modifica Attribution Policy 1.0, workflow o contratti produttivi. Efficace dopo accettazione owner e merge verificato della revisione.
+
+- **Base e storia.** Ogni PR parte dalla `main` corrente, con un solo esecutore responsabile e storia lineare: nessun merge di `main` nel branch e una PR per volta. Se `main` avanza, la PR va riallineata e riqualificata, non integrata sulla base vecchia.
+- **File protetti.** Una PR ordinaria non modifica `SYSTEM/ATTRIBUTION/POLICY.md`, `.github/workflows/attribution-probe.yml`, `.github/workflows/document-validation.yml`, `scripts/probe_attribution.py`, `scripts/check_attribution.py`, `SYSTEM/RECOVERY-SOURCES.json`, `.github/workflows/mc01-attribution-v1.yml`, `SYSTEM/ATTRIBUTION/MC01/v1/mc01_probe.py`, `SYSTEM/ATTRIBUTION/MC01/v1/MC01-POLICY.md`, `SYSTEM/ATTRIBUTION/MC01/commits-frontier.json` né altri contratti produttivi condivisi, e non modifica mandati storici. Ogni modifica a un file protetto richiede una richiesta separata, coordinata con DataBrag/DiGEST e autorizzata dall'owner.
+- **Prova exact base/head.** Prima del merge devono risultare `SUCCESS` sulla stessa coppia esatta `base`/`head`: la CI documentale `Validate DES documentation` e la ricevuta fidata `AG03_PREMERGE_RECEIPT` prodotta dal probe di attribuzione sul manifest `SYSTEM/ATTRIBUTION/mandates/pr-<N>.json` della PR. Non valgono esiti `skipped`, `failure`, `cancelled`, run di un altro `head` o di una `base` diversa, né `run_attempt` diverso da 1. Se cambia `main` o il `head`, la PR torna da riqualificare con nuove prove e nuovo controllo.
+- **Controllo locale owner.** Il controllo pre-merge è eseguito in locale, in sola lettura, dall'owner o dall'operatore autorizzato, subito prima del merge. Verifica PR aperta e non Draft, base `main` corrente, catena lineare dei commit, identità e associazione all'account owner, mandato esatto, pin dei file produttivi, assenza di modifiche ai file protetti, CI documentale e ricevuta originale; poi rilegge PR e `main` prima di dichiarare `PASS`. È uno strumento operativo locale, non un nuovo check obbligatorio GitHub né un merge automatico: CI e gate di attribuzione GitHub restano necessari.
+- **Merge e verifica.** Dopo `PASS` l'owner esegue subito il merge con merge commit; se PR, `head` o `main` cambiano, il controllo va ripetuto. Dopo il merge si verificano primo genitore, identità, prova originale, CI del merge ed effetti a valle (dashboard, diari, Garden e crediti quando pertinenti). Nessun push diretto su `main`, nessun bypass dei gate.
 
 ## Dettagli recuperati
 
