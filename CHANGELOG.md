@@ -173,3 +173,5 @@ Riepiloghi aggiornati alle verifiche registrate. BRIDGE-011 conclusa nel perimet
 
 - Preparazione del controllo hosted separato per la regola 0.4.5 già candidata, senza modifiche alla Policy 1.0, al probe di attribuzione, alla CI documentale o ai contratti produttivi. Attivazione del ruleset subordinata a collaudo e GO owner; nessuna release.
 - Stato DataBrag, DiGEST e README aggiornati alle prove del ciclo ordinario del 29/12 (DES #59). Storico del 23–24/12 conservato.
+
+<!-- DES gate calibration only; never merge. -->
