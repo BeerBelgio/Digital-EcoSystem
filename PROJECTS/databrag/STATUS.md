@@ -5,20 +5,24 @@ work_state: "DONE"
 next_owner: "MATTE"
 priority: "UNVERIFIED"
 effort: "UNVERIFIED"
-observed_at: "2026-12-24"
-build_ref: "0.11.0 · Garden verificato al 22/12"
+observed_at: "2026-12-29"
+build_ref: "0.11.0 · Garden verificato al 29/12"
 next_action: "Nessuna attività aperta nel perimetro documentato."
 ---
 
 # DataBrag — Stato
 
 <!-- plain:begin -->
-> **In plain words** (English, non-normative) · revised 2026-12-24
+> **In plain words** (English, non-normative) · revised 2026-12-29
 >
-> Refreshes stopped on 23 December. The last verified snapshot remains available. Check the merge evidence and the independent census before resuming. Source 0.11.0 is on main. The last published source release is 0.10.0. The owner accepted DATABRAG-002 on 22 December.
+> The 23 December interruption is resolved. The 29 December intake following DES PR 59 succeeded and produced a current snapshot. Source 0.11.0 is on main. The last published source release is 0.10.0. The owner accepted DATABRAG-002 on 22 December.
 <!-- plain:end -->
 
-## Verifica del 24/12/2026
+## Verifica del 29/12/2026 — Garden ripristinato
+
+Il [ciclo ordinario DataBrag 52489494465](https://github.com/BeerBelgio/DataBrag/actions/runs/52489494465) è SUCCESS dopo il merge DES #59. [Snapshot pubblico](https://github.com/BeerBelgio/DataBrag/blob/8aa2e8ed87d31ccd56d8ce1db03674f54649136f/snapshots/current.json) al cutoff 29/12 09:18:08 UTC: COMMITS 1471, MERGES 148, RELEASES 27, PROJECTS 10, ACTIVITIES 4. SHA-256 snapshot confermato dalla ricevuta DiGEST; [pubblicazione](../digest/STATUS.md#verifica-del-29122026--garden-ripristinato). Il ripristino prospettico è attestato; nessun recupero retroattivo dei crediti esclusi. DATABRAG-002 resta DONE; fase e release sorgente invariate.
+
+## Verifica del 24/12/2026 — storico
 
 Ultimo ciclo riuscito il 22/12 ([DataBrag](https://github.com/BeerBelgio/DataBrag/actions/runs/51143429953), [DiGEST](https://github.com/BeerBelgio/DiGEST/actions/runs/51144134333)). Il 23/12 sono falliti 14 tentativi. La [verifica dei merge](https://github.com/BeerBelgio/DataBrag/actions/runs/51410604737) rileva che la base verificata per la PR DES #43 è cambiata dopo la #44. Il censimento è riuscito in 8 tentativi su 14. Per gli altri 6 la causa è ancora da isolare. Conservare la pubblicazione valida e le prove originali. DATABRAG-002 resta conclusa.
 

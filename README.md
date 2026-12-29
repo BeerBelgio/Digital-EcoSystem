@@ -22,7 +22,7 @@ DES coordinates knowledge, standards and the evolution of independent projects. 
 - [Research](RESEARCH/README.md): knowledge and ongoing studies.
 - [Changelog](CHANGELOG.md): system evolution.
 
-**Documentary edition 0.6.0 · governance 0.4.1 in force; recovery revision 0.4.2, communication revision 0.4.3, context rigor revision 0.4.4 and pre-merge rule revision 0.4.5 candidates.** The latest published documentary release is [DES 0.6.0](https://github.com/BeerBelgio/Digital-EcoSystem/releases/tag/0.6.0), published on 23 December 2026; Attribution Policy 1.0 is active. DESp remains frozen, with historical Actions disabled. Spatophillium has been LIVE since 8 December 2026. Since 18 December, the [Garden has eight indicators](SYSTEM/METRICS.md) on a hosted cycle. SOURCE FILES, LOC and DOCS describe the current patrimony of nine repositories. DiGEST updates the panel and the [canonical profile report](https://github.com/BeerBelgio/beerbelgio/blob/main/ABOUT-GARDEN.md). The [M4L Foundation](FOUNDATION/M4L/M4L-FOUNDATION.md) records the approved direction of implementation independence; no device or rights change is implied. See [LICENSE](LICENSE.md) and [NOTICE](NOTICE.md). The [CORE skills catalog](SKILLS/CATALOG.json) records host-specific evidence. The post-cleanup publication was verified on 22 December. [DataBrag](PROJECTS/databrag/STATUS.md) stopped refreshing the Garden on 23 December. The profile still shows the last verified snapshot.
+**Documentary edition 0.6.0 · governance 0.4.1 in force; recovery revision 0.4.2, communication revision 0.4.3, context rigor revision 0.4.4 and pre-merge rule revision 0.4.5 candidates.** The latest published documentary release is [DES 0.6.0](https://github.com/BeerBelgio/Digital-EcoSystem/releases/tag/0.6.0), published on 23 December 2026; Attribution Policy 1.0 is active. DESp remains frozen, with historical Actions disabled. Spatophillium has been LIVE since 8 December 2026. Since 18 December, the [Garden has eight indicators](SYSTEM/METRICS.md) on a hosted cycle. SOURCE FILES, LOC and DOCS describe the current patrimony of nine repositories. DiGEST updates the panel and the [canonical profile report](https://github.com/BeerBelgio/beerbelgio/blob/main/ABOUT-GARDEN.md). The [M4L Foundation](FOUNDATION/M4L/M4L-FOUNDATION.md) records the approved direction of implementation independence; no device or rights change is implied. See [LICENSE](LICENSE.md) and [NOTICE](NOTICE.md). The [CORE skills catalog](SKILLS/CATALOG.json) records host-specific evidence. The Garden recovered after the 23 December interruption. The [DataBrag intake](PROJECTS/databrag/STATUS.md) and [DiGEST publication](PROJECTS/digest/STATUS.md) were verified again on 29 December.
 
 
 <!-- DES:DASHBOARD:START -->
@@ -54,8 +54,8 @@ Sintesi leggibile senza troncature; apri la scheda del progetto per build, evide
 | [**Window Recorder**](PROJECTS/window-recorder/STATUS.md) | **FINAL:** Da verificare<br>**In corso:** Ricerca Gate B REV2 LAB | UNVERIFIED · MATTE |
 | [**Benchmark & Performance Tools**](PROJECTS/benchmark-performance-tools/STATUS.md) | **FINAL:** Nessuna release FINAL<br>**In corso:** 0.4.4 CANDIDATE | CANDIDATE · MATTE / ECHO |
 | [**CONSEQUENCE OF TIME**](PROJECTS/consequence-of-time/STATUS.md) | **FINAL:** Nessuna release FINAL<br>**In corso:** 0.1.7 CANDIDATE | CANDIDATE · MATTE / ECHO |
-| [**DataBrag**](PROJECTS/databrag/STATUS.md) | **FINAL:** Nessuna release FINAL pubblicata<br>**In corso:** 0.11.0 · Garden verificato al 22/12 | CANDIDATE · MATTE |
-| [**DiGEST**](PROJECTS/digest/STATUS.md) | **FINAL:** Nessuna release FINAL pubblicata<br>**In corso:** 0.17.0 · Garden verificato al 22/12 | STAGING · MATTE |
+| [**DataBrag**](PROJECTS/databrag/STATUS.md) | **FINAL:** Nessuna release FINAL pubblicata<br>**In corso:** 0.11.0 · Garden verificato al 29/12 | CANDIDATE · MATTE |
+| [**DiGEST**](PROJECTS/digest/STATUS.md) | **FINAL:** Nessuna release FINAL pubblicata<br>**In corso:** 0.17.0 · Garden verificato al 29/12 | STAGING · MATTE |
 
 ## 03 / RECENT ACTIVITY
 
@@ -76,11 +76,11 @@ Ultimo evento documentato per progetto; eventi dello stesso giorno non sono ordi
 
 build_ref valorizzato è un indicatore documentale esistente, non un conteggio di build verificate. La definizione di artefatto identificato resta da approvare.
 
-**Impronta fonti dashboard (SHA-256):** 3f7787acde1e. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
+**Impronta fonti dashboard (SHA-256):** 6d86f84bab9f. Derivata dai tre diari operativi di ogni progetto e dal generatore; indipendente da HEAD e dai commit automatici.
 
 Cicli di feedback, tempo di sviluppo e token: **non misurati**. Nessun dato privato viene esportato su profili pubblici.
 
-> Dashboard derivata da PROJECTS/*/{STATUS,NEXT-STEPS,CHANGELOG}.md. Ultima data delle osservazioni: **2026-12-24**. Una data di osservazione non è una verifica runtime.
+> Dashboard derivata da PROJECTS/*/{STATUS,NEXT-STEPS,CHANGELOG}.md. Ultima data delle osservazioni: **2026-12-29**. Una data di osservazione non è una verifica runtime.
 
 <!-- DES:DASHBOARD:END -->
 

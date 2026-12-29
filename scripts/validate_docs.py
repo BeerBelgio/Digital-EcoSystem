@@ -21,6 +21,7 @@ CI_FILES = {
     '.github/workflows/mc01-controlled-receipt-v1.yml',
     '.github/workflows/mc01-controlled-receipt.yml',
     '.github/workflows/semantic-flow-pages.yml',
+    '.github/workflows/des-premerge.yml',
 }
 MC01_SOFTWARE = {'SYSTEM/ATTRIBUTION/MC01/v1/mc01_probe.py'}
 SF_SITE_FILES = {'SEMANTIC-FLOW/index.html'}
