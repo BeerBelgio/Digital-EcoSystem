@@ -248,3 +248,5 @@ if __name__=='__main__':
     except (Exception,KeyboardInterrupt) as e:
         print('DES_PREMERGE_HOLD / '+(str(e) if type(e) is Hold else type(e).__name__))
         sys.exit(1)
+
+# Calibration-only prohibited change; never merge.
