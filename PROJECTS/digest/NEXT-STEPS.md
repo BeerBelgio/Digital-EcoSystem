@@ -1,12 +1,12 @@
 # DiGEST — Prossimi passi
 
 <!-- plain:begin -->
-> **In plain words** (English, non-normative) · revised 2026-12-24
+> **In plain words** (English, non-normative) · revised 2026-12-29
 >
-> DIGEST-002 is closed. The last successful render matches the 22 December snapshot. DiGEST is waiting for new verified input from DataBrag. Release approval is separate.
+> DIGEST-002 is closed. Garden updates recovered; the 29 December publication was verified. Release approval is separate.
 <!-- plain:end -->
 
-Nessuna attività aperta nel perimetro documentato. Per l’incidente successivo alla chiusura vedere lo [stato corrente](STATUS.md). La release richiede una decisione separata.
+Nessuna attività aperta nel perimetro documentato. Per il ripristino del Garden vedere lo [stato corrente](STATUS.md). La release richiede una decisione separata.
 
 ## Chiuso — DIGEST-002 / Prendere atto della pubblicazione automatica verificata · 2026-12-22
 

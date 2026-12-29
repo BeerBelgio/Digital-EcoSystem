@@ -5,20 +5,24 @@ work_state: "DONE"
 next_owner: "MATTE"
 priority: "UNVERIFIED"
 effort: "UNVERIFIED"
-observed_at: "2026-12-24"
-build_ref: "0.17.0 · Garden verificato al 22/12"
+observed_at: "2026-12-29"
+build_ref: "0.17.0 · Garden verificato al 29/12"
 next_action: "Nessuna attività aperta nel perimetro documentato."
 ---
 
 # DiGEST — Stato
 
 <!-- plain:begin -->
-> **In plain words** (English, non-normative) · revised 2026-12-24
+> **In plain words** (English, non-normative) · revised 2026-12-29
 >
-> The last successful render matches the 22 December snapshot. DiGEST is waiting for new verified input from DataBrag. Source 0.17.0 is on main. The last published source release is 0.16.0. The owner accepted DIGEST-002 on 22 December.
+> The Garden has recovered. On 29 December DiGEST published new input from DataBrag; the current profile shows the corresponding counts. Source 0.17.0 is on main. The last published source release is 0.16.0. The owner accepted DIGEST-002 on 22 December.
 <!-- plain:end -->
 
-## Verifica del 24/12/2026
+## Verifica del 29/12/2026 — Garden ripristinato
+
+Il [ciclo DiGEST 52490238927](https://github.com/BeerBelgio/DiGEST/actions/runs/52490238927) è SUCCESS. La [ricevuta](https://github.com/BeerBelgio/DiGEST/blob/017bbf3e7d620174e3ff8e17b491d6e7677a1cef/processed.json) corrisponde allo snapshot DataBrag del 29/12 09:18:08 UTC (SHA-256 verificato). Il [profilo pubblico](https://github.com/BeerBelgio/beerbelgio/tree/91a6c33bfe977a12de4ad65c0635f4540f0ec8aa) presenta COMMITS 1471, MERGES 148, RELEASES 27, PROJECTS 10, ACTIVITIES 4; censimento SOURCE FILES 662, LOC 102210, DOCS 378, coerente con il rapporto. DIGEST-002 resta DONE; nessuna promozione o release implicita.
+
+## Verifica del 24/12/2026 — storico
 
 Il [ciclo del 22/12](https://github.com/BeerBelgio/DiGEST/actions/runs/51144134333) ha pubblicato il Garden. Il [blocco a monte](../databrag/STATUS.md) impedisce di considerare aggiornati i dati sul profilo. DIGEST-002 resta conclusa. Verificare insieme snapshot, ricevuta, SVG e rapporto alla ripresa.
 
