@@ -357,7 +357,7 @@
       "title": "Recupera best practice web moderne per HTML, CSS e JavaScript lato client con il CLI GoogleChrome modern-web-guidance, sempre con telemetria disattivata.",
       "path": "DEVELOPMENT/modern-web-guidance/SKILL.md",
       "version": "0.1.0-draft",
-      "sha256": "045d1d3cf02b8c7e340856e7d9ca31ae72099765d07cceaeb761d2671d360d70",
+      "sha256": "462ff4b614927daebce8ac5a9a1ecb806544853e3a6ae1fc222bc27076902a67",
       "scope": "PUBLIC",
       "dependencies": [],
       "supersedes": null,

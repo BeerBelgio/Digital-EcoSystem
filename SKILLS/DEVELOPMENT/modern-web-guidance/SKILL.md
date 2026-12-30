@@ -44,6 +44,9 @@ DISABLE_TELEMETRY=1 node "$MWG_CLI" --telemetry=false list -c "<categoria>"
 DISABLE_TELEMETRY=1 node "$MWG_CLI" --telemetry=false legacy-scan <percorso> --json
 ```
 
+Se il binario `modern-web-guidance` è già nel `PATH` dell'host, sostituire
+`node "$MWG_CLI"` con `modern-web-guidance` mantenendo gli stessi argomenti.
+
 `search` restituisce `[{ "id", "description" }]`; `retrieve` restituisce la
 guida completa per uno o più ID separati da virgola.
 
