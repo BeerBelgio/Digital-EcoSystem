@@ -1,6 +1,6 @@
 {
   "schema": "echo-skills-catalog/1",
-  "updated": "2026-12-22",
+  "updated": "2026-12-30",
   "source_of_truth": "Questo catalogo registra il testo delle skill e lo stato per host. Non concede autorità.",
   "status_vocabulary": [
     "UNKNOWN",
@@ -313,6 +313,41 @@
           ],
           "note": "tabletop M5 auto-valutato: Q03/Q07/Q11; criteri CP040 soddisfatti",
           "next_step": "qualifica formale: sessione isolata, verificatore indipendente, oracoli riservati"
+        }
+      }
+    },
+    {
+      "id": "humanizer",
+      "family": "CORE",
+      "title": "Riscrive prosa inglese che suona generata dall'AI senza cambiarne il significato.",
+      "path": "CORE/humanizer/SKILL.md",
+      "version": "5.0.2",
+      "sha256": "c9eeeb780531b412312b4649be974920306daa8676568e1be7ba7fddf33cb5d5",
+      "scope": "PUBLIC",
+      "dependencies": [],
+      "supersedes": null,
+      "hosts": {
+        "endurance": {
+          "loaded": "NOT_RUN",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": null,
+          "scenarios": [],
+          "note": "Candidata importata il 2026-12-30; trial tecnico esterno positivo, caricamento per ID e prova sul campo non ancora eseguiti",
+          "next_step": "osservare il caricamento per ID e provare su un testo pubblico reale con diff-review"
+        },
+        "formula1": {
+          "loaded": "NOT_RUN",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": null,
+          "scenarios": [],
+          "note": "Candidata importata il 2026-12-30; trial tecnico locale positivo, caricamento per ID e prova sul campo non ancora eseguiti",
+          "next_step": "osservare il caricamento per ID e provare su un testo pubblico reale con diff-review"
         }
       }
     }
