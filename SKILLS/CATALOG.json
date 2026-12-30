@@ -350,7 +350,77 @@
           "next_step": "osservare il caricamento per ID e provare su un testo pubblico reale con diff-review"
         }
       }
+    },
+    {
+      "id": "modern-web-guidance",
+      "family": "DEVELOPMENT",
+      "title": "Recupera best practice web moderne per HTML, CSS e JavaScript lato client con il CLI GoogleChrome modern-web-guidance, sempre con telemetria disattivata.",
+      "path": "DEVELOPMENT/modern-web-guidance/SKILL.md",
+      "version": "0.1.0-draft",
+      "sha256": "045d1d3cf02b8c7e340856e7d9ca31ae72099765d07cceaeb761d2671d360d70",
+      "scope": "PUBLIC",
+      "dependencies": [],
+      "supersedes": null,
+      "hosts": {
+        "endurance": {
+          "loaded": "NOT_RUN",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": null,
+          "scenarios": [],
+          "note": "Candidata DES adattata dall'upstream Apache-2.0 il 2026-12-30; richiede CLI locale e telemetria disattivata; trial tecnico positivo, caricamento per ID e prova sul campo non eseguiti",
+          "next_step": "osservare il caricamento per ID e provare su un progetto web reale con telemetria spenta"
+        },
+        "formula1": {
+          "loaded": "NOT_RUN",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": null,
+          "scenarios": [],
+          "note": "Candidata DES adattata dall'upstream Apache-2.0 il 2026-12-30; richiede CLI locale e telemetria disattivata; trial tecnico positivo, caricamento per ID e prova sul campo non eseguiti",
+          "next_step": "osservare il caricamento per ID e provare su un progetto web reale con telemetria spenta"
+        }
+      }
+    },
+    {
+      "id": "artex",
+      "family": "OPERATIONS",
+      "title": "Scheda operativa DES per ARTEX, piattaforma self-hosted di penetration testing multi-agente, utilizzabile solo in un laboratorio isolato con mandato esplicito.",
+      "path": "OPERATIONS/artex/SKILL.md",
+      "version": "0.1.0-draft",
+      "sha256": "43b498fa246a787a358eb8fe70d51d9b2fd039d5143a5ab5b3ccde29e532128b",
+      "scope": "PUBLIC",
+      "dependencies": [],
+      "supersedes": null,
+      "hosts": {
+        "endurance": {
+          "loaded": "NOT_RUN",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": null,
+          "scenarios": [],
+          "note": "Candidata di riferimento redatta il 2026-12-30 su richiesta owner; nessuna esecuzione su host Echo, nessun trial operativo, upstream AGPL-3.0 non incluso",
+          "next_step": "decidere se usarla solo come riferimento documentale o pianificare un laboratorio isolato con mandato esplicito"
+        },
+        "formula1": {
+          "loaded": "NOT_RUN",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": null,
+          "scenarios": [],
+          "note": "Candidata di riferimento redatta il 2026-12-30 su richiesta owner; nessuna esecuzione su host Echo, nessun trial operativo, upstream AGPL-3.0 non incluso",
+          "next_step": "decidere se usarla solo come riferimento documentale o pianificare un laboratorio isolato con mandato esplicito"
+        }
+      }
     }
   ],
-  "skills_source": "DES SKILLS/CORE (checkout locale)"
+  "skills_source": "DES SKILLS (checkout locale)"
 }
