@@ -25,7 +25,19 @@ codice né documentazione copiata dall'upstream.
   AGPL-3.0 con i propri obblighi di sorgente.
 - ARTEX non è affiliato al DES e la scheda non implica endorsement.
 
+## Prova
+
+Trial di laboratorio del 2026-12-30 su VM Linux effimera con immagini GHCR
+`0.7.2`, modello locale 30B a 32K e target web sintetico: il ciclo planner →
+worker → sandbox → egress si è chiuso con un finding `high` (accesso diretto a
+una nota privata) e un'evidenza curl riproducibile, con audit e cattura
+traffico attivi. Limiti emersi: budget seed di 0.7.2 al 20% del timeout,
+budget intent insufficiente per legare il traffico, 3–4 minuti per turno su
+un M5 da 24 GB. Dettagli nel trial locale; nessun dato del trial è stato
+pubblicato in questo repository.
+
 ## Stato
 
-Candidata di riferimento, non qualificata, nessun trial operativo eseguito. Lo
-stato per host è in [CATALOG.json](../../CATALOG.json).
+Candidata di riferimento con trial di laboratorio positivo (2026-12-30), non
+qualificata e non eseguita su host Echo. Lo stato per host è in
+[CATALOG.json](../../CATALOG.json).

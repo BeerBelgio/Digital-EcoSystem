@@ -2,7 +2,7 @@
 name: artex
 description: Scheda operativa DES per ARTEX, piattaforma self-hosted di penetration testing multi-agente, utilizzabile solo in un laboratorio isolato con mandato esplicito; nessuna esecuzione sulle macchine Echo.
 metadata:
-  version: "0.1.0-draft"
+  version: "0.2.0-draft"
 ---
 # artex (CANDIDATA NON QUALIFICATA — SOLO LABORATORIO ISOLATO)
 
@@ -85,9 +85,37 @@ Questa è una **scheda di riferimento DES**: ARTEX non fornisce una propria
 - ARTEX esegue tool offensivi reali: un errore di scope può avere conseguenze
   legali. In caso di dubbio: STOP.
 
+## Note dal test di laboratorio (2026-12-30)
+
+- Provata la release GHCR **0.7.2** con un modello locale 30B a 32K di contesto
+  contro un target web sintetico in una VM Linux usa-e-getta: in due comandi
+  Bash il worker ha trovato una nota privata esposta senza autenticazione, letto
+  il token e creato un finding `high` con evidenza `curl` riproducibile.
+- **Modelli locali lenti:** in 0.7.2 il budget iniziale del seed è il 20% del
+  timeout del task; con un primo turno di 3–4 minuti un timeout di 900 s lo
+  interrompe a metà tool. Usare timeout >= 3600 s oppure una versione che
+  include il floor a 10 minuti (presente su `main` dopo 0.7.2). Verificare
+  sempre il comportamento della versione usata.
+- **Budget:** un budget intent di 40k token può esaurirsi prima di
+  `traffic_search`, lasciando un finding con `traffic_count: 0`. Per un finding
+  legato al traffico servono budget più ampi (indicativamente >= 120k per
+  intent e >= 300k per task) e la verifica di `traffic_count > 0`.
+- **API:** in 0.7.2 `task_mode: ctf` non esiste (usare `goal`), `seed_first_intent`
+  e `turbo` funzionano; cattura traffico e `agent_traffic_binding` vanno
+  abilitati esplicitamente. Lo scope va dichiarato sull'IP LAN del target,
+  perché l'egress proxy rifiuta loopback, subnet Docker ed egress-net.
+- **Host macOS/VM:** i bind mount possono far fallire il self-test di
+  isolamento del panel (`Bash can create files in /app/data`). L'overlay con
+  volumi nominati è la strada prevista; l'opt-out `ARTEX_ALLOW_UNISOLATED=1`
+  va usato solo in una VM effimera, mai sulle macchine Echo. Il sandbox worker
+  resta `ARTEX_SANDBOX=required`.
+- Il ciclo autonomo è utile su target piccoli e autorizzati, ma su un M5 da
+  24 GB con modello locale il costo è di minuti per turno: non è un flusso
+  quotidiano. La qualifica operativa resta da fare con un laboratorio dedicato.
+
 ## Stato
 
-Candidata di riferimento, **non qualificata** e mai eseguita su host Echo.
-Nessun trial operativo; su M5 resta solo documentale. Provenienza e licenza in
+Candidata di riferimento aggiornata con il trial di laboratorio del 2026-12-30:
+**non qualificata** e mai eseguita su host Echo. Provenienza e licenza in
 [PROVENANCE.md](PROVENANCE.md); stato per host in
 [CATALOG.json](../../CATALOG.json).

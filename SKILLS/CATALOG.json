@@ -391,8 +391,8 @@
       "family": "OPERATIONS",
       "title": "Scheda operativa DES per ARTEX, piattaforma self-hosted di penetration testing multi-agente, utilizzabile solo in un laboratorio isolato con mandato esplicito.",
       "path": "OPERATIONS/artex/SKILL.md",
-      "version": "0.1.0-draft",
-      "sha256": "43b498fa246a787a358eb8fe70d51d9b2fd039d5143a5ab5b3ccde29e532128b",
+      "version": "0.2.0-draft",
+      "sha256": "50064de17a46c8dbd5366b4996fff02d760a7d66341ae39bdf9b2a7a1f718d01",
       "scope": "PUBLIC",
       "dependencies": [],
       "supersedes": null,
@@ -405,8 +405,8 @@
           "activation": "UNKNOWN",
           "last_evidence": null,
           "scenarios": [],
-          "note": "Candidata di riferimento redatta il 2026-12-30 su richiesta owner; nessuna esecuzione su host Echo, nessun trial operativo, upstream AGPL-3.0 non incluso",
-          "next_step": "decidere se usarla solo come riferimento documentale o pianificare un laboratorio isolato con mandato esplicito"
+          "note": "Candidata di riferimento aggiornata il 2026-12-30 con trial di laboratorio positivo (release 0.7.2, modello locale 30B, target sintetico): IDOR trovata e finding high con evidenza curl; nessuna esecuzione su host Echo",
+          "next_step": "revisione owner del trial; decidere se promuovere a skill operativa di laboratorio o lasciarla scheda di riferimento"
         },
         "formula1": {
           "loaded": "NOT_RUN",
@@ -416,8 +416,8 @@
           "activation": "UNKNOWN",
           "last_evidence": null,
           "scenarios": [],
-          "note": "Candidata di riferimento redatta il 2026-12-30 su richiesta owner; nessuna esecuzione su host Echo, nessun trial operativo, upstream AGPL-3.0 non incluso",
-          "next_step": "decidere se usarla solo come riferimento documentale o pianificare un laboratorio isolato con mandato esplicito"
+          "note": "Candidata di riferimento aggiornata il 2026-12-30 con trial di laboratorio positivo (release 0.7.2, modello locale 30B, target sintetico): IDOR trovata e finding high con evidenza curl; nessuna esecuzione su host Echo",
+          "next_step": "revisione owner del trial; decidere se promuovere a skill operativa di laboratorio o lasciarla scheda di riferimento"
         }
       }
     }
