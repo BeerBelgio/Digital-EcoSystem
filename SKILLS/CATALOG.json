@@ -420,6 +420,41 @@
           "next_step": "revisione owner del trial; decidere se promuovere a skill operativa di laboratorio o lasciarla scheda di riferimento"
         }
       }
+    },
+    {
+      "id": "egm",
+      "family": "CORE",
+      "title": "Review fresh-eyes di design, specifiche e PR con il bundle EGM vendorizzato (Apache-2.0), reviewer in contesto fresco e read-only.",
+      "path": "CORE/egm/SKILL.md",
+      "version": "0.2.0-vendored",
+      "sha256": "724111d4c517e28cdb931331ab1e3f45ecd20387ad407da5138417239cd6895a",
+      "scope": "PUBLIC",
+      "dependencies": [],
+      "supersedes": null,
+      "hosts": {
+        "endurance": {
+          "loaded": "NOT_RUN",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": null,
+          "scenarios": [],
+          "note": "Bundle EGM vendorizzato il 2026-12-30; trial del metodo positivo su 3 reviewer in contesto fresco; verifica di parità con la copia DES in corso",
+          "next_step": "prova di review con i path DES e registrazione evidenza datata"
+        },
+        "formula1": {
+          "loaded": "NOT_RUN",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": null,
+          "scenarios": [],
+          "note": "Bundle EGM vendorizzato il 2026-12-30; non caricato né provato su questo host",
+          "next_step": "verificare disponibilità subagenti in contesto fresco e prova di review"
+        }
+      }
     }
   ],
   "skills_source": "DES SKILLS (checkout locale)"
