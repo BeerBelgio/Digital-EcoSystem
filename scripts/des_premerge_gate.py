@@ -122,9 +122,10 @@ def file_contract(f,n):
         if x and x.startswith(MANDATES):
             need(x==MANDATES+'pr-'+str(n)+'.json' and f['status']=='added','Mandato storico modificato')
 
-def sole_pr(get,n):
-    ps=page(get,R+'/pulls?state=open',maximum=100,key='number')
-    need([p['number'] for p in ps]==[n],'Una sola PR aperta richiesta')
+def fresh_guard(get,n,base,head):
+    identity(get(R+'/pulls/'+str(n)),n,base,head)
+    need(get(R+'/git/ref/heads/main')['object']['sha']==base,'main cambiato')
+    identity(get(R+'/pulls/'+str(n)),n,base,head)
 
 def docs_proof(raw,get,n,base,head):
     # The existing pinned CI checks out the synthetic merge commit. The full
@@ -144,7 +145,6 @@ def validate(n,get,log,now,expected_base=None,expected_head=None):
     need(type(n) is int and n>0,'Numero PR non valido')
     p=get(R+'/pulls/'+str(n));base=p['base']['sha'];head=p['head']['sha'];identity(p,n,base,head)
     need(expected_base in (None,base) and expected_head in (None,head),'Contesto del gate non corrente')
-    sole_pr(get,n)
     need(get(R+'/git/ref/heads/main')['object']['sha']==base,'main cambiato')
     files=page(get,R+'/pulls/'+str(n)+'/files',maximum=500,key='filename')
     need(len(files)==p['changed_files'],'Inventario file incompleto')
@@ -208,9 +208,7 @@ def validate(n,get,log,now,expected_base=None,expected_head=None):
     for r0 in (rr,cr):
         latest=get(R+'/actions/runs/'+str(r0['id']))
         need(latest['run_attempt']==1 and latest['conclusion']=='success' and latest['head_sha']==r0['head_sha'],'Run cambiato')
-    sole_pr(get,n)
-    identity(get(R+'/pulls/'+str(n)),n,base,head)
-    need(get(R+'/git/ref/heads/main')['object']['sha']==base,'main cambiato')
+    fresh_guard(get,n,base,head)
     return dict(pr=n,base=base,head=head,ag03_run=rr['id'],ag03_job=j['id'],ci_run=cr['id'],ci_job=cj['id'],ci_merge=merge_sha)
 def post(head,state,description):
     need(oid(head) and state in ('pending','failure','success'),'Status arguments invalid')
@@ -236,26 +234,31 @@ def evaluate(get,log,post,now,base):
     ps=page(get,R+'/pulls?state=open',maximum=100,key='number')
     if not ps:
         print('DES_PREMERGE_IDLE / nessuna PR aperta'); return 0
-    if len(ps)!=1:
-        for p in ps:
-            h=p['head']['sha']
-            if p['head']['repo'] and p['head']['repo']['id']==RID and oid(h):
-                post(h,'failure','Only one open DES PR is allowed')
-        raise Hold('Una sola PR aperta richiesta')
-    p=ps[0]; n=p['number']; head=p['head']['sha']
-    # External PRs have no supported status target; missing required status blocks.
-    need(p['head']['repo'] and p['head']['repo']['id']==RID and oid(head),'PR esterna non ammessa')
-    print('DES_PREMERGE_CANDIDATE / '+json.dumps({'pr':n,'base':base,'head':head},sort_keys=True),flush=True)
-    post(head,'pending','Checking original DES evidence')
-    try:
-        result=validate(n,get,log,now,base,head)
-        post(head,'success','Original evidence and exact base/head PASS')
-        print('DES_PREMERGE_PASS / '+json.dumps(result,sort_keys=True));return 0
-    except Exception as e:
-        # Never pass through untrusted API bodies, paths or commit messages.
-        post(head,'failure','DES evidence missing, stale or not permitted')
-        print('DES_PREMERGE_HOLD / '+(str(e) if type(e) is Hold else type(e).__name__))
-        return 1
+    holds=0
+    for p in ps:
+        n=p['number']; head=p['head']['sha']
+        repo=p.get('head',{}).get('repo') or {}
+        # External PRs have no supported status target; missing required status blocks.
+        if repo.get('id')!=RID or not oid(head):
+            print('DES_PREMERGE_HOLD / PR esterna non ammessa'); holds+=1; continue
+        # Draft PRs are not qualified; their mere presence must not block the others.
+        if p.get('draft') is True:
+            print('DES_PREMERGE_DRAFT / '+json.dumps({'pr':n,'head':head},sort_keys=True)); continue
+        if (p.get('base') or {}).get('sha')!=base:
+            post(head,'failure','Stale base: re-align and re-qualify')
+            print('DES_PREMERGE_HOLD / base stale: PR '+str(n)); holds+=1; continue
+        print('DES_PREMERGE_CANDIDATE / '+json.dumps({'pr':n,'base':base,'head':head},sort_keys=True),flush=True)
+        post(head,'pending','Checking original DES evidence')
+        try:
+            result=validate(n,get,log,now,base,head)
+            post(head,'success','Original evidence and exact base/head PASS')
+            print('DES_PREMERGE_PASS / '+json.dumps(result,sort_keys=True))
+        except Exception as e:
+            # Never pass through untrusted API bodies, paths or commit messages.
+            post(head,'failure','DES evidence missing, stale or not permitted')
+            print('DES_PREMERGE_HOLD / PR '+str(n)+' / '+(str(e) if type(e) is Hold else type(e).__name__))
+            holds+=1
+    return 1 if holds else 0
 
 def main():
     return evaluate(get,log,post,datetime.now(timezone.utc),hosted_context())

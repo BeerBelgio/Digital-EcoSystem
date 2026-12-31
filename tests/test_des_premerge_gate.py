@@ -115,7 +115,6 @@ class Fixture(unittest.TestCase):
                 self.files[1]['filename']=path
                 with self.assertRaises(g.Hold):self.runcheck()
                 self.files[1]['filename']='README.md'
-    def test_two_prs(self):self.more=True;self.reject()
     def test_status_success(self):
         writes=[];self.assertEqual(g.evaluate(self.get,self.log,lambda *a:writes.append(a),NOW,B),0)
         self.assertEqual([x[1] for x in writes],['pending','success'])
@@ -123,10 +122,141 @@ class Fixture(unittest.TestCase):
         writes=[];self.probe['conclusion']='skipped'
         self.assertEqual(g.evaluate(self.get,self.log,lambda *a:writes.append(a),NOW,B),1)
         self.assertEqual([x[1] for x in writes],['pending','failure'])
-    def test_status_two_prs(self):
-        writes=[];self.more=True
-        with self.assertRaises(g.Hold):g.evaluate(self.get,self.log,lambda *a:writes.append(a),NOW,B)
-        self.assertEqual([x[1] for x in writes],['failure','failure'])
+class MultiPRTests(unittest.TestCase):
+    def setUp(self):
+        self.data={x:x.encode() for x in g.PINS}
+        self.pins={k:g.sha(v) for k,v in self.data.items()}
+        self.patch=patch.object(g,'PINS',self.pins);self.patch.start();self.addCleanup(self.patch.stop)
+        self.manifest=b'{"schema":"multi"}'
+        self.main='a'*40;self.prs=[];self.cfg={};self.commits={};self.runs={};self.run_by_id={}
+        self.jobs={};self.job_kind={};self.merges={};self.writes=[]
+    def add_pr(self,n,head,base=None,draft=False,probe_conclusion='success',external=False):
+        base=base or self.main
+        files=[dict(filename=g.MANDATES+f'pr-{n}.json',status='added'),dict(filename='README.md',status='modified')]
+        commit=dict(files=deepcopy(files),sha=head,parents=[{'sha':base}],
+                    author={'id':g.OWNER,'login':g.OWNER_LOGIN,'type':'User'},
+                    committer={'id':g.OWNER,'login':g.OWNER_LOGIN,'type':'User'},
+                    commit={'author':{'name':'BeerBelgio','email':g.OWNER_EMAIL},
+                            'committer':{'name':'BeerBelgio','email':g.OWNER_EMAIL},
+                            'verification':{'verified':False,'reason':'unsigned','signature':None},
+                            'message':'update'})
+        self.commits[head]=commit
+        p=dict(id=999+n,number=n,state='open',draft=draft,merged=False,user={'id':g.OWNER},
+               base={'ref':'main','sha':base,'repo':{'id':g.RID}},
+               head={'sha':head,'repo':{'id':g.RID if not external else 999}},
+               changed_files=2,commits=1)
+        self.prs.append(p)
+        merge=f'{3000+n:040x}';self.merges[merge]=(base,head)
+        probe_id=1000+n;ci_id=2000+n
+        probe=dict(id=probe_id,path=g.PROBE,event='pull_request_target',head_sha=head,status='completed',
+                   conclusion=probe_conclusion,run_attempt=1,repository={'id':g.RID},workflow_id=436849470,
+                   actor={'id':g.OWNER},triggering_actor={'id':g.OWNER},run_started_at=START)
+        ci=dict(probe,id=ci_id,conclusion='success',path=g.CI,event='pull_request',workflow_id=g.CI_ID)
+        pjob=4000+n;cjob=5000+n
+        pj=dict(id=pjob,name='probe',conclusion='success',run_id=probe_id,head_sha=head,started_at=START,completed_at=END)
+        cj=dict(id=cjob,name='validate',conclusion='success',run_id=ci_id,head_sha=head,started_at=START,completed_at=END)
+        self.runs[head]=[probe,ci]
+        for r in (probe,ci):self.run_by_id[r['id']]=r
+        for j in (pj,cj):self.jobs[j['id']]=j
+        self.job_kind[pjob]=('probe',n,probe_id,head,base,merge)
+        self.job_kind[cjob]=('ci',n,ci_id,head,base,merge)
+        self.cfg[n]=dict(base=base,head=head,draft=draft,files=files,merge=merge,probe=probe,ci=ci,pjob=pjob,cjob=cjob)
+    def get(self,path,raw=False):
+        x=path.removeprefix(g.R);route=x.split('?')[0]
+        if route=='/git/ref/heads/main':return {'object':{'sha':self.main}}
+        if route=='/pulls':
+            return [dict(p,head=deepcopy(p['head']),base=deepcopy(p['base'])) for p in self.prs]
+        m=re.fullmatch(r'/pulls/(\d+)',route)
+        if m:
+            n=int(m.group(1));p=next((p for p in self.prs if p['number']==n),None)
+            if p:return deepcopy(p)
+        m=re.fullmatch(r'/pulls/(\d+)/files',route)
+        if m:return deepcopy(self.cfg[int(m.group(1))]['files'])
+        m=re.fullmatch(r'/pulls/(\d+)/commits',route)
+        if m:
+            c=self.cfg[int(m.group(1))];return [deepcopy(self.commits[c['head']])]
+        m=re.fullmatch(r'/commits/([a-f0-9]{40})',route)
+        if m and m.group(1) in self.commits:return deepcopy(self.commits[m.group(1)])
+        m=re.fullmatch(r'/git/commits/([a-f0-9]{40})',route)
+        if m and m.group(1) in self.merges:
+            base,head=self.merges[m.group(1)];return {'sha':m.group(1),'parents':[{'sha':base},{'sha':head}]}
+        if route.startswith('/contents/'):
+            name=route.removeprefix('/contents/')
+            if name in self.data:return self.data[name]
+            if name.startswith(g.MANDATES):return self.manifest
+        if route=='/actions/runs':
+            m=re.search(r'head_sha=([a-f0-9]{40})',x);vals=self.runs.get(m.group(1),[]) if m else []
+            return dict(total_count=len(vals),workflow_runs=deepcopy(vals))
+        m=re.fullmatch(r'/actions/runs/(\d+)',route)
+        if m and int(m.group(1)) in self.run_by_id:return deepcopy(self.run_by_id[int(m.group(1))])
+        m=re.fullmatch(r'/actions/runs/(\d+)/attempts/1/jobs',route)
+        if m:
+            rid=int(m.group(1));js=[j for j in self.jobs.values() if j['run_id']==rid]
+            return dict(total_count=len(js),jobs=deepcopy(js))
+        raise AssertionError(path)
+    def log(self,job):
+        kind,n,run_id,head,base,merge=self.job_kind[job]
+        if kind=='ci':
+            return ('git fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +'+merge+
+                    ':refs/remotes/pull/'+str(n)+'/merge\n').encode()
+        rec={'scope':'AG03_PREMERGE_EVIDENCE_V1','status':'PASS','policy':'DES_ATTRIBUTION_1_0',
+             'policy_sha256':self.pins['SYSTEM/ATTRIBUTION/POLICY.md'],'event':'pull_request_target',
+             'workflow_sha256':self.pins[g.PROBE],'repository_id':g.RID,'pull_request':n,'base':base,
+             'head':head,'workflow_sha':base,'schema':'DES_ATTRIBUTION_V1','actor_id':g.OWNER,
+             'run_id':run_id,'run_attempt':1,'manifest_sha256':g.sha(self.manifest),
+             'verifier_sha256':self.pins['scripts/check_attribution.py'],
+             'probe_sha256':self.pins['scripts/probe_attribution.py'],'credit_authorized':False}
+        return b'prefix AG03_PREMERGE_RECEIPT '+json.dumps(rec).encode()+b'\n'
+    def post(self,*args):self.writes.append(args)
+    def states(self,head):return [x[1] for x in self.writes if x[0]==head]
+    def descs(self,head):return [x[2] for x in self.writes if x[0]==head]
+    def test_two_ready_prs_same_base_both_pass(self):
+        self.add_pr(59,'1'*40);self.add_pr(60,'2'*40)
+        self.assertEqual(g.evaluate(self.get,self.log,self.post,NOW,self.main),0)
+        self.assertEqual(self.states('1'*40),['pending','success'])
+        self.assertEqual(self.states('2'*40),['pending','success'])
+    def test_validate_with_another_open_pr(self):
+        self.add_pr(59,'1'*40);self.add_pr(60,'2'*40)
+        self.assertEqual(g.validate(59,self.get,self.log,NOW)['pr'],59)
+    def test_draft_present_does_not_block_ready(self):
+        self.add_pr(59,'1'*40);self.add_pr(60,'2'*40,draft=True)
+        self.assertEqual(g.evaluate(self.get,self.log,self.post,NOW,self.main),0)
+        self.assertEqual(self.states('1'*40),['pending','success'])
+        self.assertEqual(self.states('2'*40),[])
+    def test_invalid_ready_pr_does_not_block_valid(self):
+        self.add_pr(59,'1'*40);self.add_pr(60,'2'*40,probe_conclusion='failure')
+        self.assertEqual(g.evaluate(self.get,self.log,self.post,NOW,self.main),1)
+        self.assertEqual(self.states('1'*40),['pending','success'])
+        self.assertEqual(self.states('2'*40),['pending','failure'])
+    def test_main_advance_invalidates_same_base_statuses(self):
+        self.add_pr(59,'1'*40);self.add_pr(60,'2'*40)
+        self.assertEqual(g.evaluate(self.get,self.log,self.post,NOW,self.main),0)
+        self.main='d'*40;self.writes.clear()
+        self.assertEqual(g.evaluate(self.get,self.log,self.post,NOW,self.main),1)
+        self.assertEqual(self.states('1'*40),['failure'])
+        self.assertEqual(self.states('2'*40),['failure'])
+        self.assertEqual(self.descs('1'*40),['Stale base: re-align and re-qualify'])
+    def test_second_same_base_requires_revalidation_after_main_advance(self):
+        self.add_pr(59,'1'*40);self.add_pr(60,'2'*40)
+        self.main='d'*40
+        with self.assertRaisesRegex(g.Hold,'main cambiato'):
+            g.validate(60,self.get,self.log,NOW)
+    def test_fresh_pr_passes_while_stale_pr_fails(self):
+        self.main='d'*40
+        self.add_pr(59,'1'*40,base='a'*40)
+        self.add_pr(60,'2'*40,base='d'*40)
+        self.assertEqual(g.evaluate(self.get,self.log,self.post,NOW,self.main),1)
+        self.assertEqual(self.states('1'*40),['failure'])
+        self.assertEqual(self.descs('1'*40),['Stale base: re-align and re-qualify'])
+        self.assertEqual(self.states('2'*40),['pending','success'])
+    def test_no_open_prs_is_idle(self):
+        self.assertEqual(g.evaluate(self.get,self.log,self.post,NOW,self.main),0)
+        self.assertEqual(self.writes,[])
+    def test_external_pr_does_not_block_internal(self):
+        self.add_pr(59,'1'*40);self.add_pr(60,'2'*40,external=True)
+        self.assertEqual(g.evaluate(self.get,self.log,self.post,NOW,self.main),1)
+        self.assertEqual(self.states('1'*40),['pending','success'])
+        self.assertEqual(self.states('2'*40),[])
 class PageTests(unittest.TestCase):
     def run_page(self,rows,key,field=None,maximum=500):
         pages=[rows[i:i+100] for i in range(0,len(rows),100)] or [[]]
