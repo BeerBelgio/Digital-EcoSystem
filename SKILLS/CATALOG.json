@@ -479,15 +479,15 @@
           "next_step": "osservare il caricamento per ID e provare sul campo"
         },
         "formula1": {
-          "loaded": "NOT_RUN",
+          "loaded": "PASS",
           "behavior": "UNKNOWN",
           "qualification": "NOT_DEMONSTRATED",
           "acceptance": "UNKNOWN",
           "activation": "UNKNOWN",
-          "last_evidence": null,
+          "last_evidence": "2026-12-31",
           "scenarios": [],
-          "note": "Vendorizzata il 2026-12-31 da ECC e6e4310; usata come gate di verifica automatica (anche per Ponytail); nessun caricamento per ID",
-          "next_step": "osservare il caricamento per ID e provare sul campo"
+          "note": "Caricamento per ID rilevato da OpenCode in sessione M5 (formula1) il 2026-12-31; comportamento non ancora provato",
+          "next_step": "prova sul campo e registrazione evidenza"
         }
       }
     },
@@ -514,15 +514,15 @@
           "next_step": "osservare il caricamento per ID e provare sul campo"
         },
         "formula1": {
-          "loaded": "NOT_RUN",
+          "loaded": "PASS",
           "behavior": "UNKNOWN",
           "qualification": "NOT_DEMONSTRATED",
           "acceptance": "UNKNOWN",
           "activation": "UNKNOWN",
-          "last_evidence": null,
+          "last_evidence": "2026-12-31",
           "scenarios": [],
-          "note": "Vendorizzata il 2026-12-31 da ECC e6e4310; supporta il gate di verifica contro i blind spot dello stesso modello",
-          "next_step": "osservare il caricamento per ID e provare sul campo"
+          "note": "Caricamento per ID rilevato da OpenCode in sessione M5 (formula1) il 2026-12-31; comportamento non ancora provato",
+          "next_step": "prova sul campo e registrazione evidenza"
         }
       }
     },
@@ -549,15 +549,15 @@
           "next_step": "osservare il caricamento per ID e provare sul campo"
         },
         "formula1": {
-          "loaded": "NOT_RUN",
+          "loaded": "PASS",
           "behavior": "UNKNOWN",
           "qualification": "NOT_DEMONSTRATED",
           "acceptance": "UNKNOWN",
           "activation": "UNKNOWN",
-          "last_evidence": null,
+          "last_evidence": "2026-12-31",
           "scenarios": [],
-          "note": "Vendorizzata il 2026-12-31 da ECC e6e4310; guida per confini di fiducia degli agenti",
-          "next_step": "osservare il caricamento per ID e provare sul campo"
+          "note": "Caricamento per ID rilevato da OpenCode in sessione M5 (formula1) il 2026-12-31; comportamento non ancora provato",
+          "next_step": "prova sul campo e registrazione evidenza"
         }
       }
     },
@@ -584,15 +584,15 @@
           "next_step": "osservare il caricamento per ID e provare sul campo"
         },
         "formula1": {
-          "loaded": "NOT_RUN",
+          "loaded": "PASS",
           "behavior": "UNKNOWN",
           "qualification": "NOT_DEMONSTRATED",
           "acceptance": "UNKNOWN",
           "activation": "UNKNOWN",
-          "last_evidence": null,
+          "last_evidence": "2026-12-31",
           "scenarios": [],
-          "note": "Vendorizzata il 2026-12-31 da ECC e6e4310; revisione statica config MCP",
-          "next_step": "osservare il caricamento per ID e provare sul campo"
+          "note": "Caricamento per ID rilevato da OpenCode in sessione M5 (formula1) il 2026-12-31; comportamento non ancora provato",
+          "next_step": "prova sul campo e registrazione evidenza"
         }
       }
     },
@@ -619,15 +619,15 @@
           "next_step": "osservare il caricamento per ID e provare sul campo"
         },
         "formula1": {
-          "loaded": "NOT_RUN",
+          "loaded": "PASS",
           "behavior": "UNKNOWN",
           "qualification": "NOT_DEMONSTRATED",
           "acceptance": "UNKNOWN",
           "activation": "UNKNOWN",
-          "last_evidence": null,
+          "last_evidence": "2026-12-31",
           "scenarios": [],
-          "note": "Promossa su decisione owner il 2026-12-31; vendorizzata da Ponytail c018488 (v5.4.0); gate obbligatorio con verification-loop + test/oracolo indipendenti",
-          "next_step": "osservare il caricamento per ID e provare sul campo"
+          "note": "Caricamento per ID rilevato da OpenCode in sessione M5 (formula1) il 2026-12-31; comportamento non ancora provato",
+          "next_step": "prova sul campo e registrazione evidenza"
         }
       }
     },
@@ -654,25 +654,25 @@
           "next_step": "osservare il caricamento per ID e provare sul campo"
         },
         "formula1": {
-          "loaded": "NOT_RUN",
+          "loaded": "PASS",
           "behavior": "UNKNOWN",
           "qualification": "NOT_DEMONSTRATED",
           "acceptance": "UNKNOWN",
           "activation": "UNKNOWN",
-          "last_evidence": null,
+          "last_evidence": "2026-12-31",
           "scenarios": [],
-          "note": "Adattamento DES il 2026-12-31 da ECC e6e4310; flusso manuale (nessun hook/observer OpenCode); upstream in UPSTREAM-SKILL.md",
-          "next_step": "osservare il caricamento per ID e provare sul campo"
+          "note": "Caricamento per ID rilevato da OpenCode in sessione M5 (formula1) il 2026-12-31; comportamento non ancora provato",
+          "next_step": "prova sul campo e registrazione evidenza"
         }
       }
     },
     {
       "id": "unified-memory",
       "family": "CORE",
-      "title": "Memoria portabile e handoff fra harness (ECC Memory Vault); runtime ecc-universal non installato.",
+      "title": "Memoria portabile e handoff fra harness (ECC Memory Vault), con runtime locale pinnato e MCP configurato su M5.",
       "path": "CORE/unified-memory/SKILL.md",
-      "version": "1.0.0-des.1",
-      "sha256": "c5e9105ee8dfd438d4edf0e6436afd64dc0b693a3c07f6b711dcb9085f0d5540",
+      "version": "1.0.0-des.2",
+      "sha256": "eb8ebbc56316325325ea0a2cfcafb81889b7c16c7e1ab50e43a0311e002380f2",
       "scope": "PUBLIC",
       "dependencies": [],
       "supersedes": null,
@@ -689,15 +689,15 @@
           "next_step": "osservare il caricamento per ID e provare sul campo"
         },
         "formula1": {
-          "loaded": "NOT_RUN",
+          "loaded": "PASS",
           "behavior": "UNKNOWN",
           "qualification": "NOT_DEMONSTRATED",
           "acceptance": "UNKNOWN",
           "activation": "UNKNOWN",
-          "last_evidence": null,
+          "last_evidence": "2026-12-31",
           "scenarios": [],
-          "note": "Adattamento DES il 2026-12-31 da ECC e6e4310; runtime ecc-universal non installato; upstream in UPSTREAM-SKILL.md",
-          "next_step": "osservare il caricamento per ID e provare sul campo"
+          "note": "Skill e MCP ecc-memory caricati e collegati su M5 il 2026-12-31; vault in Sandbox/vault/{project,team,user}; test CLI save/search/doctor positivo; comportamento sul campo non ancora provato",
+          "next_step": "prova handoff reale fra M5 e Intel e registrazione evidenza"
         }
       }
     },
@@ -724,15 +724,15 @@
           "next_step": "osservare il caricamento per ID e provare sul campo"
         },
         "formula1": {
-          "loaded": "NOT_RUN",
+          "loaded": "PASS",
           "behavior": "UNKNOWN",
           "qualification": "NOT_DEMONSTRATED",
           "acceptance": "UNKNOWN",
           "activation": "UNKNOWN",
-          "last_evidence": null,
+          "last_evidence": "2026-12-31",
           "scenarios": [],
-          "note": "Vendorizzata/adattata il 2026-12-31; trial M5 positivo su scaffold e race condition; richiede Bun per i model test; pin @anomaly/tear@0.4.0",
-          "next_step": "osservare il caricamento per ID e provare sul campo"
+          "note": "Caricamento per ID rilevato da OpenCode in sessione M5 (formula1) il 2026-12-31; comportamento non ancora provato",
+          "next_step": "prova sul campo e registrazione evidenza"
         }
       }
     },
@@ -759,15 +759,15 @@
           "next_step": "osservare il caricamento per ID e provare sul campo"
         },
         "formula1": {
-          "loaded": "NOT_RUN",
+          "loaded": "PASS",
           "behavior": "UNKNOWN",
           "qualification": "NOT_DEMONSTRATED",
           "acceptance": "UNKNOWN",
           "activation": "UNKNOWN",
-          "last_evidence": null,
+          "last_evidence": "2026-12-31",
           "scenarios": [],
-          "note": "Vendorizzata/adattata il 2026-12-31; trial M5 positivo su CLI e A/A reale; richiede Bun; pin @hona/strobe@0.44.1",
-          "next_step": "osservare il caricamento per ID e provare sul campo"
+          "note": "Caricamento per ID rilevato da OpenCode in sessione M5 (formula1) il 2026-12-31; comportamento non ancora provato",
+          "next_step": "prova sul campo e registrazione evidenza"
         }
       }
     }

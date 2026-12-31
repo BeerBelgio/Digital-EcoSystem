@@ -1,8 +1,8 @@
 ---
 name: unified-memory
-description: Memoria portabile e handoff fra harness secondo il modello ECC Memory Vault (ambiti, recall-before-write, evidenza non certezza); il runtime ecc-universal non è installato nel DES.
+description: Memoria portabile e handoff fra harness con ECC Memory Vault (ambiti, recall-before-write, evidenza non certezza); runtime locale pinnato e MCP configurati su M5, vault in Sandbox/vault.
 metadata:
-  version: "1.0.0-des.1"
+  version: "1.0.0-des.2"
 ---
 # Unified Memory — scheda DES
 
@@ -10,12 +10,23 @@ Candidata DES basata su `unified-memory` di ECC (MIT). Testo originale in
 [UPSTREAM-SKILL.md](UPSTREAM-SKILL.md); provenienza in
 [PROVENANCE.md](PROVENANCE.md). Questa scheda non concede autorità.
 
-## Stato del runtime
+## Stato del runtime (M5, 2026-12-31)
 
-L'upstream è solo una guida: i comandi `ecc memory ...`, l'MCP
-`ecc-memory-mcp` e la CLI richiedono il runtime npm **`ecc-universal`**, che
-nel DES **non è installato**. Non installarlo globalmente senza revisione e
-approvazione esplicita: pin della versione, integrità e trial isolato prima.
+Il runtime **`ecc-universal@2.2.3`** è installato localmente e pinnato in
+`~/.local/share/echo-tools/ecc-universal/` (symlink `~/.local/bin/ecc` e
+`~/.local/bin/ecc-memory-mcp`); nessun hook o installer ECC è stato eseguito.
+L'MCP `ecc-memory` è configurato in OpenCode con:
+
+- `ECC_MEMORY_HARNESS=opencode`
+- `ECC_MEMORY_PROJECT_ROOT=/Users/beerbelgio/Desktop/Echo/Sandbox/vault`
+- `ECC_MEMORY_USER_ROOT=/Users/beerbelgio/Desktop/Echo/Sandbox/vault/user`
+- `ECC_MEMORY_ALLOW_USER_SCOPE=1`
+
+Il vault vive in `Echo/Sandbox/vault/{project,team,user}`. Per la CLI da
+terminale usare le stesse variabili d'ambiente; non eseguire `ecc-install`,
+hook o altri comandi ECC senza approvazione. Su Intel il runtime va ancora
+installato con lo stesso pin e la stessa configurazione (vedi
+`PROVENANCE.md`/trial locale `trials/unified-memory/TRIAL.md`).
 
 ## Cosa si può fare senza runtime
 
