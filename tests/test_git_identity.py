@@ -73,6 +73,8 @@ class CanonicalSourceTests(unittest.TestCase):
         for repo in identity.REPOSITORIES:
             self.assertTrue(identity_source.is_protected(source, repo, '.github/workflows/attribution-identity.yml'))
         self.assertFalse(identity_source.is_protected(source, 'BeerBelgio/DataBrag', 'README.md'))
+        self.assertFalse(identity_source.is_protected(source, 'BeerBelgio/DataBrag', '.github/workflows/qualification-attribution-identity.yml'))
+        self.assertTrue(identity_source.is_protected(source, 'BeerBelgio/DataBrag', '.github/workflows/attribution-identity.yml'))
         self.assertTrue(identity_source.is_protected(source, 'BeerBelgio/Digital-EcoSystem', 'scripts/check-git-identity.py'))
         self.assertFalse(identity_source.is_protected(source, 'BeerBelgio/Digital-EcoSystem', 'SYSTEM/ATTRIBUTION/mandates/pr-61.json'))
         with self.assertRaises(ValueError):

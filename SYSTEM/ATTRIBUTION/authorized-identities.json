@@ -44,8 +44,10 @@
       "full_name": "BeerBelgio/DataBrag",
       "id": 1471968926,
       "protected": {
-        "paths": [],
-        "prefixes": [".github/"],
+        "paths": [
+          ".github/workflows/attribution-identity.yml"
+        ],
+        "prefixes": [],
         "exempt_prefixes": []
       }
     },
@@ -53,8 +55,10 @@
       "full_name": "BeerBelgio/DiGEST",
       "id": 1472046653,
       "protected": {
-        "paths": [],
-        "prefixes": [".github/"],
+        "paths": [
+          ".github/workflows/attribution-identity.yml"
+        ],
+        "prefixes": [],
         "exempt_prefixes": []
       }
     },
@@ -62,8 +66,10 @@
       "full_name": "BeerBelgio/index-html",
       "id": 1383674086,
       "protected": {
-        "paths": [],
-        "prefixes": [".github/"],
+        "paths": [
+          ".github/workflows/attribution-identity.yml"
+        ],
+        "prefixes": [],
         "exempt_prefixes": []
       }
     },
@@ -71,8 +77,10 @@
       "full_name": "BeerBelgio/beerbelgio.github.io",
       "id": 1366402920,
       "protected": {
-        "paths": [],
-        "prefixes": [".github/"],
+        "paths": [
+          ".github/workflows/attribution-identity.yml"
+        ],
+        "prefixes": [],
         "exempt_prefixes": []
       }
     },
@@ -80,8 +88,10 @@
       "full_name": "BeerBelgio/b4-m4l",
       "id": 1427040556,
       "protected": {
-        "paths": [],
-        "prefixes": [".github/"],
+        "paths": [
+          ".github/workflows/attribution-identity.yml"
+        ],
+        "prefixes": [],
         "exempt_prefixes": []
       }
     },
@@ -89,8 +99,10 @@
       "full_name": "BeerBelgio/email-signatures",
       "id": 1456893713,
       "protected": {
-        "paths": [],
-        "prefixes": [".github/"],
+        "paths": [
+          ".github/workflows/attribution-identity.yml"
+        ],
+        "prefixes": [],
         "exempt_prefixes": []
       }
     },
@@ -98,8 +110,10 @@
       "full_name": "BeerBelgio/beerbelgio",
       "id": 1432354652,
       "protected": {
-        "paths": [],
-        "prefixes": [".github/"],
+        "paths": [
+          ".github/workflows/attribution-identity.yml"
+        ],
+        "prefixes": [],
         "exempt_prefixes": []
       }
     }

@@ -36,7 +36,7 @@ PINS={
  'scripts/probe_attribution.py':'dcadaeb6192174748281162953243518da88b1956f15704c9d0bfa688bd3b68d',
  'scripts/check_attribution.py':'d818a8cdf1df52a849090ae15b108321f1d884175650078cd229ccf337045c55',
  CI:'21edad85295cdbc452ed4800e56fe55836d609059f7fa96d7cd8d9aa299e1e17',
- 'SYSTEM/ATTRIBUTION/authorized-identities.json':'f28aea0325636431d0545a03d1df782e28b1715e115e61f56c36941a077c3022',
+ 'SYSTEM/ATTRIBUTION/authorized-identities.json':'5c826464d0562c2fd3c9e46cd177145f93d6317e79fa7813c7818008b5c62c77',
  'scripts/identity_source.py':'b176e2f94d4c8a7e4aec1f6972fcc19f7c415c6aa6c3701d5efc369a42aefc9e',
  'scripts/check-git-identity.py':'b74f1e31935374563290cdee18acd8ac47876d40a063050ff4d05d48a2071f9a',
  '.github/workflows/attribution-identity.yml':'d6e4b8055b5214a930e5e21d32e45312da6709def1eb69d6d1153447c521b92d'}
