@@ -14,7 +14,13 @@ class Fixture(unittest.TestCase):
     def setUp(self):
         self.p=dict(id=999,number=N,state='open',draft=False,merged=False,user={'id':g.OWNER},base={'ref':'main','sha':B,'repo':{'id':g.RID}},head={'sha':H,'repo':{'id':g.RID}},changed_files=2,commits=1)
         self.files=[dict(filename=g.MANDATES+f'pr-{N}.json',status='added'),dict(filename='README.md',status='modified')]
-        self.commit=dict(files=deepcopy(self.files),sha=H,parents=[{'sha':B}],author={'id':g.OWNER,'type':'User'},committer={'id':g.OWNER,'type':'User'},commit={'verification':{'verified':False,'reason':'unsigned','signature':None},'message':'update'})
+        self.commit=dict(files=deepcopy(self.files),sha=H,parents=[{'sha':B}],
+                         author={'id':g.OWNER,'login':g.OWNER_LOGIN,'type':'User'},
+                         committer={'id':g.OWNER,'login':g.OWNER_LOGIN,'type':'User'},
+                         commit={'author':{'name':'BeerBelgio','email':g.OWNER_EMAIL},
+                                 'committer':{'name':'BeerBelgio','email':g.OWNER_EMAIL},
+                                 'verification':{'verified':False,'reason':'unsigned','signature':None},
+                                 'message':'update'})
         self.data={x:x.encode() for x in g.PINS};self.pins={k:g.sha(v) for k,v in self.data.items()};self.patch=patch.object(g,'PINS',self.pins);self.patch.start();self.addCleanup(self.patch.stop)
         self.manifest=b'{"schema":"fixture"}'
         self.probe=dict(id=1,path=g.PROBE,event='pull_request_target',head_sha=H,status='completed',conclusion='success',run_attempt=1,repository={'id':g.RID},workflow_id=436849470,actor={'id':g.OWNER},triggering_actor={'id':g.OWNER},run_started_at=START)

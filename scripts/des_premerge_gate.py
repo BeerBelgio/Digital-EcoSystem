@@ -8,11 +8,20 @@ import shutil
 import subprocess
 import sys
 from datetime import datetime, timezone
+from pathlib import Path
 
-REPO='BeerBelgio/Digital-EcoSystem'
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import identity_source
+
+_IDENTITIES = identity_source.load()
+REPO = _IDENTITIES['canonical_repository']
 R='/repos/'+REPO
-RID=1478953693
-OWNER=310602177
+RID = identity_source.repository(_IDENTITIES, REPO)['id']
+OWNER = _IDENTITIES['owner']['account_id']
+OWNER_LOGIN = _IDENTITIES['owner']['login']
+OWNER_EMAIL = _IDENTITIES['owner']['email']
+FORBIDDEN_TRAILER = re.compile(r'(?im)^\s*(?:' + '|'.join(
+    re.escape(k) for k in _IDENTITIES['gate']['forbidden_trailer_keys']) + r')\s*:')
 ACTIVATED='2026-12-01T11:04:15Z'
 PROBE='.github/workflows/attribution-probe.yml'
 CI='.github/workflows/document-validation.yml'
@@ -25,8 +34,12 @@ PINS={
  'SYSTEM/ATTRIBUTION/POLICY.md':'5425b8f1ee972ff672a9eb648433dfcf1b1e9d5b3b5ffd7df661c821e67fcd04',
  PROBE:'f4aec100777f6a73ebd29fdc685d15a5c1c7baaa67ce1f75e788b1a50a94a188',
  'scripts/probe_attribution.py':'dcadaeb6192174748281162953243518da88b1956f15704c9d0bfa688bd3b68d',
- 'scripts/check_attribution.py':'feb0c7b13eca6d563f24fececef97799abb8fbe5ad88244ba264602b408451b7',
- CI:'21edad85295cdbc452ed4800e56fe55836d609059f7fa96d7cd8d9aa299e1e17'}
+ 'scripts/check_attribution.py':'d818a8cdf1df52a849090ae15b108321f1d884175650078cd229ccf337045c55',
+ CI:'21edad85295cdbc452ed4800e56fe55836d609059f7fa96d7cd8d9aa299e1e17',
+ 'SYSTEM/ATTRIBUTION/authorized-identities.json':'f28aea0325636431d0545a03d1df782e28b1715e115e61f56c36941a077c3022',
+ 'scripts/identity_source.py':'b176e2f94d4c8a7e4aec1f6972fcc19f7c415c6aa6c3701d5efc369a42aefc9e',
+ 'scripts/check-git-identity.py':'b74f1e31935374563290cdee18acd8ac47876d40a063050ff4d05d48a2071f9a',
+ '.github/workflows/attribution-identity.yml':'d6e4b8055b5214a930e5e21d32e45312da6709def1eb69d6d1153447c521b92d'}
 PROTECTED=set(PINS)|{'SYSTEM/RECOVERY-SOURCES.json','SYSTEM/ATTRIBUTION/MC01/v1/mc01_probe.py',
  'SYSTEM/ATTRIBUTION/MC01/v1/MC01-POLICY.md','.github/workflows/mc01-attribution-v1.yml',
  'SYSTEM/ATTRIBUTION/MC01/commits-frontier.json'}
@@ -149,10 +162,13 @@ def validate(n,get,log,now,expected_base=None,expected_head=None):
         c=get(R+'/commits/'+k);v=c['commit']['verification']
         need(c['sha']==k and [a['sha'] for a in c['parents']]==[prev]
              and [a['sha'] for a in row['parents']]==[prev]
-             and all((c.get(a) or {}).get('id')==OWNER and c[a].get('type')=='User' for a in ('author','committer'))
+             and all((c.get(a) or {}).get('id')==OWNER and (c.get(a) or {}).get('login')==OWNER_LOGIN
+                     and (c.get(a) or {}).get('type')=='User' for a in ('author','committer'))
+             and c['commit']['author']['email']==OWNER_EMAIL
+             and c['commit']['committer']['email']==OWNER_EMAIL
              and (v['verified'] is True and v['reason']=='valid'
                   or v['verified'] is False and v['reason']=='unsigned' and v.get('signature') is None)
-             and not re.search(r'^\s*Co-authored-by\s*:',c['commit']['message'],re.I|re.M),'Oggetto commit non qualificabile')
+             and not FORBIDDEN_TRAILER.search(c['commit']['message']),'Oggetto commit non qualificabile')
         changed=c.get('files')
         need(isinstance(changed,list) and 0<len(changed)<100,'Inventario file del commit non qualificato')
         for f in changed:

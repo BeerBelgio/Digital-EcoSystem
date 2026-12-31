@@ -1,0 +1,61 @@
+# Reusable hosted identity gate. The caller pins a full trusted DES commit.
+# It verifies every PR commit, never executes PR code, and fails closed.
+name: Attribution identity gate
+on:
+  workflow_call:
+    inputs:
+      des_ref:
+        description: Full 40-hex SHA of the trusted DES revision holding policy and verifier
+        required: true
+        type: string
+permissions:
+  contents: read
+  pull-requests: read
+  statuses: write
+jobs:
+  identity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Validate trusted DES pin
+        env:
+          DES_REF: ${{ inputs.des_ref }}
+          TARGET_REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'PY'
+          import os, re, sys
+          ref = os.environ.get('DES_REF', '')
+          repo = os.environ.get('TARGET_REPO', '')
+          if not re.fullmatch(r'[0-9a-f]{40}', ref):
+              sys.exit('des_ref must be a full 40-hex commit SHA')
+          if not re.fullmatch(r'BeerBelgio/[A-Za-z0-9._-]+', repo):
+              sys.exit('unexpected repository')
+          PY
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: BeerBelgio/Digital-EcoSystem
+          ref: ${{ inputs.des_ref }}
+          path: trusted-des
+          persist-credentials: false
+          fetch-depth: 1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.11'
+      - name: Verify all pull request commits
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TARGET_REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          test -n "$PR_NUMBER"
+          test -n "$BASE_SHA"
+          test -n "$HEAD_SHA"
+          python3 -B trusted-des/scripts/check-git-identity.py \
+            --github-pr "$TARGET_REPO" \
+            --pr-number "$PR_NUMBER" \
+            --base "$BASE_SHA" \
+            --head "$HEAD_SHA" \
+            --post-status

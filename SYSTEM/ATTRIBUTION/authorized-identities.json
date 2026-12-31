@@ -1,0 +1,107 @@
+{
+  "schema": "DES_AUTHORIZED_IDENTITIES_V1",
+  "canonical_repository": "BeerBelgio/Digital-EcoSystem",
+  "policy": "SYSTEM/ATTRIBUTION/POLICY.md",
+  "owner": {
+    "account_id": 310602177,
+    "login": "BeerBelgio",
+    "email": "310602177+BeerBelgio@users.noreply.github.com",
+    "verification_repository": "BeerBelgio/Digital-EcoSystem",
+    "verification_commit": "d64135f38a4404ed8a35423b49b98e241d3f73c4"
+  },
+  "gate": {
+    "context": "attribution / authorized identity",
+    "forbidden_trailer_keys": [
+      "co-authored-by",
+      "co-author",
+      "co-committer",
+      "co-committed-by"
+    ]
+  },
+  "governed_repositories": [
+    {
+      "full_name": "BeerBelgio/Digital-EcoSystem",
+      "id": 1478953693,
+      "protected": {
+        "paths": [
+          "SYSTEM/RECOVERY-SOURCES.json",
+          "SYSTEM/ATTRIBUTION/MC01/v1/mc01_probe.py",
+          "SYSTEM/ATTRIBUTION/MC01/v1/MC01-POLICY.md",
+          "SYSTEM/ATTRIBUTION/MC01/commits-frontier.json"
+        ],
+        "prefixes": [
+          ".github/",
+          "scripts/",
+          "tests/",
+          "SYSTEM/ATTRIBUTION/"
+        ],
+        "exempt_prefixes": [
+          "SYSTEM/ATTRIBUTION/mandates/"
+        ]
+      }
+    },
+    {
+      "full_name": "BeerBelgio/DataBrag",
+      "id": 1471968926,
+      "protected": {
+        "paths": [],
+        "prefixes": [".github/"],
+        "exempt_prefixes": []
+      }
+    },
+    {
+      "full_name": "BeerBelgio/DiGEST",
+      "id": 1472046653,
+      "protected": {
+        "paths": [],
+        "prefixes": [".github/"],
+        "exempt_prefixes": []
+      }
+    },
+    {
+      "full_name": "BeerBelgio/index-html",
+      "id": 1383674086,
+      "protected": {
+        "paths": [],
+        "prefixes": [".github/"],
+        "exempt_prefixes": []
+      }
+    },
+    {
+      "full_name": "BeerBelgio/beerbelgio.github.io",
+      "id": 1366402920,
+      "protected": {
+        "paths": [],
+        "prefixes": [".github/"],
+        "exempt_prefixes": []
+      }
+    },
+    {
+      "full_name": "BeerBelgio/b4-m4l",
+      "id": 1427040556,
+      "protected": {
+        "paths": [],
+        "prefixes": [".github/"],
+        "exempt_prefixes": []
+      }
+    },
+    {
+      "full_name": "BeerBelgio/email-signatures",
+      "id": 1456893713,
+      "protected": {
+        "paths": [],
+        "prefixes": [".github/"],
+        "exempt_prefixes": []
+      }
+    },
+    {
+      "full_name": "BeerBelgio/beerbelgio",
+      "id": 1432354652,
+      "protected": {
+        "paths": [],
+        "prefixes": [".github/"],
+        "exempt_prefixes": []
+      }
+    }
+  ]
+}

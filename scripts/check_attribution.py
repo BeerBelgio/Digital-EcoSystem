@@ -6,10 +6,16 @@ import json
 from pathlib import Path
 import re
 import subprocess
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import identity_source
 
 SCHEMA = 'DES_ATTRIBUTION_V1'
-REPOSITORY_ID = 1478953693
-OWNER_ID = 310602177
+_IDENTITIES = identity_source.load()
+REPOSITORY_ID = identity_source.repository(
+    _IDENTITIES, _IDENTITIES['canonical_repository'])['id']
+OWNER_ID = _IDENTITIES['owner']['account_id']
 ROOT = 'SYSTEM/ATTRIBUTION/mandates'
 MAX_BYTES = 4096
 SHA = re.compile(r'[0-9a-f]{40}')

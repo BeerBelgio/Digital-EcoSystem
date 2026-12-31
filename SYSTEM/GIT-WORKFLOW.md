@@ -1,7 +1,7 @@
 # Git, versioning e rilascio
 
 <!-- plain:begin -->
-> **In plain words** (English, non-normative) · revised 2026-12-29
+> **In plain words** (English, non-normative) · revised 2026-12-31
 >
 > Main is the authoritative source; work is done on isolated branches. A branch is deleted only after integration and positive verification, never if it contains unmerged work or a necessary rollback.
 >
@@ -10,6 +10,8 @@
 > PR in Draft before GO. Before merge, documentary CI SUCCESS and the trusted receipt on the current base/head are needed, distinct from CI. Declared roles: OWNER, OWNER_DELEGATED, canonical internal collaboration Codex/Echo/INTERNAL, single agent NONE_DECLARED; mixed or external cases in review. Owner merge; post-merge and release promotion are distinct. Private proofs do not go in public manifests.
 >
 > Pre-merge rule (governance revision 0.4.5 candidate): work from current main on one isolated linear branch with one responsible executor. Do not modify protected attribution, workflow or runtime files in an ordinary PR; coordinate them separately with DataBrag/DiGEST and the owner. Documentary CI and the trusted receipt must both be SUCCESS on the exact same base/head. Skipped, failed, cancelled, rerun or stale-base/head runs do not qualify; if main or the PR head changes, re-qualify before merge. Keep one PR at a time. The read-only local owner check runs immediately before merge against the current base/head; after PASS the owner merges at once with a merge commit and verifies the result. It supplements, and does not replace, GitHub CI and the attribution gate. A separate hosted check is prepared; it becomes mandatory only after positive and negative qualification and owner ruleset activation.
+>
+> Cross-repository attribution (governance revision 0.4.6 candidate): the canonical authorized identity source is one DES JSON file; local checks are advisory preventive controls, and the hosted identity gate verifies every commit of a PR from a pinned trusted DES revision, including account association, secondary attribution and protected paths. Missing, skipped or failed controls are never PASS. It becomes mandatory for each governed repository only after positive and negative qualification and owner activation of the required status check in its ruleset.
 >
 > Actions runtime: for the DES JS workflows, Node 24 is declared with updated Actions, without suppressing warnings; the rule applies only to the DES, not to the product repos. Continuity rules: the PR and the commit/tag preserve traceability even if the temporary branch is deleted; do not enable automatic deletion as a substitute for post-merge verification; forbid force-push and deletion of main, verifying the protections actually active separately.
 <!-- plain:end -->
@@ -37,6 +39,16 @@ Il nuovo workflow `DES pre-merge gate` verifica le prove originali sulla revisio
 È obbligatorio soltanto dopo collaudo hosted positivo e negativo e attivazione owner nel ruleset main, con modalità strict (base aggiornata) e solo merge commit. Una PR ordinaria non modifica `.github/`, `scripts/`, `tests/` o i contratti di attribuzione/recupero, salvo il nuovo mandato numerato. Per manutenzione di questi confini serve un mandato separato e una finestra owner, con backup del ruleset, verifica di impatto DataBrag/DiGEST e riqualifica prima di riattivare il blocco; nessun bypass permanente.
 
 Se manca una prova, il merge resta fermo: attendere le verifiche originali o, se necessario, avviare dall'owner il solo probe di attribuzione sul base/head corrente. Un controllo verde su una base vecchia non vale. Il pre-merge locale e il readback post-merge restano necessari. Il controllo impedisce errori ordinari, non sostituisce la protezione delle credenziali owner.
+
+## Attribuzione cross-repository (revisione 0.4.6 candidata)
+
+Regola candidata per tutte le otto repository governate (`Digital-EcoSystem`, `DataBrag`, `DiGEST`, `index-html`, `beerbelgio.github.io`, `b4-m4l`, `email-signatures`, `beerbelgio`); efficace dopo accettazione owner e attivazione dei rispettivi ruleset.
+
+- **Fonte canonica unica.** `SYSTEM/ATTRIBUTION/authorized-identities.json` definisce account owner, email operativa approvata, commit pubblico di verifica, elenco repository e percorsi protetti. Policy, verificatore e fonte si leggono dalla revisione DES fidata (pin SHA completo), mai dal candidato.
+- **Controlli locali preventivi.** `scripts/check-git-identity.py` supporta identità effettiva (`--repo`), commit (`--commit`), intervallo lineare (`--range BASE..HEAD`), readback REST (`--github-repo`), modalità PR (`--github-pr`) e verifica della fonte (`--verify-source`). I controlli locali sono advisory e aggirabili: non sostituiscono il gate hosted.
+- **Gate hosted obbligatorio dopo attivazione.** Il workflow riutilizzabile DES `attribution-identity.yml`, richiamato da un caller `.github/workflows/attribution-identity.yml` in ciascuna repository con `pull_request_target` dalla base e pin SHA completo DES, verifica tutti i commit della PR, catena lineare, autore/committer Git e associazione account GitHub, trailer secondari vietati e assenza di modifiche ai percorsi protetti (`.github/` incluso in ogni repository; per DES anche `scripts/`, `tests/`, `SYSTEM/ATTRIBUTION/` salvo mandati numerati). Pubblica il contesto `attribution / authorized identity`. Controllo assente, saltato o in errore non è PASS; cambio di `main` o `head` richiede nuova verifica.
+- **Attivazione e rollback.** Ogni repository ha piano di attivazione e backup del ruleset; il required status check viene aggiunto dall'owner solo dopo qualificazione positiva e negativa hosted sulla revisione fidata. Per DES il gate `DES / pre-merge exact base-head` resta obbligatorio e condivide la fonte canonica. Per `email-signatures` e `beerbelgio` il ruleset iniziale va creato/esteso secondo il piano. Nessuna attivazione è implicita.
+- **Firma e attribuzione secondaria.** La firma del commit resta distinta dall'identità autorizzata: un commit unsigned con identità corretta è ammesso; `Co-authored-by` e equivalenti sono rifiutati nei commit interni. L'esecutore effettivo resta dichiarato nel manifest. Vedi [Attribution README](ATTRIBUTION/README.md) e [contratto di integrazione](ATTRIBUTION/INTEGRATION-CONTRACT.md).
 
 ## Dettagli recuperati
 
