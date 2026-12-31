@@ -1,0 +1,16 @@
+# Hosted attribution identity gate caller for DES ordinary PRs.
+# Uses the trusted reusable workflow from the base revision; no PR code is run.
+name: Attribution identity gate
+on:
+  pull_request_target:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review, converted_to_draft]
+permissions:
+  contents: read
+  pull-requests: read
+  statuses: write
+jobs:
+  identity:
+    uses: ./.github/workflows/attribution-identity.yml
+    with:
+      des_ref: ${{ github.event.pull_request.base.sha }}

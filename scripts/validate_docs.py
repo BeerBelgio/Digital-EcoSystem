@@ -27,6 +27,7 @@ CI_FILES = {
     '.github/workflows/semantic-flow-pages.yml',
     '.github/workflows/des-premerge.yml',
     '.github/workflows/attribution-identity.yml',
+    '.github/workflows/attribution-identity-caller.yml',
 }
 MC01_SOFTWARE = {'SYSTEM/ATTRIBUTION/MC01/v1/mc01_probe.py'}
 SF_SITE_FILES = {'SEMANTIC-FLOW/index.html'}
