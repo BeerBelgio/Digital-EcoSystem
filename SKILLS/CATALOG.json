@@ -770,6 +770,41 @@
           "next_step": "prova sul campo e registrazione evidenza"
         }
       }
+    },
+    {
+      "id": "web-perimeter-owasp-2025-audit",
+      "family": "OPERATIONS",
+      "title": "Audit passivo del perimetro web (header, cache, file esposti, crawler) come controllo periodico dei siti pubblici Echo.",
+      "path": "OPERATIONS/web-perimeter-owasp-2025-audit/SKILL.md",
+      "version": "1.0.0-vendored",
+      "sha256": "5d17ded8c4d59e9a465fb4cd2b443a9f6cb01b92396296c476f837e785cbae87",
+      "scope": "PUBLIC",
+      "dependencies": [],
+      "supersedes": null,
+      "hosts": {
+        "endurance": {
+          "loaded": "NOT_RUN",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": null,
+          "scenarios": [],
+          "note": "Vendorizzata il 2026-12-31 da ECC e6e4310 su decisione owner; controllo periodico perimetro web; trial M5 positivo su siti pubblici",
+          "next_step": "caricamento per ID e audit periodico registrato"
+        },
+        "formula1": {
+          "loaded": "PASS",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": "2026-12-31",
+          "scenarios": [],
+          "note": "Caricamento per ID rilevato da OpenCode in sessione M5 (formula1) il 2026-12-31; vendorizzata da ECC e6e4310; comportamento non ancora provato",
+          "next_step": "primo audit periodico registrato"
+        }
+      }
     }
   ],
   "skills_source": "DES SKILLS (checkout locale)"
