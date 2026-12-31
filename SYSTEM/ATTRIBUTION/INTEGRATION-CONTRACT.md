@@ -21,7 +21,7 @@ python3 -B scripts/check-git-identity.py --repo <clone>
 - Deve risultare `PASS` con autore e committer uguali all'identità owner canonica.
 - Se l'ambiente non configura `user.name`/`user.email`, il controllo deve dare `HOLD`: non fare commit con il fallback locale o con identità generiche.
 - Non usare override (`git -c user.email=...`, `GIT_AUTHOR_*`, `GIT_COMMITTER_*`, `--author`) per aggirare il controllo. L'identità corretta si imposta nella configurazione locale del clone, non in quella globale.
-- Un commit `unsigned` con identità corretta è ammesso: la firma è distinta dall'identità autorizzata.
+- Un commit `unsigned` con identità corretta è ammesso: la firma è distinta dall'identità autorizzata. Sono ammessi solo `verified=true/reason=valid` o `verified=false/reason=unsigned/signature=null`; gli altri stati sono rifiutati.
 
 ## 3. Prima del push (locale, preventivo)
 
@@ -39,7 +39,7 @@ python3 -B scripts/check-git-identity.py --repo <clone> --commit <SIGLA_COMPLETA
 
 ## 4. Gate hosted e merge
 
-- Il gate hosted riutilizzabile DES esegue, su ogni PR interna, la verifica di tutti i commit, delle associazioni account, dei trailer secondari e dei percorsi protetti, e pubblica il contesto `attribution / authorized identity`.
+- Il gate hosted riutilizzabile DES esegue, su ogni PR interna **Ready** (le Draft non producono PASS), la verifica di tutti i commit, delle associazioni account, dei trailer secondari, degli stati firma ammessi e dei percorsi protetti (`.github/` in ogni repository; in DES anche `scripts/`, `tests/`, `SYSTEM/ATTRIBUTION/`, con eccezione del solo nuovo `mandates/pr-N.json`), e pubblica il contesto `attribution / authorized identity`.
 - Controllo assente, saltato, in errore o non eseguibile non è `PASS`. `main` o `head` cambiati invalidano la verifica e richiedono nuovo run.
 - Dopo l'attivazione owner del required status check nel ruleset, il merge è possibile solo con il contesto `SUCCESS` sull'esatta coppia base/head; per DES restano obbligatori anche `DES / pre-merge exact base-head` e `validate`.
 - Solo l'owner esegue merge, attivazione ruleset, chiusura delle PR superseded e modifiche alle identità autorizzate.

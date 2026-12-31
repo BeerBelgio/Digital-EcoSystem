@@ -8,6 +8,21 @@ on:
         description: Full 40-hex SHA of the trusted DES revision holding policy and verifier
         required: true
         type: string
+      pr_number:
+        description: Optional PR number override for explicit qualification invocation
+        required: false
+        type: string
+        default: ''
+      base_sha:
+        description: Optional PR base SHA override for explicit qualification invocation
+        required: false
+        type: string
+        default: ''
+      head_sha:
+        description: Optional PR head SHA override for explicit qualification invocation
+        required: false
+        type: string
+        default: ''
 permissions:
   contents: read
   pull-requests: read
@@ -45,9 +60,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           TARGET_REPO: ${{ github.repository }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
-          BASE_SHA: ${{ github.event.pull_request.base.sha }}
-          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_NUMBER: ${{ inputs.pr_number || github.event.pull_request.number }}
+          BASE_SHA: ${{ inputs.base_sha || github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ inputs.head_sha || github.event.pull_request.head.sha }}
         run: |
           set -euo pipefail
           test -n "$PR_NUMBER"

@@ -26,7 +26,7 @@ OWNER_LOGIN = identity.OWNER_LOGIN
 
 def api_commit(sha, *, author_email=OWNER_EMAIL, committer_email=OWNER_EMAIL,
                author_id=OWNER_ID, committer_id=OWNER_ID, message='fixture',
-               verified=False, reason='unsigned', parents=None, files=None):
+               verified=False, reason='unsigned', signature=None, parents=None, files=None):
     return {
         'sha': sha,
         'parents': [{'sha': p} for p in (parents if parents is not None else [BASE])],
@@ -34,7 +34,7 @@ def api_commit(sha, *, author_email=OWNER_EMAIL, committer_email=OWNER_EMAIL,
             'author': {'name': 'BeerBelgio', 'email': author_email},
             'committer': {'name': 'BeerBelgio', 'email': committer_email},
             'message': message,
-            'verification': {'verified': verified, 'reason': reason, 'signature': None},
+            'verification': {'verified': verified, 'reason': reason, 'signature': signature},
         },
         'author': ({'id': author_id, 'login': OWNER_LOGIN if author_id == OWNER_ID else 'other', 'type': 'User'}
                    if author_id is not None else None),
@@ -73,10 +73,16 @@ class CanonicalSourceTests(unittest.TestCase):
         for repo in identity.REPOSITORIES:
             self.assertTrue(identity_source.is_protected(source, repo, '.github/workflows/attribution-identity.yml'))
         self.assertFalse(identity_source.is_protected(source, 'BeerBelgio/DataBrag', 'README.md'))
-        self.assertFalse(identity_source.is_protected(source, 'BeerBelgio/DataBrag', '.github/workflows/qualification-attribution-identity.yml'))
+        self.assertTrue(identity_source.is_protected(source, 'BeerBelgio/DataBrag', '.github/workflows/qualification-attribution-identity.yml'))
         self.assertTrue(identity_source.is_protected(source, 'BeerBelgio/DataBrag', '.github/workflows/attribution-identity.yml'))
+        self.assertTrue(identity_source.is_protected(source, 'BeerBelgio/DataBrag', '.github/workflows/other.yml'))
         self.assertTrue(identity_source.is_protected(source, 'BeerBelgio/Digital-EcoSystem', 'scripts/check-git-identity.py'))
-        self.assertFalse(identity_source.is_protected(source, 'BeerBelgio/Digital-EcoSystem', 'SYSTEM/ATTRIBUTION/mandates/pr-61.json'))
+        self.assertTrue(identity_source.is_protected(source, 'BeerBelgio/Digital-EcoSystem', 'SYSTEM/ATTRIBUTION/mandates/pr-61.json'))
+        self.assertFalse(identity.protected_change(source, 'BeerBelgio/Digital-EcoSystem', 'SYSTEM/ATTRIBUTION/mandates/pr-61.json', 'added', 61))
+        self.assertTrue(identity.protected_change(source, 'BeerBelgio/Digital-EcoSystem', 'SYSTEM/ATTRIBUTION/mandates/pr-60.json', 'added', 61))
+        self.assertTrue(identity.protected_change(source, 'BeerBelgio/Digital-EcoSystem', 'SYSTEM/ATTRIBUTION/mandates/pr-61.json', 'modified', 61))
+        self.assertTrue(identity.protected_change(source, 'BeerBelgio/Digital-EcoSystem', 'SYSTEM/ATTRIBUTION/mandates/pr-61.json', 'added', 62))
+        self.assertFalse(identity.protected_change(source, 'BeerBelgio/DataBrag', 'SYSTEM/ATTRIBUTION/mandates/pr-61.json', 'added', 61))
         with self.assertRaises(ValueError):
             identity_source.repository(source, 'BeerBelgio/other')
 
@@ -247,7 +253,7 @@ class LocalIdentityTests(unittest.TestCase):
 class PullRequestGateTests(unittest.TestCase):
     def setUp(self):
         self.pr = {
-            'number': 7, 'state': 'open', 'merged': False, 'draft': True,
+            'number': 7, 'state': 'open', 'merged': False, 'draft': False,
             'user': {'id': OWNER_ID, 'login': OWNER_LOGIN, 'type': 'User'},
             'base': {'ref': 'main', 'sha': BASE, 'repo': {'id': 1471968926, 'full_name': 'BeerBelgio/DataBrag'}},
             'head': {'ref': 'echo/fixture', 'sha': HEAD, 'repo': {'id': 1471968926, 'full_name': 'BeerBelgio/DataBrag'}},
@@ -290,6 +296,29 @@ class PullRequestGateTests(unittest.TestCase):
         self.assertEqual(out['signatures']['unsigned'], 1)
         self.assertFalse(out['credit_authorized'])
 
+    def test_draft_pr_rejected(self):
+        self.pr['draft'] = True
+        with self.assertRaisesRegex(ValueError, 'not ready for review'):
+            self.run_check()
+
+    def test_invalid_signature_state_rejected(self):
+        for change in ({'verified': False, 'reason': 'invalid', 'signature': 'bad'},
+                       {'verified': False, 'reason': 'unknown_key', 'signature': 'x'},
+                       {'verified': False, 'reason': 'unsigned', 'signature': 'x'},
+                       {'verified': True, 'reason': 'unsigned', 'signature': None}):
+            with self.subTest(change=change):
+                detail = api_commit(HEAD, parents=[BASE], **change)
+                self.commits = [detail]
+                self.details = {HEAD: detail}
+                with self.assertRaisesRegex(ValueError, 'signature state'):
+                    self.run_check()
+
+    def test_valid_signature_accepted(self):
+        detail = api_commit(HEAD, parents=[BASE], verified=True, reason='valid', signature='sig')
+        self.commits = [detail]
+        self.details = {HEAD: detail}
+        self.assertEqual(self.run_check()['signatures']['verified'], 1)
+
     def test_unauthorized_author_and_committer(self):
         for change in ({'author_id': 82985995}, {'committer_id': 82985995},
                        {'author_id': None}, {'committer_id': None},
@@ -320,13 +349,17 @@ class PullRequestGateTests(unittest.TestCase):
             self.run_check()
 
     def test_protected_workflow_change_in_pr_and_intermediate(self):
-        self.files = [{'filename': '.github/workflows/attribution-identity.yml'}]
-        with self.assertRaisesRegex(ValueError, 'protected'):
-            self.run_check()
-        self.files = [{'filename': 'README.md'}]
+        for path in ('.github/workflows/attribution-identity.yml', '.github/workflows/other.yml'):
+            with self.subTest(path=path):
+                self.setUp()
+                self.files = [{'filename': path, 'status': 'added'}]
+                with self.assertRaisesRegex(ValueError, 'protected'):
+                    self.run_check()
+        self.setUp()
+        self.files = [{'filename': 'README.md', 'status': 'modified'}]
         middle = '3' * 40
-        bad = api_commit(middle, parents=[BASE], files=[{'filename': '.github/workflows/attribution-identity.yml'}])
-        good = api_commit(HEAD, parents=[middle])
+        bad = api_commit(middle, parents=[BASE], files=[{'filename': '.github/workflows/other.yml', 'status': 'added'}])
+        good = api_commit(HEAD, parents=[middle], files=[{'filename': 'README.md', 'status': 'modified'}])
         self.pr['commits'] = 2
         self.commits = [bad, good]
         self.details = {middle: bad, HEAD: good}
@@ -334,7 +367,7 @@ class PullRequestGateTests(unittest.TestCase):
             self.run_check()
 
     def test_rename_of_protected_path_rejected(self):
-        self.files = [{'filename': 'docs/x.yml', 'previous_filename': '.github/workflows/attribution-identity.yml'}]
+        self.files = [{'filename': 'docs/x.yml', 'previous_filename': '.github/workflows/attribution-identity.yml', 'status': 'renamed'}]
         with self.assertRaisesRegex(ValueError, 'protected'):
             self.run_check()
 

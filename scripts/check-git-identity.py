@@ -24,6 +24,7 @@ OWNER_EMAIL = _IDENTITIES['owner']['email']
 REPOSITORIES = tuple(r['full_name'] for r in _IDENTITIES['governed_repositories'])
 GATE_CONTEXT = _IDENTITIES['gate']['context']
 FORBIDDEN_TRAILERS = tuple(_IDENTITIES['gate']['forbidden_trailer_keys'])
+MANDATES = 'SYSTEM/ATTRIBUTION/mandates/'
 IDENT = re.compile(r'^(.+) <([^<>]+)> (\d+) ([+-]\d{4})$')
 SHA = re.compile(r'^[a-f0-9]{40}$')
 MAX_PR_COMMITS = 100
@@ -130,7 +131,13 @@ def verify_api_commit(data, source):
     verification = git.get('verification')
     if not isinstance(verification, dict) or not isinstance(verification.get('verified'), bool):
         raise ValueError('signature state unavailable')
-    return bool(verification['verified'])
+    if verification['verified'] is True:
+        if verification.get('reason') != 'valid':
+            raise ValueError('signature state not admissible')
+        return True
+    if verification.get('reason') != 'unsigned' or verification.get('signature') is not None:
+        raise ValueError('signature state not admissible')
+    return False
 
 
 def gh_commit(github_repo, commit, source):
@@ -226,6 +233,15 @@ def check(repo, commit=None, github_repo=None, range_spec=None, source=None):
             'author_email': author[1], 'committer_email': committer[1]}
 
 
+def protected_change(source, repo, path, status, number):
+    """Return True unless the path is an allowed new numbered DES mandate."""
+    if not isinstance(path, str) or not path:
+        return True
+    if repo == source['canonical_repository'] and path.startswith(MANDATES):
+        return not (status == 'added' and path == f'{MANDATES}pr-{number}.json')
+    return identity_source.is_protected(source, repo, path)
+
+
 def check_pr(repo, number, base, head, source=None):
     """Hosted check: verify every PR commit, association, chain and boundary."""
     if source is None:
@@ -247,6 +263,8 @@ def check_pr(repo, number, base, head, source=None):
             raise ValueError('invalid pull request payload')
         if pr.get('number') != number or pr.get('state') != 'open' or pr.get('merged') is not False:
             raise ValueError('pull request is not an open unmerged PR')
+        if pr.get('draft') is not False:
+            raise ValueError('pull request is not ready for review')
         verify_account(pr.get('user'), owner, 'pull request author')
         base_repo = (pr.get('base') or {}).get('repo') or {}
         head_repo = (pr.get('head') or {}).get('repo') or {}
@@ -274,9 +292,10 @@ def check_pr(repo, number, base, head, source=None):
     if len(files) != changed_files:
         raise ValueError('pull request file inventory incomplete')
     for row in files:
-        for path in (row.get('filename'), row.get('previous_filename')):
-            if path and identity_source.is_protected(source, repo, path):
-                raise ValueError('protected attribution boundary modified')
+        if (protected_change(source, repo, row.get('filename'), row.get('status'), number)
+                or (row.get('previous_filename')
+                    and protected_change(source, repo, row.get('previous_filename'), 'renamed', number))):
+            raise ValueError('protected attribution boundary modified')
 
     declared = pr.get('commits')
     if type(declared) is not int or not 0 < declared <= MAX_PR_COMMITS:
@@ -312,9 +331,10 @@ def check_pr(repo, number, base, head, source=None):
         if not isinstance(touched, list) or len(touched) >= MAX_PR_FILES:
             raise ValueError('commit file inventory incomplete or too large')
         for item in touched:
-            for path in (item.get('filename'), item.get('previous_filename')):
-                if path and identity_source.is_protected(source, repo, path):
-                    raise ValueError('protected attribution boundary modified in an intermediate commit')
+            if (protected_change(source, repo, item.get('filename'), item.get('status'), number)
+                    or (item.get('previous_filename')
+                        and protected_change(source, repo, item.get('previous_filename'), 'renamed', number))):
+                raise ValueError('protected attribution boundary modified in an intermediate commit')
         previous = sha
     if previous != head:
         raise ValueError('pull request commit chain does not end at head')

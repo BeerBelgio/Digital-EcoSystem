@@ -36,10 +36,10 @@ PINS={
  'scripts/probe_attribution.py':'dcadaeb6192174748281162953243518da88b1956f15704c9d0bfa688bd3b68d',
  'scripts/check_attribution.py':'d818a8cdf1df52a849090ae15b108321f1d884175650078cd229ccf337045c55',
  CI:'21edad85295cdbc452ed4800e56fe55836d609059f7fa96d7cd8d9aa299e1e17',
- 'SYSTEM/ATTRIBUTION/authorized-identities.json':'5c826464d0562c2fd3c9e46cd177145f93d6317e79fa7813c7818008b5c62c77',
+ 'SYSTEM/ATTRIBUTION/authorized-identities.json':'208207f03061940b4517a0c7e0f99b93da647a1f73fe0bbece1db3c047d6a3f0',
  'scripts/identity_source.py':'b176e2f94d4c8a7e4aec1f6972fcc19f7c415c6aa6c3701d5efc369a42aefc9e',
- 'scripts/check-git-identity.py':'b74f1e31935374563290cdee18acd8ac47876d40a063050ff4d05d48a2071f9a',
- '.github/workflows/attribution-identity.yml':'d6e4b8055b5214a930e5e21d32e45312da6709def1eb69d6d1153447c521b92d'}
+ 'scripts/check-git-identity.py':'4354c8e136f1b8c016fe0a81239e5a21de5ad4d8b7db527d014b5b591ec6b3be',
+ '.github/workflows/attribution-identity.yml':'3c3c2b186457d85d131dbfc88674f844ba3c6176a8e5ce912ba5493961d27e81'}
 PROTECTED=set(PINS)|{'SYSTEM/RECOVERY-SOURCES.json','SYSTEM/ATTRIBUTION/MC01/v1/mc01_probe.py',
  'SYSTEM/ATTRIBUTION/MC01/v1/MC01-POLICY.md','.github/workflows/mc01-attribution-v1.yml',
  'SYSTEM/ATTRIBUTION/MC01/commits-frontier.json'}
