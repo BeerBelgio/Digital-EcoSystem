@@ -1,6 +1,6 @@
 {
   "schema": "echo-skills-catalog/1",
-  "updated": "2026-12-22",
+  "updated": "2026-12-31",
   "source_of_truth": "Questo catalogo registra il testo delle skill e lo stato per host. Non concede autorità.",
   "status_vocabulary": [
     "UNKNOWN",
@@ -315,7 +315,497 @@
           "next_step": "qualifica formale: sessione isolata, verificatore indipendente, oracoli riservati"
         }
       }
+    },
+    {
+      "id": "humanizer",
+      "family": "CORE",
+      "title": "Riscrive prosa inglese che suona generata dall'AI senza cambiarne il significato.",
+      "path": "CORE/humanizer/SKILL.md",
+      "version": "5.0.2",
+      "sha256": "c9eeeb780531b412312b4649be974920306daa8676568e1be7ba7fddf33cb5d5",
+      "scope": "PUBLIC",
+      "dependencies": [],
+      "supersedes": null,
+      "hosts": {
+        "endurance": {
+          "loaded": "NOT_RUN",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": null,
+          "scenarios": [],
+          "note": "Candidata importata il 2026-12-30; trial tecnico esterno positivo, caricamento per ID e prova sul campo non ancora eseguiti",
+          "next_step": "osservare il caricamento per ID e provare su un testo pubblico reale con diff-review"
+        },
+        "formula1": {
+          "loaded": "NOT_RUN",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": null,
+          "scenarios": [],
+          "note": "Candidata importata il 2026-12-30; trial tecnico locale positivo, caricamento per ID e prova sul campo non ancora eseguiti",
+          "next_step": "osservare il caricamento per ID e provare su un testo pubblico reale con diff-review"
+        }
+      }
+    },
+    {
+      "id": "modern-web-guidance",
+      "family": "DEVELOPMENT",
+      "title": "Recupera best practice web moderne per HTML, CSS e JavaScript lato client con il CLI GoogleChrome modern-web-guidance, sempre con telemetria disattivata.",
+      "path": "DEVELOPMENT/modern-web-guidance/SKILL.md",
+      "version": "0.1.0-draft",
+      "sha256": "462ff4b614927daebce8ac5a9a1ecb806544853e3a6ae1fc222bc27076902a67",
+      "scope": "PUBLIC",
+      "dependencies": [],
+      "supersedes": null,
+      "hosts": {
+        "endurance": {
+          "loaded": "NOT_RUN",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": null,
+          "scenarios": [],
+          "note": "Candidata DES adattata dall'upstream Apache-2.0 il 2026-12-30; richiede CLI locale e telemetria disattivata; trial tecnico positivo, caricamento per ID e prova sul campo non eseguiti",
+          "next_step": "osservare il caricamento per ID e provare su un progetto web reale con telemetria spenta"
+        },
+        "formula1": {
+          "loaded": "NOT_RUN",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": null,
+          "scenarios": [],
+          "note": "Candidata DES adattata dall'upstream Apache-2.0 il 2026-12-30; richiede CLI locale e telemetria disattivata; trial tecnico positivo, caricamento per ID e prova sul campo non eseguiti",
+          "next_step": "osservare il caricamento per ID e provare su un progetto web reale con telemetria spenta"
+        }
+      }
+    },
+    {
+      "id": "artex",
+      "family": "OPERATIONS",
+      "title": "Scheda operativa DES per ARTEX, piattaforma self-hosted di penetration testing multi-agente, utilizzabile solo in un laboratorio isolato con mandato esplicito.",
+      "path": "OPERATIONS/artex/SKILL.md",
+      "version": "0.2.0-draft",
+      "sha256": "50064de17a46c8dbd5366b4996fff02d760a7d66341ae39bdf9b2a7a1f718d01",
+      "scope": "PUBLIC",
+      "dependencies": [],
+      "supersedes": null,
+      "hosts": {
+        "endurance": {
+          "loaded": "NOT_RUN",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": null,
+          "scenarios": [],
+          "note": "Candidata di riferimento aggiornata il 2026-12-30 con trial di laboratorio positivo (release 0.7.2, modello locale 30B, target sintetico): IDOR trovata e finding high con evidenza curl; nessuna esecuzione su host Echo",
+          "next_step": "revisione owner del trial; decidere se promuovere a skill operativa di laboratorio o lasciarla scheda di riferimento"
+        },
+        "formula1": {
+          "loaded": "NOT_RUN",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": null,
+          "scenarios": [],
+          "note": "Candidata di riferimento aggiornata il 2026-12-30 con trial di laboratorio positivo (release 0.7.2, modello locale 30B, target sintetico): IDOR trovata e finding high con evidenza curl; nessuna esecuzione su host Echo",
+          "next_step": "revisione owner del trial; decidere se promuovere a skill operativa di laboratorio o lasciarla scheda di riferimento"
+        }
+      }
+    },
+    {
+      "id": "egm",
+      "family": "CORE",
+      "title": "Review fresh-eyes di design, specifiche e PR con il bundle EGM vendorizzato (Apache-2.0), reviewer in contesto fresco e read-only.",
+      "path": "CORE/egm/SKILL.md",
+      "version": "0.2.0-vendored",
+      "sha256": "724111d4c517e28cdb931331ab1e3f45ecd20387ad407da5138417239cd6895a",
+      "scope": "PUBLIC",
+      "dependencies": [],
+      "supersedes": null,
+      "hosts": {
+        "endurance": {
+          "loaded": "NOT_RUN",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": null,
+          "scenarios": [],
+          "note": "Bundle EGM vendorizzato il 2026-12-30; trial del metodo positivo su 3 reviewer in contesto fresco; verifica di parità con la copia DES in corso",
+          "next_step": "prova di review con i path DES e registrazione evidenza datata"
+        },
+        "formula1": {
+          "loaded": "NOT_RUN",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": null,
+          "scenarios": [],
+          "note": "Bundle EGM vendorizzato il 2026-12-30; non caricato né provato su questo host",
+          "next_step": "verificare disponibilità subagenti in contesto fresco e prova di review"
+        }
+      }
+    },
+    {
+      "id": "verification-loop",
+      "family": "DEVELOPMENT",
+      "title": "Verifica modifiche con build, type, lint, test, scan segreti e diff; report fail-closed.",
+      "path": "DEVELOPMENT/verification-loop/SKILL.md",
+      "version": "1.0.0-vendored",
+      "sha256": "cf417253fe0768476c8a8b6c984ca833932cbe67ed120a0e96890e89bd98d1eb",
+      "scope": "PUBLIC",
+      "dependencies": [],
+      "supersedes": null,
+      "hosts": {
+        "endurance": {
+          "loaded": "NOT_RUN",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": null,
+          "scenarios": [],
+          "note": "Vendorizzata il 2026-12-31 da ECC e6e4310; usata come gate di verifica automatica (anche per Ponytail); nessun caricamento per ID",
+          "next_step": "osservare il caricamento per ID e provare sul campo"
+        },
+        "formula1": {
+          "loaded": "PASS",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": "2026-12-31",
+          "scenarios": [],
+          "note": "Caricamento per ID rilevato da OpenCode in sessione M5 (formula1) il 2026-12-31; comportamento non ancora provato",
+          "next_step": "prova sul campo e registrazione evidenza"
+        }
+      }
+    },
+    {
+      "id": "ai-regression-testing",
+      "family": "DEVELOPMENT",
+      "title": "Metodo di regression testing per AI-assisted development e blind spot dello stesso modello.",
+      "path": "DEVELOPMENT/ai-regression-testing/SKILL.md",
+      "version": "1.0.0-vendored",
+      "sha256": "83f2f5c4083af5762dd658f742d4a390eb3a6f969d835f69e8f47efba296c127",
+      "scope": "PUBLIC",
+      "dependencies": [],
+      "supersedes": null,
+      "hosts": {
+        "endurance": {
+          "loaded": "NOT_RUN",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": null,
+          "scenarios": [],
+          "note": "Vendorizzata il 2026-12-31 da ECC e6e4310; supporta il gate di verifica contro i blind spot dello stesso modello",
+          "next_step": "osservare il caricamento per ID e provare sul campo"
+        },
+        "formula1": {
+          "loaded": "PASS",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": "2026-12-31",
+          "scenarios": [],
+          "note": "Caricamento per ID rilevato da OpenCode in sessione M5 (formula1) il 2026-12-31; comportamento non ancora provato",
+          "next_step": "prova sul campo e registrazione evidenza"
+        }
+      }
+    },
+    {
+      "id": "agent-security-hardening",
+      "family": "OPERATIONS",
+      "title": "Linee guida di sicurezza per agenti: input non fidato, tool, filesystem, segreti.",
+      "path": "OPERATIONS/agent-security-hardening/SKILL.md",
+      "version": "1.0.0-vendored",
+      "sha256": "0e0895ada90aa8fa085e4257961ebe15f2dff43b843785b1533d4c731186ad81",
+      "scope": "PUBLIC",
+      "dependencies": [],
+      "supersedes": null,
+      "hosts": {
+        "endurance": {
+          "loaded": "NOT_RUN",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": null,
+          "scenarios": [],
+          "note": "Vendorizzata il 2026-12-31 da ECC e6e4310; guida per confini di fiducia degli agenti",
+          "next_step": "osservare il caricamento per ID e provare sul campo"
+        },
+        "formula1": {
+          "loaded": "PASS",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": "2026-12-31",
+          "scenarios": [],
+          "note": "Caricamento per ID rilevato da OpenCode in sessione M5 (formula1) il 2026-12-31; comportamento non ancora provato",
+          "next_step": "prova sul campo e registrazione evidenza"
+        }
+      }
+    },
+    {
+      "id": "mcp-dependency-review",
+      "family": "OPERATIONS",
+      "title": "Revisione statica delle configurazioni MCP per riferimenti mutabili, senza eseguire i server.",
+      "path": "OPERATIONS/mcp-dependency-review/SKILL.md",
+      "version": "1.0.0-vendored",
+      "sha256": "766536baa981710a85c8f761675f6a57f58600fff42b23ccf6171606180f4c12",
+      "scope": "PUBLIC",
+      "dependencies": [],
+      "supersedes": null,
+      "hosts": {
+        "endurance": {
+          "loaded": "NOT_RUN",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": null,
+          "scenarios": [],
+          "note": "Vendorizzata il 2026-12-31 da ECC e6e4310; revisione statica config MCP",
+          "next_step": "osservare il caricamento per ID e provare sul campo"
+        },
+        "formula1": {
+          "loaded": "PASS",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": "2026-12-31",
+          "scenarios": [],
+          "note": "Caricamento per ID rilevato da OpenCode in sessione M5 (formula1) il 2026-12-31; comportamento non ancora provato",
+          "next_step": "prova sul campo e registrazione evidenza"
+        }
+      }
+    },
+    {
+      "id": "ponytail",
+      "family": "DEVELOPMENT",
+      "title": "Modalità senior dev pigra: il più piccolo cambiamento completo, con verifica automatica obbligatoria.",
+      "path": "DEVELOPMENT/ponytail/SKILL.md",
+      "version": "5.4.0",
+      "sha256": "9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509",
+      "scope": "PUBLIC",
+      "dependencies": [],
+      "supersedes": null,
+      "hosts": {
+        "endurance": {
+          "loaded": "NOT_RUN",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": null,
+          "scenarios": [],
+          "note": "Promossa su decisione owner il 2026-12-31; vendorizzata da Ponytail c018488 (v5.4.0); gate obbligatorio con verification-loop + test/oracolo indipendenti",
+          "next_step": "osservare il caricamento per ID e provare sul campo"
+        },
+        "formula1": {
+          "loaded": "PASS",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": "2026-12-31",
+          "scenarios": [],
+          "note": "Caricamento per ID rilevato da OpenCode in sessione M5 (formula1) il 2026-12-31; comportamento non ancora provato",
+          "next_step": "prova sul campo e registrazione evidenza"
+        }
+      }
+    },
+    {
+      "id": "continuous-learning-v2",
+      "family": "CORE",
+      "title": "Cattura manuale di lezioni come istinti atomici (adattamento DES; nessun hook automatico in OpenCode).",
+      "path": "CORE/continuous-learning-v2/SKILL.md",
+      "version": "2.1.0-des.1",
+      "sha256": "abc127ada0052027d746f6aab405206495c46da25f44ddad081907def4e3cfc4",
+      "scope": "PUBLIC",
+      "dependencies": [],
+      "supersedes": null,
+      "hosts": {
+        "endurance": {
+          "loaded": "NOT_RUN",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": null,
+          "scenarios": [],
+          "note": "Adattamento DES il 2026-12-31 da ECC e6e4310; flusso manuale (nessun hook/observer OpenCode); upstream in UPSTREAM-SKILL.md",
+          "next_step": "osservare il caricamento per ID e provare sul campo"
+        },
+        "formula1": {
+          "loaded": "PASS",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": "2026-12-31",
+          "scenarios": [],
+          "note": "Caricamento per ID rilevato da OpenCode in sessione M5 (formula1) il 2026-12-31; comportamento non ancora provato",
+          "next_step": "prova sul campo e registrazione evidenza"
+        }
+      }
+    },
+    {
+      "id": "unified-memory",
+      "family": "CORE",
+      "title": "VAULT — memoria esperienziale portabile e handoff fra harness con ECC Memory Vault; runtime locale e MCP su M5.",
+      "path": "CORE/unified-memory/SKILL.md",
+      "version": "1.0.0-des.3",
+      "sha256": "a43b6dc91ef3b487764ddcb85773601c17c1313611b23257611791e61d6de32f",
+      "scope": "PUBLIC",
+      "dependencies": [],
+      "supersedes": null,
+      "hosts": {
+        "endurance": {
+          "loaded": "NOT_RUN",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": null,
+          "scenarios": [],
+          "note": "Adattamento DES il 2026-12-31 da ECC e6e4310; runtime ecc-universal non installato; upstream in UPSTREAM-SKILL.md",
+          "next_step": "osservare il caricamento per ID e provare sul campo"
+        },
+        "formula1": {
+          "loaded": "PASS",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": "2026-12-31",
+          "scenarios": [],
+          "note": "VAULT consolidato su M5 il 2026-12-31: vault unitario in Sandbox/Local/Memory, export team controllato in Sandbox/Shared/Memory/team, MCP ecc-memory senza user scope; qualificazione MCP/sessione reale e test isolati in trials/vault-consolidation; condivisione fra macchine non ancora provata",
+          "next_step": "prova reale fra M5 e Intel e registrazione evidenza"
+        }
+      }
+    },
+    {
+      "id": "tear",
+      "family": "OPERATIONS",
+      "title": "Test deterministici model-based e property-based per stato, concorrenza e protocolli con Tear (MIT).",
+      "path": "OPERATIONS/tear/SKILL.md",
+      "version": "0.4.0-des.1",
+      "sha256": "b89fd27c6c33261ebb97b024146ee15838e0656766ab4af8bb740c33266a7c91",
+      "scope": "PUBLIC",
+      "dependencies": [],
+      "supersedes": null,
+      "hosts": {
+        "endurance": {
+          "loaded": "NOT_RUN",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": null,
+          "scenarios": [],
+          "note": "Vendorizzata/adattata il 2026-12-31; trial M5 positivo su scaffold e race condition; richiede Bun per i model test; pin @anomaly/tear@0.4.0",
+          "next_step": "osservare il caricamento per ID e provare sul campo"
+        },
+        "formula1": {
+          "loaded": "PASS",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": "2026-12-31",
+          "scenarios": [],
+          "note": "Caricamento per ID rilevato da OpenCode in sessione M5 (formula1) il 2026-12-31; comportamento non ancora provato",
+          "next_step": "prova sul campo e registrazione evidenza"
+        }
+      }
+    },
+    {
+      "id": "strobe",
+      "family": "OPERATIONS",
+      "title": "Arbitro per affermazioni di performance con Strobe (MIT): coppie alternate, verdetto e intervalli.",
+      "path": "OPERATIONS/strobe/SKILL.md",
+      "version": "0.44.1-des.1",
+      "sha256": "f9d113a4918e9dccf9990ac4bed02d3a89825deceb1b9c268fa713c80f75776c",
+      "scope": "PUBLIC",
+      "dependencies": [],
+      "supersedes": null,
+      "hosts": {
+        "endurance": {
+          "loaded": "NOT_RUN",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": null,
+          "scenarios": [],
+          "note": "Vendorizzata/adattata il 2026-12-31; trial M5 positivo su CLI e A/A reale; richiede Bun; pin @hona/strobe@0.44.1",
+          "next_step": "osservare il caricamento per ID e provare sul campo"
+        },
+        "formula1": {
+          "loaded": "PASS",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": "2026-12-31",
+          "scenarios": [],
+          "note": "Caricamento per ID rilevato da OpenCode in sessione M5 (formula1) il 2026-12-31; comportamento non ancora provato",
+          "next_step": "prova sul campo e registrazione evidenza"
+        }
+      }
+    },
+    {
+      "id": "web-perimeter-owasp-2025-audit",
+      "family": "OPERATIONS",
+      "title": "Audit passivo del perimetro web (header, cache, file esposti, crawler) come controllo periodico dei siti pubblici Echo.",
+      "path": "OPERATIONS/web-perimeter-owasp-2025-audit/SKILL.md",
+      "version": "1.0.0-vendored",
+      "sha256": "5d17ded8c4d59e9a465fb4cd2b443a9f6cb01b92396296c476f837e785cbae87",
+      "scope": "PUBLIC",
+      "dependencies": [],
+      "supersedes": null,
+      "hosts": {
+        "endurance": {
+          "loaded": "NOT_RUN",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": null,
+          "scenarios": [],
+          "note": "Vendorizzata il 2026-12-31 da ECC e6e4310 su decisione owner; controllo periodico perimetro web; trial M5 positivo su siti pubblici",
+          "next_step": "caricamento per ID e audit periodico registrato"
+        },
+        "formula1": {
+          "loaded": "PASS",
+          "behavior": "UNKNOWN",
+          "qualification": "NOT_DEMONSTRATED",
+          "acceptance": "UNKNOWN",
+          "activation": "UNKNOWN",
+          "last_evidence": "2026-12-31",
+          "scenarios": [],
+          "note": "Caricamento per ID rilevato da OpenCode in sessione M5 (formula1) il 2026-12-31; vendorizzata da ECC e6e4310; comportamento non ancora provato",
+          "next_step": "primo audit periodico registrato"
+        }
+      }
     }
   ],
-  "skills_source": "DES SKILLS/CORE (checkout locale)"
+  "skills_source": "DES SKILLS (checkout locale)"
 }
