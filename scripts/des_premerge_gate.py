@@ -39,7 +39,8 @@ PINS={
  'SYSTEM/ATTRIBUTION/authorized-identities.json':'208207f03061940b4517a0c7e0f99b93da647a1f73fe0bbece1db3c047d6a3f0',
  'scripts/identity_source.py':'b176e2f94d4c8a7e4aec1f6972fcc19f7c415c6aa6c3701d5efc369a42aefc9e',
  'scripts/check-git-identity.py':'4354c8e136f1b8c016fe0a81239e5a21de5ad4d8b7db527d014b5b591ec6b3be',
- '.github/workflows/attribution-identity.yml':'3c3c2b186457d85d131dbfc88674f844ba3c6176a8e5ce912ba5493961d27e81'}
+ '.github/workflows/attribution-identity.yml':'3c3c2b186457d85d131dbfc88674f844ba3c6176a8e5ce912ba5493961d27e81',
+ '.github/workflows/attribution-identity-caller.yml':'bf03ee86aebe90f01149fee0bfe364a52d1b2c983083fe19d2701f3a5938b929'}
 PROTECTED=set(PINS)|{'SYSTEM/RECOVERY-SOURCES.json','SYSTEM/ATTRIBUTION/MC01/v1/mc01_probe.py',
  'SYSTEM/ATTRIBUTION/MC01/v1/MC01-POLICY.md','.github/workflows/mc01-attribution-v1.yml',
  'SYSTEM/ATTRIBUTION/MC01/commits-frontier.json'}
@@ -65,7 +66,7 @@ def get(path,raw=False):
     b=gh(args+[path.lstrip('/')]);return b if raw else json.loads(b,object_pairs_hook=pairs)
 def log(job):
     return gh(['run','view','--repo',REPO,'--job',str(job),'--log'],384*1024)
-def page(get,path,field=None,maximum=500):
+def page(get,path,field=None,maximum=500,key='id'):
     values=[];total=None;ids=set()
     for i in range(1,maximum//100+2):
         x=get(path+('&' if '?' in path else '?')+f'per_page=100&page={i}')
@@ -76,7 +77,7 @@ def page(get,path,field=None,maximum=500):
             need(total==n,'Inventario GitHub cambiato')
         need(isinstance(rows,list) and len(rows)<=100,'Pagina GitHub inattesa')
         for v in rows:
-            k=v.get('id',v.get('sha',v.get('filename')));need(k is not None and k not in ids,'Oggetto GitHub duplicato');ids.add(k)
+            k=v.get(key);need(k is not None and k!='' and k not in ids,'Oggetto GitHub duplicato');ids.add(k)
         values+=rows
         need(len(values)<=maximum,'Inventario GitHub troppo ampio')
         if len(rows)<100 or total is not None and len(values)==total:
@@ -122,7 +123,7 @@ def file_contract(f,n):
             need(x==MANDATES+'pr-'+str(n)+'.json' and f['status']=='added','Mandato storico modificato')
 
 def sole_pr(get,n):
-    ps=page(get,R+'/pulls?state=open',maximum=100)
+    ps=page(get,R+'/pulls?state=open',maximum=100,key='number')
     need([p['number'] for p in ps]==[n],'Una sola PR aperta richiesta')
 
 def docs_proof(raw,get,n,base,head):
@@ -145,7 +146,7 @@ def validate(n,get,log,now,expected_base=None,expected_head=None):
     need(expected_base in (None,base) and expected_head in (None,head),'Contesto del gate non corrente')
     sole_pr(get,n)
     need(get(R+'/git/ref/heads/main')['object']['sha']==base,'main cambiato')
-    files=page(get,R+'/pulls/'+str(n)+'/files',maximum=500)
+    files=page(get,R+'/pulls/'+str(n)+'/files',maximum=500,key='filename')
     need(len(files)==p['changed_files'],'Inventario file incompleto')
     for f in files:
         file_contract(f,n)
@@ -154,7 +155,7 @@ def validate(n,get,log,now,expected_base=None,expected_head=None):
         need(sha(read_blob(get,path,base))==h and sha(read_blob(get,path,head))==h,'Pin produttivo divergente')
     manifest=read_blob(get,MANDATES+'pr-'+str(n)+'.json',head)
     need(0<len(manifest)<=4096,'Mandato non valido')
-    commits=page(get,R+'/pulls/'+str(n)+'/commits',maximum=100)
+    commits=page(get,R+'/pulls/'+str(n)+'/commits',maximum=100,key='sha')
     need(len(commits)==p['commits'] and commits,'Inventario commit incompleto')
     prev=base
     for row in commits:
@@ -177,7 +178,7 @@ def validate(n,get,log,now,expected_base=None,expected_head=None):
     need(prev==head,'Catena PR non lineare o non aggiornata')
     runs=[]
     for ref in (head,base):
-        rr=page(get,R+'/actions/runs?head_sha='+ref,'workflow_runs',maximum=300)
+        rr=page(get,R+'/actions/runs?head_sha='+ref,'workflow_runs',maximum=300,key='id')
         need(all(x['head_sha']==ref for x in rr),'Filtro workflow divergente');runs+=rr
     need(len({r['id'] for r in runs})==len(runs),'Run duplicato')
     proofs=[];docs=[]
@@ -186,7 +187,7 @@ def validate(n,get,log,now,expected_base=None,expected_head=None):
         if (event in ('pull_request_target','workflow_dispatch') and
             eligible_run(r,PROBE,head if event=='pull_request_target' else base,event)
             and r.get('workflow_id')==PROBE_ID and r['actor']['id']==r['triggering_actor']['id']==OWNER):
-            jobs=page(get,R+'/actions/runs/'+str(r['id'])+'/attempts/1/jobs','jobs',maximum=100)
+            jobs=page(get,R+'/actions/runs/'+str(r['id'])+'/attempts/1/jobs','jobs',maximum=100,key='id')
             js=[j for j in jobs if job_pass(j,r,'probe',now)]
             if len(js)!=1:continue
             rec=original(log(js[0]['id']))
@@ -194,7 +195,7 @@ def validate(n,get,log,now,expected_base=None,expected_head=None):
             if rec.get('pull_request')!=n or rec.get('head')!=head:continue
             verify_receipt(rec,n,base,head,r,manifest);proofs.append((r,js[0]))
         if eligible_run(r,CI,head,'pull_request') and r.get('workflow_id')==CI_ID:
-            jobs=page(get,R+'/actions/runs/'+str(r['id'])+'/attempts/1/jobs','jobs',maximum=100)
+            jobs=page(get,R+'/actions/runs/'+str(r['id'])+'/attempts/1/jobs','jobs',maximum=100,key='id')
             for j in jobs:
                 if job_pass(j,r,'validate',now):
                     k=docs_proof(log(j['id']),get,n,base,head)
@@ -232,7 +233,7 @@ def hosted_context():
 
 def evaluate(get,log,post,now,base):
     need(get(R+'/git/ref/heads/main')['object']['sha']==base,'Workflow su main obsoleta')
-    ps=page(get,R+'/pulls?state=open',maximum=100)
+    ps=page(get,R+'/pulls?state=open',maximum=100,key='number')
     if not ps:
         print('DES_PREMERGE_IDLE / nessuna PR aperta'); return 0
     if len(ps)!=1:

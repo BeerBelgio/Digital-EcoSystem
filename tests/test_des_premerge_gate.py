@@ -1,6 +1,7 @@
 import importlib.util
 import pathlib
 import json
+import re
 import unittest
 from copy import deepcopy
 from datetime import datetime,timezone
@@ -77,6 +78,43 @@ class Fixture(unittest.TestCase):
     def test_changed_gate(self):self.files[1]['filename']='scripts/des_premerge_gate.py';self.reject()
     def test_intermediate_protected_change(self):
         self.commit['files'][1]['filename']='scripts/des_premerge_gate.py';self.reject()
+    def test_pr63_seven_identical_licenses_pass(self):
+        licenses=['SKILLS/CORE/continuous-learning-v2/LICENSE.md',
+                  'SKILLS/CORE/unified-memory/LICENSE.md',
+                  'SKILLS/DEVELOPMENT/ai-regression-testing/LICENSE.md',
+                  'SKILLS/DEVELOPMENT/verification-loop/LICENSE.md',
+                  'SKILLS/OPERATIONS/agent-security-hardening/LICENSE.md',
+                  'SKILLS/OPERATIONS/mcp-dependency-review/LICENSE.md',
+                  'SKILLS/OPERATIONS/web-perimeter-owasp-2025-audit/LICENSE.md']
+        blob='b832b6f642312312367c07688dc7426db40a82ed'
+        self.files=[dict(filename=g.MANDATES+f'pr-{N}.json',status='added')]
+        self.files+=[dict(filename=x,status='added',sha=blob) for x in licenses]
+        self.p['changed_files']=len(self.files);self.commit['files']=deepcopy(self.files)
+        self.assertEqual(self.runcheck()['ag03_job'],11)
+    def test_distinct_files_same_sha_pass(self):
+        self.files=[dict(filename=g.MANDATES+f'pr-{N}.json',status='added',sha='1'*40),
+                    dict(filename='docs/a.md',status='added',sha='2'*40),
+                    dict(filename='docs/b.md',status='added',sha='2'*40)]
+        self.p['changed_files']=3;self.commit['files']=deepcopy(self.files)
+        self.assertEqual(self.runcheck()['ag03_job'],11)
+    def test_effective_duplicate_file_rejected(self):
+        self.files=[dict(filename=g.MANDATES+f'pr-{N}.json',status='added',sha='1'*40),
+                    dict(filename='docs/a.md',status='added',sha='2'*40),
+                    dict(filename='docs/a.md',status='added',sha='3'*40)]
+        self.p['changed_files']=3;self.commit['files']=deepcopy(self.files)
+        with self.assertRaisesRegex(g.Hold,'duplicato'):self.runcheck()
+    def test_incomplete_file_inventory_rejected(self):
+        self.p['changed_files']=3
+        with self.assertRaisesRegex(g.Hold,'incompleto'):self.runcheck()
+    def test_protected_rename_rejected(self):
+        self.files[1].update(filename='docs/note.md',previous_filename='scripts/des_premerge_gate.py',status='renamed')
+        with self.assertRaises(g.Hold):self.runcheck()
+    def test_protected_boundaries_preserved(self):
+        for path in ('.github/workflows/x.yml','scripts/x.py','tests/x.py','SYSTEM/ATTRIBUTION/POLICY.md'):
+            with self.subTest(path=path):
+                self.files[1]['filename']=path
+                with self.assertRaises(g.Hold):self.runcheck()
+                self.files[1]['filename']='README.md'
     def test_two_prs(self):self.more=True;self.reject()
     def test_status_success(self):
         writes=[];self.assertEqual(g.evaluate(self.get,self.log,lambda *a:writes.append(a),NOW,B),0)
@@ -89,4 +127,65 @@ class Fixture(unittest.TestCase):
         writes=[];self.more=True
         with self.assertRaises(g.Hold):g.evaluate(self.get,self.log,lambda *a:writes.append(a),NOW,B)
         self.assertEqual([x[1] for x in writes],['failure','failure'])
-if __name__=='__main__':unittest.main(verbosity=2)
+class PageTests(unittest.TestCase):
+    def run_page(self,rows,key,field=None,maximum=500):
+        pages=[rows[i:i+100] for i in range(0,len(rows),100)] or [[]]
+        calls=[]
+        def get(path):
+            m=re.search(r'[?&]page=(\d+)',path)
+            page=int(m.group(1));calls.append(page)
+            part=pages[page-1] if page<=len(pages) else []
+            if field:return {'total_count':len(rows),field:deepcopy(part)}
+            return deepcopy(part)
+        return g.page(get,'/test?x=1',field=field,maximum=maximum,key=key),calls
+    def test_distinct_files_identical_sha_allowed(self):
+        blob='b832b6f642312312367c07688dc7426db40a82ed'
+        rows=[{'filename':f'SKILLS/AREA-{i}/LICENSE.md','sha':blob} for i in range(7)]
+        values,calls=self.run_page(rows,'filename')
+        self.assertEqual(len(values),7);self.assertEqual(calls,[1])
+    def test_effective_duplicate_file_rejected(self):
+        rows=[{'filename':'duplicate.txt','sha':'a'*40},{'filename':'duplicate.txt','sha':'b'*40}]
+        with self.assertRaisesRegex(g.Hold,'duplicato'):self.run_page(rows,'filename')
+    def test_duplicate_commit_rejected(self):
+        sha='a'*40
+        rows=[{'sha':sha},{'sha':sha}]
+        with self.assertRaisesRegex(g.Hold,'duplicato'):self.run_page(rows,'sha')
+    def test_missing_or_empty_identity_rejected(self):
+        for rows,key in [([{'sha':'a'*40}],'filename'),([{'filename':''}],'filename'),
+                         ([{'name':'job'}],'id'),([{'name':'no-sha'}],'sha')]:
+            with self.subTest(rows=rows,key=key):
+                with self.assertRaisesRegex(g.Hold,'duplicato'):self.run_page(rows,key)
+    def test_multiple_pagination_complete(self):
+        rows=[{'filename':f'doc-{i:03d}.md','sha':'a'*40} for i in range(250)]
+        values,calls=self.run_page(rows,'filename')
+        self.assertEqual(len(values),250);self.assertEqual(calls,[1,2,3])
+    def test_multiple_pagination_field_envelope_complete(self):
+        rows=[{'id':i,'name':f'job-{i}'} for i in range(205)]
+        values,calls=self.run_page(rows,'id',field='jobs')
+        self.assertEqual(len(values),205);self.assertEqual(calls,[1,2,3])
+    def test_incomplete_field_inventory_rejected(self):
+        def get(path):
+            return {'total_count':2,'jobs':[{'id':1}]}
+        with self.assertRaisesRegex(g.Hold,'incompleto'):
+            g.page(get,'/test',field='jobs',maximum=100,key='id')
+    def test_list_over_maximum_rejected(self):
+        rows=[{'filename':f'f-{i}','sha':'x'} for i in range(100)]
+        def get(path):
+            return deepcopy(rows)
+        with self.assertRaises(g.Hold):
+            g.page(get,'/test',maximum=100,key='filename')
+    def test_renamed_file_inventory(self):
+        rows=[{'filename':'docs/renamed.md','previous_filename':'docs/original.md','status':'renamed','sha':'a'*40},
+              {'filename':'docs/other.md','status':'modified','sha':'a'*40}]
+        values,calls=self.run_page(rows,'filename')
+        self.assertEqual(len(values),2);self.assertEqual(values[0]['previous_filename'],'docs/original.md')
+    def test_duplicate_object_id_rejected(self):
+        rows=[{'id':7,'name':'a'},{'id':7,'name':'b'}]
+        with self.assertRaisesRegex(g.Hold,'duplicato'):self.run_page(rows,'id',field='jobs')
+    def test_duplicate_pr_number_rejected(self):
+        rows=[{'id':1,'number':63},{'id':2,'number':63}]
+        with self.assertRaisesRegex(g.Hold,'duplicato'):self.run_page(rows,'number')
+
+
+if __name__=='__main__':
+    unittest.main(verbosity=2)
