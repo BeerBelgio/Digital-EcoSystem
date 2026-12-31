@@ -1,8 +1,8 @@
 ---
 name: unified-memory
-description: Memoria portabile e handoff fra harness con ECC Memory Vault (ambiti, recall-before-write, evidenza non certezza); runtime locale pinnato e MCP configurati su M5, vault in Sandbox/vault.
+description: VAULT — memoria esperienziale portabile e handoff fra harness con ECC Memory Vault (ambiti, recall-before-write, evidenza non certezza); runtime locale pinnato e MCP su M5, vault unitario in Sandbox/Local/Memory.
 metadata:
-  version: "1.0.0-des.2"
+  version: "1.0.0-des.3"
 ---
 # Unified Memory — scheda DES
 
@@ -18,15 +18,21 @@ Il runtime **`ecc-universal@2.2.3`** è installato localmente e pinnato in
 L'MCP `ecc-memory` è configurato in OpenCode con:
 
 - `ECC_MEMORY_HARNESS=opencode`
-- `ECC_MEMORY_PROJECT_ROOT=/Users/beerbelgio/Desktop/Echo/Sandbox/vault`
-- `ECC_MEMORY_USER_ROOT=/Users/beerbelgio/Desktop/Echo/Sandbox/vault/user`
-- `ECC_MEMORY_ALLOW_USER_SCOPE=1`
+- `ECC_MEMORY_PROJECT_ROOT=/Users/beerbelgio/Desktop/Echo/Sandbox/Local/Memory`
+- `ECC_MEMORY_USER_ROOT=/Users/beerbelgio/Desktop/Echo/Sandbox/Local/Memory/user`
 
-Il vault vive in `Echo/Sandbox/vault/{project,team,user}`. Per la CLI da
+Il VAULT usa un vault unitario in `Echo/Sandbox/Local/Memory/{project,team,user}`
+(ECC Memory Vault non separa fisicamente `project` e `team`: condividono lo
+stesso root). Lo scope `team` è il patrimonio esperienziale condiviso e viene
+esportato in modo controllato in `Echo/Sandbox/Shared/Memory/team` con
+`Sandbox/Shared/Fixed/tools/vault-scope-transfer/vault_scope_transfer.py` e
+manifest; lo scope `user` resta locale e **non** è trasferito
+automaticamente (nel MCP è disabilitato: minimo privilegio). Per la CLI da
 terminale usare le stesse variabili d'ambiente; non eseguire `ecc-install`,
 hook o altri comandi ECC senza approvazione. Su Intel il runtime va ancora
-installato con lo stesso pin e la stessa configurazione (vedi
-`PROVENANCE.md`/trial locale `trials/unified-memory/TRIAL.md`).
+installato con lo stesso pin e la stessa configurazione. Dettagli e test:
+`Sandbox/Shared/Transfer/Outgoing/` handoff consolidamento e
+`valutazione-esterni-20261229/trials/vault-consolidation/`.
 
 ## Cosa si può fare senza runtime
 

@@ -669,10 +669,10 @@
     {
       "id": "unified-memory",
       "family": "CORE",
-      "title": "Memoria portabile e handoff fra harness (ECC Memory Vault), con runtime locale pinnato e MCP configurato su M5.",
+      "title": "VAULT — memoria esperienziale portabile e handoff fra harness con ECC Memory Vault; runtime locale e MCP su M5.",
       "path": "CORE/unified-memory/SKILL.md",
-      "version": "1.0.0-des.2",
-      "sha256": "eb8ebbc56316325325ea0a2cfcafb81889b7c16c7e1ab50e43a0311e002380f2",
+      "version": "1.0.0-des.3",
+      "sha256": "a43b6dc91ef3b487764ddcb85773601c17c1313611b23257611791e61d6de32f",
       "scope": "PUBLIC",
       "dependencies": [],
       "supersedes": null,
@@ -696,8 +696,8 @@
           "activation": "UNKNOWN",
           "last_evidence": "2026-12-31",
           "scenarios": [],
-          "note": "Skill e MCP ecc-memory caricati e collegati su M5 il 2026-12-31; vault in Sandbox/vault/{project,team,user}; test CLI save/search/doctor positivo; comportamento sul campo non ancora provato",
-          "next_step": "prova handoff reale fra M5 e Intel e registrazione evidenza"
+          "note": "VAULT consolidato su M5 il 2026-12-31: vault unitario in Sandbox/Local/Memory, export team controllato in Sandbox/Shared/Memory/team, MCP ecc-memory senza user scope; qualificazione MCP/sessione reale e test isolati in trials/vault-consolidation; condivisione fra macchine non ancora provata",
+          "next_step": "prova reale fra M5 e Intel e registrazione evidenza"
         }
       }
     },
