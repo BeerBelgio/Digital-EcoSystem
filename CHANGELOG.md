@@ -174,6 +174,14 @@ Riepiloghi aggiornati alle verifiche registrate. BRIDGE-011 conclusa nel perimet
 - Preparazione del controllo hosted separato per la regola 0.4.5 già candidata, senza modifiche alla Policy 1.0, al probe di attribuzione, alla CI documentale o ai contratti produttivi. Attivazione del ruleset subordinata a collaudo e GO owner; nessuna release.
 - Stato DataBrag, DiGEST e README aggiornati alle prove del ciclo ordinario del 29/12 (DES #59). Storico del 23–24/12 conservato.
 
+## 31/12/2026 — ATTR-004 / Concurrent PR Governance (aggiornamento regola pre-merge 0.4.5)
+
+- [GIT-WORKFLOW](SYSTEM/GIT-WORKFLOW.md#regola-pre-merge-revisione-045-candidata): superato il vincolo «una sola PR aperta»; più PR Draft o Ready possono coesistere e ciascuna viene qualificata indipendentemente sulla propria coppia esatta base/head. I merge restano serializzati dall'owner: dopo un merge la nuova `main` invalida le qualificazioni delle altre PR, che vanno riallineate con rebase e riqualificate. Preservati confini protetti, mandati, attribuzione, ricevute exact base/head e fresh guard.
+- `scripts/des_premerge_gate.py`: rimosso `sole_pr`; il gate hosted valuta ogni PR aperta interna Ready con stato indipendente, non qualifica le Draft, invalida con `failure` le PR con base stale dopo l'avanzamento di `main` e mantiene il fresh guard finale su PR e `main`. Il workflow resta compatibile con required check strict e con `allow_update_branch` disabilitato (rebase locale).
+- Tool locale `premerge-check` allineato: controllo della singola PR indipendente dalla presenza di altre PR aperte, doppia rilettura finale di PR e `main`, documentazione aggiornata.
+- Test: aggiunti casi multi-PR (due PR valide sulla stessa base, Draft che non blocca, PR invalida che non blocca, invalidazione delle PR stale dopo avanzamento main, seconda PR che richiede rivalutazione) oltre alle regressioni PR #63 e ai controlli su protezioni/attribuzione.
+- Email Signatures pilota: fresh guard PR #3, promozione Ready, procedura owner di merge/attivazione, backup/rollback ruleset e riallineamento PR #5 documentati; nessun merge o attivazione produttiva eseguiti. Le altre sei PR di estensione restano preservate.
+
 ## 31/12/2026 — Attribution Integrity 001 / revisione normativa 0.4.6 candidata
 
 - Fonte canonica unica [`SYSTEM/ATTRIBUTION/authorized-identities.json`](SYSTEM/ATTRIBUTION/authorized-identities.json): owner `310602177` (`BeerBelgio`), email operativa approvata, commit pubblico di verifica, otto repository governate e percorsi protetti; verificabile con `scripts/check-git-identity.py --verify-source`. La fonte e il verificatore sono letti sempre dalla revisione DES fidata.
