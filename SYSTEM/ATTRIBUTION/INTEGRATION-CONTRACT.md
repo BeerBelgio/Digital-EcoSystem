@@ -1,6 +1,6 @@
 # Contratto di integrazione — attribuzione Git (Intel / M5)
 
-**Versione:** 1.0 · **Data:** 31/12/2026 · **Stato:** candidato, vincolante per gli agenti dopo accettazione owner e attivazione dei gate.
+**Versione:** 1.0 · **Data:** 31/12/2026 · **Stato:** attivo dal 31/12/2026 per le otto repository; gate hosted required e verificato in lettura, qualificazione ordinaria `PENDING_NATURAL_QUALIFICATION` per le sei repository satellite e per la pubblicazione naturale Recovery Publisher.
 **Indipendente dal modello:** si applica a qualunque agente o modello (OpenCode, Echo, Codex, altri) e a qualunque macchina (Intel, M5).
 
 ## 1. Fonte canonica e perimetro
@@ -41,7 +41,7 @@ python3 -B scripts/check-git-identity.py --repo <clone> --commit <SIGLA_COMPLETA
 
 - Il gate hosted riutilizzabile DES esegue, su ogni PR interna **Ready** (le Draft non producono PASS), la verifica di tutti i commit, delle associazioni account, dei trailer secondari, degli stati firma ammessi e dei percorsi protetti (`.github/` in ogni repository; in DES anche `scripts/`, `tests/`, `SYSTEM/ATTRIBUTION/`, con eccezione del solo nuovo `mandates/pr-N.json`), e pubblica il contesto `attribution / authorized identity`.
 - Controllo assente, saltato, in errore o non eseguibile non è `PASS`. `main` o `head` cambiati invalidano la verifica e richiedono nuovo run.
-- Dopo l'attivazione owner del required status check nel ruleset, il merge è possibile solo con il contesto `SUCCESS` sull'esatta coppia base/head; per DES restano obbligatori anche `DES / pre-merge exact base-head` e `validate`.
+- Con il required status check attivo in tutte le otto repository, il merge è possibile solo con il contesto `SUCCESS` sull'esatta coppia base/head; per DES restano obbligatori anche `DES / pre-merge exact base-head` e `validate`.
 - Solo l'owner esegue merge, attivazione ruleset, chiusura delle PR superseded e modifiche alle identità autorizzate.
 
 ## 5. Attribuzioni secondarie ed esecutore
@@ -58,4 +58,10 @@ python3 -B scripts/check-git-identity.py --repo <clone> --commit <SIGLA_COMPLETA
 
 ## 7. Evidenza minima da riportare
 
-Per ogni operazione: repository, branch, base e head completi, esito dei controlli locali (`--repo`, `--range`, `--commit --github-repo`), esito hosted (run/job o `NOT_RUN`/`BLOCKED`), eventuali eccezioni e rollback. Non dichiarare attiva una protezione prima che il ruleset sia stato attivato e verificato dall'owner.
+Per ogni operazione: repository, branch, base e head completi, esito dei controlli locali (`--repo`, `--range`, `--commit --github-repo`), esito hosted (run/job o `NOT_RUN`/`BLOCKED`), eventuali eccezioni e rollback. Le protezioni sono attive e verificate in lettura; ogni nuova installazione o modifica richiede comunque verifica owner prima di essere dichiarata attiva.
+
+## 8. Stato attivazione, rollback e qualificazione
+
+- **Installazione e conformità:** verificate per tutte le otto repository; policy Actions e ruleset corrispondono ai payload approvati, le protezioni preesistenti sono preservate e non risultano deroghe temporanee, duplicati o configurazioni orfane.
+- **Rollback e ripresa:** owner-only, circoscritto alla repository, con checkpoint per repository. Le risorse `reuse_external` non vengono mai ripristinate o eliminate; il ripristino/eliminazione del ruleset posseduto e la cancellazione della policy posseduta richiedono ID, stato e hash verificati. Se un ruleset esterno o preservato mantiene attivo il required check, la policy posseduta necessaria viene preservata e l'esito è parziale distinto. Un fallimento del ripristino ruleset preserva la policy necessaria e dichiara rollback fallito; prima di ogni mutazione si ripete il fresh guard e un drift produce HOLD senza sovrascrittura. Le risorse `beerbelgio` includono il ruleset additivo con bypass del solo Integration `6154439` e `Recovery profile protection` `29214033`.
+- **Qualificazione:** DES ed Email Signatures preservano le qualificazioni già accettate. Le sei repository satellite e la pubblicazione naturale Recovery Publisher su `beerbelgio` restano `PENDING_NATURAL_QUALIFICATION`: richiedono una prima operazione reale successiva all'attivazione, senza eventi artificiali. Il check legacy MC01 di `b4-m4l` non è required e resta fuori dal perimetro del gate di attribuzione.
