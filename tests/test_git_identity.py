@@ -407,6 +407,190 @@ class PullRequestGateTests(unittest.TestCase):
             self.assertIn('state=failure', call.call_args.args)
 
 
+class HostedLifecycleTests(unittest.TestCase):
+    def setUp(self):
+        self.repo = 'BeerBelgio/DataBrag'
+        self.base = BASE
+        self.head = HEAD
+        self.pr = {
+            'number': 7, 'state': 'open', 'merged': False, 'draft': False,
+            'user': {'id': OWNER_ID, 'login': OWNER_LOGIN, 'type': 'User'},
+            'base': {'ref': 'main', 'sha': self.base, 'repo': {'id': 1471968926, 'full_name': self.repo}},
+            'head': {'ref': 'echo/fixture', 'sha': self.head, 'repo': {'id': 1471968926, 'full_name': self.repo}},
+            'changed_files': 2, 'commits': 1,
+        }
+        self.files = [
+            {'filename': '.des/attribution/mandates/pr-7.json', 'status': 'added'},
+            {'filename': 'README.md', 'status': 'modified'},
+        ]
+        self.main = {'object': {'sha': self.base}}
+        self.commit = api_commit(self.head, parents=[self.base], files=copy_files(self.files))
+        self.commits = [self.commit]
+        self.details = {self.head: self.commit}
+        self.statuses = []
+        self.calls = []
+        self.current_run_id = None
+        self.status_seq = 0
+
+    def fake_post(self, repo, head, state, description, source):
+        self.calls.append((head, state, description))
+        self.status_seq += 1
+        run = self.current_run_id or '0'
+        self.statuses.insert(0, {
+            'id': self.status_seq, 'context': source['gate']['context'],
+            'state': state, 'description': description,
+            'target_url': f'https://github.com/{repo}/actions/runs/{run}',
+        })
+
+    def fake_get(self, path):
+        if path == 'repos/' + self.repo + '/pulls/7':
+            return json.loads(json.dumps(self.pr))
+        if path == 'repos/' + self.repo + '/git/ref/heads/main':
+            return json.loads(json.dumps(self.main))
+        if path.startswith('repos/' + self.repo + '/commits/'):
+            sha = path.rsplit('/', 1)[1]
+            return json.loads(json.dumps(self.details[sha]))
+        raise AssertionError(path)
+
+    def fake_pages(self, path, limit, key='id'):
+        if path.endswith('/statuses'):
+            return json.loads(json.dumps(self.statuses))
+        if path.endswith('/files'):
+            return json.loads(json.dumps(self.files))
+        if path.endswith('/commits'):
+            return json.loads(json.dumps(self.commits))
+        raise AssertionError(path)
+
+    def run_gate(self, action='ready_for_review', *, event_head=None, event_base=None, run_id='100'):
+        self.current_run_id = run_id
+        with patch.object(identity, 'gh_get', side_effect=self.fake_get), \
+                patch.object(identity, 'gh_pages', side_effect=self.fake_pages):
+            return identity.run_hosted_pr(
+                self.repo, 7, self.base, self.head, identity._IDENTITIES,
+                event_action=action, event_head=event_head,
+                event_base=event_base, post=self.fake_post, run_id=run_id)
+
+    def test_draft_opened_is_pending_without_failure(self):
+        self.pr['draft'] = True
+        out = self.run_gate('opened')
+        self.assertEqual(out['status'], 'PENDING')
+        self.assertEqual(out['lifecycle'], 'DRAFT')
+        self.assertFalse(out['qualified'])
+        self.assertEqual([x[1] for x in self.calls], ['pending'])
+        self.assertNotIn('failure', [x[1] for x in self.calls])
+
+    def test_draft_commit_update_stays_pending(self):
+        self.pr['draft'] = True
+        out = self.run_gate('synchronize')
+        self.assertEqual(out['status'], 'PENDING')
+        self.assertEqual([x[1] for x in self.calls], ['pending'])
+
+    def test_ready_valid_passes(self):
+        out = self.run_gate('ready_for_review')
+        self.assertEqual(out['status'], 'PASS')
+        self.assertTrue(out['qualified'])
+        self.assertEqual([x[1] for x in self.calls], ['success'])
+        self.assertEqual(self.calls[0][2], identity.DESCRIPTION_SUCCESS)
+
+    def test_ready_invalid_manifest_boundary_fails(self):
+        self.repo = 'BeerBelgio/Digital-EcoSystem'
+        rid = 1478953693
+        self.pr['base']['repo'] = {'id': rid, 'full_name': self.repo}
+        self.pr['head']['repo'] = {'id': rid, 'full_name': self.repo}
+        self.pr['changed_files'] = 1
+        self.files = [{'filename': 'SYSTEM/ATTRIBUTION/mandates/pr-8.json', 'status': 'added'}]
+        self.commits = [api_commit(self.head, parents=[self.base], files=self.files)]
+        self.details[self.head] = self.commits[0]
+        out = self.run_gate('ready_for_review')
+        self.assertEqual(out['status'], 'FAILURE')
+        self.assertEqual([x[1] for x in self.calls], ['failure'])
+
+    def test_ready_draft_ready_same_head_invalidates_then_requalifies(self):
+        out = self.run_gate('ready_for_review', run_id='100')
+        self.assertEqual(out['status'], 'PASS')
+        self.assertEqual([x[1] for x in self.calls], ['success'])
+        self.pr['draft'] = True
+        out = self.run_gate('converted_to_draft', run_id='200')
+        self.assertEqual(out['status'], 'PENDING')
+        self.assertEqual([x[1] for x in self.calls], ['success', 'pending'])
+        self.pr['draft'] = False
+        out = self.run_gate('ready_for_review', run_id='300')
+        self.assertEqual(out['status'], 'PASS')
+        self.assertEqual([x[1] for x in self.calls], ['success', 'pending', 'success'])
+
+    def test_stale_draft_event_does_not_overwrite_newer_ready_qualification(self):
+        self.pr['draft'] = False
+        self.statuses = [{
+            'id': 1, 'context': identity.GATE_CONTEXT,
+            'state': 'success', 'description': identity.DESCRIPTION_SUCCESS,
+            'target_url': f'https://github.com/{self.repo}/actions/runs/300',
+        }]
+        out = self.run_gate('converted_to_draft', run_id='150')
+        self.assertEqual(out['status'], 'STALE')
+        self.assertEqual(self.calls, [])
+
+    def test_old_ready_run_cannot_overwrite_newer_success(self):
+        self.statuses = [{
+            'id': 1, 'context': identity.GATE_CONTEXT,
+            'state': 'success', 'description': identity.DESCRIPTION_SUCCESS,
+            'target_url': f'https://github.com/{self.repo}/actions/runs/300',
+        }]
+        out = self.run_gate('ready_for_review', run_id='100')
+        self.assertEqual(out['status'], 'STALE')
+        self.assertTrue(out.get('superseded'))
+        self.assertEqual(self.calls, [])
+
+    def test_old_draft_run_cannot_overwrite_newer_success(self):
+        # Current PR is Draft, but a newer run already posted success? A newer
+        # state must win; the older run is superseded by its workflow run ID.
+        self.pr['draft'] = True
+        self.statuses = [{
+            'id': 1, 'context': identity.GATE_CONTEXT,
+            'state': 'success', 'description': identity.DESCRIPTION_SUCCESS,
+            'target_url': f'https://github.com/{self.repo}/actions/runs/300',
+        }]
+        out = self.run_gate('converted_to_draft', run_id='150')
+        self.assertEqual(out['status'], 'STALE')
+        self.assertTrue(out.get('superseded'))
+        self.assertEqual(self.calls, [])
+
+    def test_ready_event_sees_current_draft_and_posts_pending(self):
+        self.pr['draft'] = True
+        out = self.run_gate('ready_for_review', run_id='200')
+        self.assertEqual(out['status'], 'PENDING')
+        self.assertEqual([x[1] for x in self.calls], ['pending'])
+
+    def test_stale_event_head_is_ignored(self):
+        out = self.run_gate('ready_for_review', event_head='c' * 40, run_id='200')
+        self.assertEqual(out['status'], 'STALE')
+        self.assertEqual(self.calls, [])
+
+    def test_base_drift_fails_closed(self):
+        self.pr['base']['sha'] = 'd' * 40
+        out = self.run_gate('ready_for_review', run_id='200')
+        self.assertEqual(out['status'], 'FAILURE')
+        self.assertEqual([x[1] for x in self.calls], ['failure'])
+
+    def test_unauthorized_identity_fails(self):
+        self.pr['user'] = {'id': 12, 'login': 'other', 'type': 'User'}
+        out = self.run_gate('ready_for_review', run_id='200')
+        self.assertEqual(out['status'], 'FAILURE')
+        self.assertEqual([x[1] for x in self.calls], ['failure'])
+
+    def test_protected_path_modification_fails(self):
+        self.pr['changed_files'] = 1
+        self.files = [{'filename': '.github/workflows/attribution-identity.yml', 'status': 'modified'}]
+        self.commits = [api_commit(self.head, parents=[self.base], files=self.files)]
+        self.details[self.head] = self.commits[0]
+        out = self.run_gate('ready_for_review', run_id='200')
+        self.assertEqual(out['status'], 'FAILURE')
+        self.assertEqual([x[1] for x in self.calls], ['failure'])
+
+
+def copy_files(files):
+    return json.loads(json.dumps(files))
+
+
 class SourceVerificationTests(unittest.TestCase):
     def test_verify_source_api(self):
         source = identity_source.load()

@@ -30,6 +30,12 @@ SHA = re.compile(r'^[a-f0-9]{40}$')
 MAX_PR_COMMITS = 100
 MAX_PR_FILES = 300
 MAX_RANGE_COMMITS = 500
+MAX_STATUSES = 300
+DRAFT_ACTIONS = frozenset({'converted_to_draft'})
+READY_ACTIONS = frozenset({'opened', 'synchronize', 'reopened', 'ready_for_review'})
+DESCRIPTION_PENDING = 'Draft / not ready for review - not qualified'
+DESCRIPTION_SUCCESS = 'All PR commits match the authorized identity source'
+DESCRIPTION_FAILURE = 'Authorized identity check failed (see run log)'
 
 
 def run(*command):
@@ -348,6 +354,166 @@ def check_pr(repo, number, base, head, source=None):
             'protected_paths': 'PASS', 'credit_authorized': False}
 
 
+def newer_run_status(repo, head, source, run_id):
+    """Return True when a newer workflow run already owns the status context."""
+    if run_id in (None, ''):
+        return False
+    if not isinstance(run_id, str) or not re.fullmatch(r'[1-9][0-9]*', run_id):
+        raise ValueError('invalid workflow run identifier')
+    current = int(run_id)
+    rows = gh_pages('repos/' + repo + '/commits/' + head + '/statuses', MAX_STATUSES, key='id')
+    for row in rows:
+        if not isinstance(row, dict):
+            raise ValueError('invalid commit status inventory')
+        if row.get('context') != source['gate']['context']:
+            continue
+        target = row.get('target_url')
+        if not isinstance(target, str):
+            continue
+        match = re.search(r'/actions/runs/([1-9][0-9]*)', target)
+        if match and int(match.group(1)) > current:
+            return True
+    return False
+
+
+def _pending_result(repo, number, base, head, source, postable):
+    return {'status': 'PENDING', 'lifecycle': 'DRAFT', 'qualified': False,
+            'reason': 'draft or not ready for review', 'repository': repo,
+            'pull_request': number, 'base': base, 'head': head,
+            'post': postable, 'posted': False, 'credit_authorized': False}
+
+
+def _stale_result(repo, number, base, head, reason):
+    return {'status': 'STALE', 'lifecycle': 'STALE', 'qualified': False,
+            'reason': reason, 'repository': repo, 'pull_request': number,
+            'base': base, 'head': head, 'posted': False, 'credit_authorized': False}
+
+
+def hosted_lifecycle(repo, number, base, head, source=None, event_action=None,
+                     event_head=None, event_base=None):
+    """Classify one hosted event without writing a status.
+
+    DRAFT/NOT_READY is PENDING; READY is fully verified; real violations are
+    FAILURE; obsolete or superseded events are STALE and never overwrite a
+    newer qualification.
+    """
+    if source is None:
+        source = _IDENTITIES
+    config = identity_source.repository(source, repo)
+    owner = source['owner']
+    if type(number) is not int or number <= 0:
+        raise ValueError('invalid pull request number')
+    for oid in (base, head):
+        if not isinstance(oid, str) or not SHA.fullmatch(oid):
+            raise ValueError('exact full SHA required')
+    if base == head:
+        raise ValueError('base and head must differ')
+    if event_head is not None and event_head != head:
+        return _stale_result(repo, number, base, head, 'stale event head')
+    if event_base is not None and event_base != base:
+        return _stale_result(repo, number, base, head, 'stale event base')
+    pr = gh_get('repos/' + repo + '/pulls/' + str(number))
+    if not isinstance(pr, dict) or pr.get('number') != number:
+        raise ValueError('invalid pull request payload')
+    if pr.get('state') != 'open' or pr.get('merged') is not False:
+        return _stale_result(repo, number, base, head, 'pull request is closed or merged')
+    current_head = (pr.get('head') or {}).get('sha')
+    if not isinstance(current_head, str) or not SHA.fullmatch(current_head):
+        raise ValueError('invalid pull request payload')
+    if current_head != head:
+        return _stale_result(repo, number, base, head, 'newer pull request head exists')
+    base_repo = (pr.get('base') or {}).get('repo') or {}
+    head_repo = (pr.get('head') or {}).get('repo') or {}
+    internal_owner = (
+        base_repo.get('id') == config['id'] and base_repo.get('full_name') == repo
+        and head_repo.get('id') == config['id'] and head_repo.get('full_name') == repo
+        and (pr.get('user') or {}).get('id') == owner['account_id']
+        and (pr.get('user') or {}).get('login') == owner['login'])
+    if pr.get('draft') is True:
+        return _pending_result(repo, number, base, head, source, internal_owner)
+    if event_action in DRAFT_ACTIONS:
+        return _stale_result(repo, number, base, head, 'stale draft event after ready state')
+    try:
+        result = check_pr(repo, number, base, head, source)
+    except Exception as exc:
+        try:
+            after = gh_get('repos/' + repo + '/pulls/' + str(number))
+        except Exception:
+            after = None
+        if isinstance(after, dict):
+            if after.get('state') != 'open' or after.get('merged') is not False:
+                return _stale_result(repo, number, base, head, 'pull request changed while checking')
+            after_head = (after.get('head') or {}).get('sha')
+            if isinstance(after_head, str) and after_head != head:
+                return _stale_result(repo, number, base, head, 'newer pull request head exists')
+            if after.get('draft') is True:
+                after_base_repo = (after.get('base') or {}).get('repo') or {}
+                after_head_repo = (after.get('head') or {}).get('repo') or {}
+                postable = (
+                    after_base_repo.get('id') == config['id'] and after_base_repo.get('full_name') == repo
+                    and after_head_repo.get('id') == config['id'] and after_head_repo.get('full_name') == repo
+                    and (after.get('user') or {}).get('id') == owner['account_id']
+                    and (after.get('user') or {}).get('login') == owner['login'])
+                return _pending_result(repo, number, base, head, source, postable)
+        reason = str(exc) if isinstance(exc, ValueError) else 'readback unavailable'
+        return {'status': 'FAILURE', 'lifecycle': 'READY', 'qualified': False,
+                'reason': reason, 'repository': repo, 'pull_request': number,
+                'base': base, 'head': head, 'post': True, 'posted': False,
+                'credit_authorized': False}
+    result = dict(result)
+    result.update({'status': 'PASS', 'lifecycle': 'READY', 'qualified': True,
+                   'post': True, 'posted': False})
+    return result
+
+
+def run_hosted_pr(repo, number, base, head, source=None, event_action=None,
+                  event_head=None, event_base=None, post=None, run_id=None):
+    """Run the hosted lifecycle gate and publish at most one authoritative status."""
+    if source is None:
+        source = _IDENTITIES
+    if post is None:
+        post = post_status
+    if run_id is None:
+        run_id = os.environ.get('GITHUB_RUN_ID')
+    try:
+        result = hosted_lifecycle(repo, number, base, head, source,
+                                  event_action=event_action, event_head=event_head,
+                                  event_base=event_base)
+    except Exception as exc:
+        reason = str(exc) if isinstance(exc, ValueError) else 'readback unavailable'
+        result = {'status': 'FAILURE', 'lifecycle': 'READY', 'qualified': False,
+                  'reason': reason, 'repository': repo, 'pull_request': number,
+                  'base': base, 'head': head, 'post': True, 'posted': False,
+                  'credit_authorized': False}
+    if result['status'] == 'STALE' or not result.get('post', True):
+        result['posted'] = False
+        return result
+    try:
+        if newer_run_status(repo, head, source, run_id):
+            return {**result, 'status': 'STALE', 'lifecycle': 'STALE',
+                    'qualified': False, 'superseded': True, 'posted': False,
+                    'reason': 'superseded by newer workflow run'}
+    except Exception as exc:
+        # Fail closed: without ordering evidence publish a blocking failure,
+        # never a success or an untouched stale qualification.
+        failure = {**result, 'status': 'FAILURE', 'lifecycle': 'READY',
+                   'qualified': False, 'posted': False,
+                   'reason': str(exc) if isinstance(exc, ValueError) else 'order readback unavailable'}
+        try:
+            post(repo, head, 'failure', DESCRIPTION_FAILURE, source)
+            failure['posted'] = True
+        except Exception:
+            pass
+        return failure
+    state = {'PENDING': 'pending', 'PASS': 'success', 'FAILURE': 'failure'}[result['status']]
+    description = {'PENDING': DESCRIPTION_PENDING, 'PASS': DESCRIPTION_SUCCESS,
+                   'FAILURE': DESCRIPTION_FAILURE}[result['status']]
+    post(repo, head, state, description, source)
+    result['posted'] = True
+    result['status_state'] = state
+    return result
+
+
 def verify_source_api(source):
     owner = source['owner']
     user = gh_get('users/' + owner['login'])
@@ -388,6 +554,9 @@ def main():
     parser.add_argument('--base')
     parser.add_argument('--head')
     parser.add_argument('--post-status', action='store_true')
+    parser.add_argument('--event-action', choices=sorted(READY_ACTIONS | DRAFT_ACTIONS))
+    parser.add_argument('--event-head')
+    parser.add_argument('--event-base')
     parser.add_argument('--verify-source', action='store_true')
     parser.add_argument('--identities')
     args = parser.parse_args()
@@ -399,19 +568,36 @@ def main():
         elif args.github_pr:
             if None in (args.pr_number, args.base, args.head):
                 raise ValueError('--github-pr requires --pr-number, --base and --head')
+            event_action = (args.event_action or os.environ.get('ATTR_EVENT_ACTION') or '')
+            lifecycle = os.environ.get('ATTR_LIFECYCLE', 'auto')
+            if event_action and lifecycle != 'explicit':
+                event_head = args.event_head or os.environ.get('ATTR_EVENT_HEAD') or None
+                event_base = args.event_base or os.environ.get('ATTR_EVENT_BASE') or None
+                if args.post_status:
+                    result = run_hosted_pr(
+                        args.github_pr, args.pr_number, args.base, args.head, source,
+                        event_action=event_action, event_head=event_head,
+                        event_base=event_base, post=post_status)
+                else:
+                    result = hosted_lifecycle(
+                        args.github_pr, args.pr_number, args.base, args.head, source,
+                        event_action=event_action, event_head=event_head,
+                        event_base=event_base)
+                print(json.dumps(result, sort_keys=True))
+                return 0 if result.get('status') in ('PASS', 'PENDING', 'STALE') else 1
             try:
                 result = check_pr(args.github_pr, args.pr_number, args.base, args.head, source)
             except Exception:
                 if args.post_status:
                     try:
                         post_status(args.github_pr, args.head, 'failure',
-                                    'Authorized identity check failed (see run log)', source)
+                                    DESCRIPTION_FAILURE, source)
                     except Exception:
                         pass
                 raise
             if args.post_status:
                 post_status(args.github_pr, args.head, 'success',
-                            'All PR commits match the authorized identity source', source)
+                            DESCRIPTION_SUCCESS, source)
         else:
             result = check(args.repo, args.commit, args.github_repo, args.range, source)
         print(json.dumps(result, sort_keys=True))

@@ -7,6 +7,7 @@ import re
 import shutil
 import subprocess
 import sys
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -38,14 +39,19 @@ PINS={
  CI:'21edad85295cdbc452ed4800e56fe55836d609059f7fa96d7cd8d9aa299e1e17',
  'SYSTEM/ATTRIBUTION/authorized-identities.json':'208207f03061940b4517a0c7e0f99b93da647a1f73fe0bbece1db3c047d6a3f0',
  'scripts/identity_source.py':'b176e2f94d4c8a7e4aec1f6972fcc19f7c415c6aa6c3701d5efc369a42aefc9e',
- 'scripts/check-git-identity.py':'4354c8e136f1b8c016fe0a81239e5a21de5ad4d8b7db527d014b5b591ec6b3be',
- '.github/workflows/attribution-identity.yml':'3c3c2b186457d85d131dbfc88674f844ba3c6176a8e5ce912ba5493961d27e81',
- '.github/workflows/attribution-identity-caller.yml':'bf03ee86aebe90f01149fee0bfe364a52d1b2c983083fe19d2701f3a5938b929'}
+ 'scripts/check-git-identity.py':'1185c91f33034f7dec3ecc60f126bc63b99ca9361c4b488a372a1e35265406e9',
+ '.github/workflows/attribution-identity.yml':'04fff4c6e5329b59c876f389d8947ff0216e8f056f7d6a4ef3dc121f68139a76',
+ '.github/workflows/attribution-identity-caller.yml':'6a745e62ee3a9f93521e82ae0b9f10f7a4cac53055cf66a6792be81f0e1f4705',
+ '.github/workflows/des-premerge.yml':'03c091ace4f6877734de3f86d35b93e179e73485e6078d64d720175f1a89fbf5'}
 PROTECTED=set(PINS)|{'SYSTEM/RECOVERY-SOURCES.json','SYSTEM/ATTRIBUTION/MC01/v1/mc01_probe.py',
  'SYSTEM/ATTRIBUTION/MC01/v1/MC01-POLICY.md','.github/workflows/mc01-attribution-v1.yml',
  'SYSTEM/ATTRIBUTION/MC01/commits-frontier.json'}
 MANDATES='SYSTEM/ATTRIBUTION/mandates/'
+EVIDENCE_GRACE_SECONDS=120
+ACTIVE_EVIDENCE_TIMEOUT_SECONDS=600
+MAX_RECOVERY_SECONDS=660
 class Hold(ValueError):pass
+class Pending(ValueError):pass
 
 def need(ok,message):
     if not ok:raise Hold(message)
@@ -181,25 +187,71 @@ def validate(n,get,log,now,expected_base=None,expected_head=None):
         rr=page(get,R+'/actions/runs?head_sha='+ref,'workflow_runs',maximum=300,key='id')
         need(all(x['head_sha']==ref for x in rr),'Filtro workflow divergente');runs+=rr
     need(len({r['id'] for r in runs})==len(runs),'Run duplicato')
-    proofs=[];docs=[]
+    proofs=[];docs=[];probe_runs=[];ci_runs=[]
     for r in runs:
         event=r.get('event')
-        if (event in ('pull_request_target','workflow_dispatch') and
-            eligible_run(r,PROBE,head if event=='pull_request_target' else base,event)
-            and r.get('workflow_id')==PROBE_ID and r['actor']['id']==r['triggering_actor']['id']==OWNER):
-            jobs=page(get,R+'/actions/runs/'+str(r['id'])+'/attempts/1/jobs','jobs',maximum=100,key='id')
-            js=[j for j in jobs if job_pass(j,r,'probe',now)]
-            if len(js)!=1:continue
-            rec=original(log(js[0]['id']))
-            # A dispatch on the same base can belong to a different PR.
-            if rec.get('pull_request')!=n or rec.get('head')!=head:continue
-            verify_receipt(rec,n,base,head,r,manifest);proofs.append((r,js[0]))
-        if eligible_run(r,CI,head,'pull_request') and r.get('workflow_id')==CI_ID:
-            jobs=page(get,R+'/actions/runs/'+str(r['id'])+'/attempts/1/jobs','jobs',maximum=100,key='id')
-            for j in jobs:
-                if job_pass(j,r,'validate',now):
-                    k=docs_proof(log(j['id']),get,n,base,head)
-                    docs.append((r,j,k))
+        if (event in ('pull_request_target','workflow_dispatch')
+            and r.get('path')==PROBE and r.get('workflow_id')==PROBE_ID
+            and (r.get('repository') or {}).get('id')==RID
+            and r.get('head_sha')==(head if event=='pull_request_target' else base)
+            and (r.get('actor') or {}).get('id')==OWNER
+            and (r.get('triggering_actor') or {}).get('id')==OWNER):
+            probe_runs.append(r)
+            if eligible_run(r,PROBE,head if event=='pull_request_target' else base,event):
+                jobs=page(get,R+'/actions/runs/'+str(r['id'])+'/attempts/1/jobs','jobs',maximum=100,key='id')
+                js=[j for j in jobs if job_pass(j,r,'probe',now)]
+                if len(js)!=1:continue
+                rec=original(log(js[0]['id']))
+                # A dispatch on the same base can belong to a different PR.
+                if rec.get('pull_request')!=n or rec.get('head')!=head:continue
+                verify_receipt(rec,n,base,head,r,manifest);proofs.append((r,js[0]))
+        if (r.get('path')==CI and r.get('workflow_id')==CI_ID
+            and (r.get('repository') or {}).get('id')==RID
+            and r.get('event')=='pull_request' and r.get('head_sha')==head):
+            ci_runs.append(r)
+            if eligible_run(r,CI,head,'pull_request'):
+                jobs=page(get,R+'/actions/runs/'+str(r['id'])+'/attempts/1/jobs','jobs',maximum=100,key='id')
+                for j in jobs:
+                    if job_pass(j,r,'validate',now):
+                        k=docs_proof(log(j['id']),get,n,base,head)
+                        docs.append((r,j,k))
+    need(len(proofs)<=4,'AG03 originale o CI documentale non PASS')
+    def sort_run(r):
+        try:return (str(r.get('created_at') or ''),int(r.get('id',0)))
+        except Exception:return ('',0)
+    def evidence_state(rlist):
+        # Skipped runs (for example probe skipped on a Draft) are not evidence.
+        usable=[r for r in rlist if not (r.get('run_attempt')==1 and r.get('status')=='completed' and r.get('conclusion')=='skipped')]
+        if not usable:return 'missing'
+        latest=max(usable,key=sort_run)
+        if latest.get('run_attempt')!=1:return 'failed'
+        if latest.get('status')!='completed':
+            try:
+                started=latest.get('run_started_at') or latest.get('created_at')
+                expired=not started or (now-stamp(started)).total_seconds()>ACTIVE_EVIDENCE_TIMEOUT_SECONDS
+            except Exception:expired=True
+            return 'failed' if expired else 'pending'
+        # A completed run that did not yield an eligible original proof is invalid.
+        return 'failed'
+    failed_labels=[];pending_labels=[];missing_labels=[]
+    for label,proof_list,rlist in (('AG03',proofs,probe_runs),('CI',docs,ci_runs)):
+        if proof_list:continue
+        state=evidence_state(rlist)
+        if state=='failed':failed_labels.append(label)
+        elif state=='pending':pending_labels.append(label)
+        else:missing_labels.append(label)
+    if not (proofs and docs):
+        if failed_labels:
+            raise Hold('AG03 originale o CI documentale non PASS')
+        if pending_labels:
+            raise Pending('evidence still in progress: '+','.join(pending_labels))
+        updated=p.get('updated_at');age=None
+        if isinstance(updated,str):
+            try:age=(now-stamp(updated)).total_seconds()
+            except Exception:age=None
+        if age is not None and 0<=age<EVIDENCE_GRACE_SECONDS:
+            raise Pending('expected evidence not yet available: '+','.join(missing_labels))
+        raise Hold('AG03 originale o CI documentale non PASS')
     need(1<=len(proofs)<=4 and docs,'AG03 originale o CI documentale non PASS')
     # Recheck the chosen original attempts and the mutable ref immediately
     # before allowing the owner to make a separate merge decision.
@@ -218,23 +270,25 @@ def post(head,state,description):
         '-f','state='+state,'-f','context='+CONTEXT,'-f','description='+description,
         '-f','target_url=https://github.com/'+REPO+'/actions/runs/'+run])
 
+ALLOWED_EVENTS=('pull_request_target','workflow_run','workflow_dispatch','push','schedule')
+
 def hosted_context():
     for key,value in {'GITHUB_REPOSITORY':REPO,'GITHUB_REPOSITORY_ID':str(RID),
         'GITHUB_REF':'refs/heads/main','GITHUB_WORKFLOW_REF':REPO+'/'+WORKFLOW+'@refs/heads/main'}.items():
         need(os.environ.get(key)==value,'Contesto hosted non fidato')
     base=os.environ.get('GITHUB_SHA')
     need(oid(base) and os.environ.get('GITHUB_WORKFLOW_SHA')==base,'SHA hosted non fidato')
-    need(os.environ.get('GITHUB_EVENT_NAME') in ('pull_request_target','workflow_run','workflow_dispatch','push'),'Evento non ammesso')
+    need(os.environ.get('GITHUB_EVENT_NAME') in ALLOWED_EVENTS,'Evento non ammesso')
     checkout=subprocess.run(['git','rev-parse','HEAD'],check=True,capture_output=True,text=True).stdout.strip()
     need(checkout==base,'Checkout trusted divergente')
     return base
 
-def evaluate(get,log,post,now,base):
+def evaluate_result(get,log,post,now,base):
     need(get(R+'/git/ref/heads/main')['object']['sha']==base,'Workflow su main obsoleta')
     ps=page(get,R+'/pulls?state=open',maximum=100,key='number')
     if not ps:
-        print('DES_PREMERGE_IDLE / nessuna PR aperta'); return 0
-    holds=0
+        print('DES_PREMERGE_IDLE / nessuna PR aperta'); return (0,0)
+    holds=0;pending=0
     for p in ps:
         n=p['number']; head=p['head']['sha']
         repo=p.get('head',{}).get('repo') or {}
@@ -253,15 +307,46 @@ def evaluate(get,log,post,now,base):
             result=validate(n,get,log,now,base,head)
             post(head,'success','Original evidence and exact base/head PASS')
             print('DES_PREMERGE_PASS / '+json.dumps(result,sort_keys=True))
+        except Pending as e:
+            pending+=1
+            print('DES_PREMERGE_PENDING / PR '+str(n)+' / '+str(e))
         except Exception as e:
             # Never pass through untrusted API bodies, paths or commit messages.
             post(head,'failure','DES evidence missing, stale or not permitted')
             print('DES_PREMERGE_HOLD / PR '+str(n)+' / '+(str(e) if type(e) is Hold else type(e).__name__))
             holds+=1
-    return 1 if holds else 0
+    return (1 if holds else 0,pending)
+
+def evaluate(get,log,post,now,base):
+    return evaluate_result(get,log,post,now,base)[0]
+
+def evaluate_with_recovery(get,log,post,base,now_fn,monotonic_fn,sleep_fn,wait_seconds,poll_seconds):
+    wait=max(0.0,min(float(wait_seconds),float(MAX_RECOVERY_SECONDS)))
+    poll=max(0.1,float(poll_seconds))
+    deadline=monotonic_fn()+wait
+    last_rc=0
+    while True:
+        # A HOLD on one candidate must not stop recovery of other PENDING PRs.
+        rc,pending=evaluate_result(get,log,post,now_fn(),base)
+        last_rc=rc
+        if not pending:return rc
+        remaining=deadline-monotonic_fn()
+        if remaining<=0:
+            print('DES_PREMERGE_RECOVERY_EXHAUSTED / pending='+str(pending))
+            return last_rc
+        delay=min(poll,remaining)
+        print('DES_PREMERGE_RECOVERY_WAIT / pending='+str(pending)+' seconds='+str(round(delay,1)),flush=True)
+        sleep_fn(delay)
 
 def main():
-    return evaluate(get,log,post,datetime.now(timezone.utc),hosted_context())
+    base=hosted_context()
+    try:
+        wait=float(os.environ.get('DES_PREMERGE_RECOVERY_SECONDS','0') or 0)
+        poll=float(os.environ.get('DES_PREMERGE_POLL_SECONDS','10') or 10)
+    except ValueError as exc:
+        raise Hold('Configurazione recovery non valida') from exc
+    return evaluate_with_recovery(get,log,post,base,lambda:datetime.now(timezone.utc),
+        time.monotonic,time.sleep,wait,poll)
 
 if __name__=='__main__':
     try: sys.exit(main())

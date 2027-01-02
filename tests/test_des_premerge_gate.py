@@ -1,10 +1,12 @@
 import importlib.util
+import os
 import pathlib
 import json
 import re
+import types
 import unittest
 from copy import deepcopy
-from datetime import datetime,timezone
+from datetime import datetime,timezone,timedelta
 from unittest.mock import patch
 spec=importlib.util.spec_from_file_location('gate',pathlib.Path(__file__).resolve().parents[1]/'scripts/des_premerge_gate.py')
 g=importlib.util.module_from_spec(spec);spec.loader.exec_module(g)
@@ -122,6 +124,202 @@ class Fixture(unittest.TestCase):
         writes=[];self.probe['conclusion']='skipped'
         self.assertEqual(g.evaluate(self.get,self.log,lambda *a:writes.append(a),NOW,B),1)
         self.assertEqual([x[1] for x in writes],['pending','failure'])
+
+    def _recent_probe_active(self):
+        self.p['updated_at'] = '2026-12-24T11:59:00Z'
+        self.probe.update(status='in_progress', conclusion=None,
+                          run_started_at='2026-12-24T11:59:00Z')
+        self.jobs[1].update(started_at='2026-12-24T11:59:05Z', completed_at='2026-12-24T11:59:15Z')
+
+    def _recent_ci_active(self):
+        self.p['updated_at'] = '2026-12-24T11:59:00Z'
+        self.ci.update(status='in_progress', conclusion=None,
+                       run_started_at='2026-12-24T11:59:00Z')
+        self.jobs[2].update(started_at='2026-12-24T11:59:05Z', completed_at='2026-12-24T11:59:15Z')
+
+    def _complete_probe(self):
+        self.probe.update(status='completed', conclusion='success',
+                          run_started_at='2026-12-24T11:59:00Z')
+        self.jobs[1].update(started_at='2026-12-24T11:59:05Z', completed_at='2026-12-24T11:59:15Z')
+
+    def _complete_ci(self):
+        self.ci.update(status='completed', conclusion='success',
+                       run_started_at='2026-12-24T11:59:00Z')
+        self.jobs[2].update(started_at='2026-12-24T11:59:05Z', completed_at='2026-12-24T11:59:15Z')
+
+    def test_ci_complete_probe_in_progress_is_pending_not_failure(self):
+        self._recent_probe_active()
+        with self.assertRaises(g.Pending):
+            self.runcheck()
+        writes = []
+        self.assertEqual(g.evaluate(self.get, self.log, lambda *a: writes.append(a), NOW, B), 0)
+        self.assertEqual([x[1] for x in writes], ['pending'])
+        self.assertEqual([x[2] for x in writes], ['Checking original DES evidence'])
+
+    def test_probe_complete_ci_in_progress_is_pending_not_failure(self):
+        self._recent_ci_active()
+        with self.assertRaises(g.Pending):
+            self.runcheck()
+        writes = []
+        self.assertEqual(g.evaluate(self.get, self.log, lambda *a: writes.append(a), NOW, B), 0)
+        self.assertEqual([x[1] for x in writes], ['pending'])
+
+    def test_ci_completes_before_ag03_then_gate_passes(self):
+        self._recent_probe_active()
+        self.assertEqual(g.evaluate(self.get, self.log, lambda *a: None, NOW, B), 0)
+        self._complete_probe()
+        writes = []
+        self.assertEqual(g.evaluate(self.get, self.log, lambda *a: writes.append(a), NOW, B), 0)
+        self.assertEqual([x[1] for x in writes], ['pending', 'success'])
+
+    def test_ag03_completes_before_ci_then_gate_passes(self):
+        self._recent_ci_active()
+        self.assertEqual(g.evaluate(self.get, self.log, lambda *a: None, NOW, B), 0)
+        self._complete_probe()
+        self._complete_ci()
+        writes = []
+        self.assertEqual(g.evaluate(self.get, self.log, lambda *a: writes.append(a), NOW, B), 0)
+        self.assertEqual([x[1] for x in writes], ['pending', 'success'])
+
+    def test_failed_evidence_remains_blocking_failure(self):
+        self.probe.update(conclusion='failure')
+        writes = []
+        self.assertEqual(g.evaluate(self.get, self.log, lambda *a: writes.append(a), NOW, B), 1)
+        self.assertEqual([x[1] for x in writes], ['pending', 'failure'])
+
+    def test_missing_evidence_within_grace_is_pending(self):
+        self.probe['path'] = 'other.yml'
+        self.p['updated_at'] = '2026-12-24T11:59:30Z'
+        with self.assertRaises(g.Pending):
+            self.runcheck()
+        writes = []
+        self.assertEqual(g.evaluate(self.get, self.log, lambda *a: writes.append(a), NOW, B), 0)
+        self.assertEqual([x[1] for x in writes], ['pending'])
+
+    def test_missing_evidence_after_grace_is_failure(self):
+        self.probe['path'] = 'other.yml'
+        self.p['updated_at'] = '2026-12-24T11:50:00Z'
+        with self.assertRaises(g.Hold):
+            self.runcheck()
+        writes = []
+        self.assertEqual(g.evaluate(self.get, self.log, lambda *a: writes.append(a), NOW, B), 1)
+        self.assertEqual([x[1] for x in writes], ['pending', 'failure'])
+
+    def test_in_progress_evidence_timeout_is_failure(self):
+        self.p['updated_at'] = '2026-12-24T11:59:00Z'
+        self.probe.update(status='in_progress', conclusion=None,
+                          run_started_at='2026-12-24T11:45:00Z')
+        with self.assertRaises(g.Hold):
+            self.runcheck()
+        writes = []
+        self.assertEqual(g.evaluate(self.get, self.log, lambda *a: writes.append(a), NOW, B), 1)
+        self.assertEqual([x[1] for x in writes], ['pending', 'failure'])
+
+    def test_reused_receipt_on_different_head_or_manifest_rejected(self):
+        for field, value in (('head', 'd' * 40), ('manifest_sha256', '0' * 64)):
+            with self.subTest(field=field):
+                saved = deepcopy(self.rec)
+                self.rec[field] = value
+                with self.assertRaises(g.Hold):
+                    self.runcheck()
+                self.rec = saved
+
+    def test_bounded_recovery_polls_pending_until_success(self):
+        self._recent_probe_active()
+        calls = {'evals': 0}
+        def toggling_get(path, raw=False):
+            route = path.removeprefix(g.R).split('?')[0]
+            if route == '/pulls':
+                calls['evals'] += 1
+                if calls['evals'] == 2:
+                    self._complete_probe()
+            return self.get(path, raw)
+        writes = []
+        rc = g.evaluate_with_recovery(
+            toggling_get, self.log, lambda *a: writes.append(a), B,
+            lambda: NOW, lambda: 0.0, lambda _: None, 10, 1)
+        self.assertEqual(rc, 0)
+        self.assertEqual(writes[-1][1], 'success')
+        self.assertEqual([x[1] for x in writes].count('failure'), 0)
+
+    def test_recovery_without_workflow_run_applies_active_timeout(self):
+        self.p['updated_at'] = '2026-12-24T11:59:00Z'
+        started = (NOW - timedelta(seconds=590)).strftime('%Y-%m-%dT%H:%M:%SZ')
+        self.probe.update(status='in_progress', conclusion=None, run_started_at=started)
+        clock = {'t': 0.0}
+        writes = []
+        rc = g.evaluate_with_recovery(
+            self.get, self.log, lambda *a: writes.append(a), B,
+            lambda: NOW + timedelta(seconds=clock['t']),
+            lambda: clock['t'],
+            lambda seconds: clock.__setitem__('t', clock['t'] + seconds),
+            60, 10)
+        self.assertEqual(rc, 1)
+        self.assertEqual(writes[-1][1], 'failure')
+        self.assertEqual([x[1] for x in writes].count('success'), 0)
+        self.assertGreaterEqual(clock['t'], 10)
+
+    def test_recovery_without_workflow_run_applies_missing_grace_timeout(self):
+        self.probe['path'] = 'other.yml'
+        self.p['updated_at'] = (NOW - timedelta(seconds=110)).strftime('%Y-%m-%dT%H:%M:%SZ')
+        clock = {'t': 0.0}
+        writes = []
+        rc = g.evaluate_with_recovery(
+            self.get, self.log, lambda *a: writes.append(a), B,
+            lambda: NOW + timedelta(seconds=clock['t']),
+            lambda: clock['t'],
+            lambda seconds: clock.__setitem__('t', clock['t'] + seconds),
+            60, 10)
+        self.assertEqual(rc, 1)
+        self.assertEqual(writes[-1][1], 'failure')
+        self.assertEqual([x[1] for x in writes].count('success'), 0)
+
+    def test_recovery_succeeds_without_workflow_run_event(self):
+        self._recent_probe_active()
+        calls = {'evals': 0}
+        def toggling_get(path, raw=False):
+            route = path.removeprefix(g.R).split('?')[0]
+            if route == '/pulls':
+                calls['evals'] += 1
+                if calls['evals'] == 2:
+                    self._complete_probe()
+            return self.get(path, raw)
+        writes = []
+        clock = {'t': 0.0}
+        rc = g.evaluate_with_recovery(
+            toggling_get, self.log, lambda *a: writes.append(a), B,
+            lambda: NOW, lambda: clock['t'],
+            lambda seconds: clock.__setitem__('t', clock['t'] + seconds), 10, 5)
+        self.assertEqual(rc, 0)
+        self.assertEqual(writes[-1][1], 'success')
+        self.assertNotIn('failure', [x[1] for x in writes])
+        self.assertEqual(calls['evals'], 2)
+
+    def test_scheduled_single_pass_is_bounded_without_polling(self):
+        self._recent_probe_active()
+        writes = []
+        rc = g.evaluate_with_recovery(
+            self.get, self.log, lambda *a: writes.append(a), B,
+            lambda: NOW, lambda: 0.0,
+            lambda _seconds: self.fail('scheduled pass must not poll or sleep'),
+            wait_seconds=0, poll_seconds=10)
+        self.assertEqual(rc, 0)
+        self.assertEqual([x[1] for x in writes], ['pending'])
+
+    def test_bounded_recovery_does_not_loop_forever_and_never_passes(self):
+        self._recent_probe_active()
+        clock = {'t': 0.0}
+        def sleep_fn(_):
+            clock['t'] += 1.0
+        writes = []
+        rc = g.evaluate_with_recovery(
+            self.get, self.log, lambda *a: writes.append(a), B,
+            lambda: NOW, lambda: clock['t'], sleep_fn, 2, 1)
+        self.assertEqual(rc, 0)
+        self.assertTrue(all(x[1] == 'pending' for x in writes))
+        self.assertGreaterEqual(clock['t'], 2.0)
+        self.assertLessEqual(clock['t'], 3.0)
+
 class MultiPRTests(unittest.TestCase):
     def setUp(self):
         self.data={x:x.encode() for x in g.PINS}
@@ -249,6 +447,66 @@ class MultiPRTests(unittest.TestCase):
         self.assertEqual(self.states('1'*40),['failure'])
         self.assertEqual(self.descs('1'*40),['Stale base: re-align and re-qualify'])
         self.assertEqual(self.states('2'*40),['pending','success'])
+    def test_recovery_continues_pending_when_another_pr_holds(self):
+        self.add_pr(59, '1' * 40)
+        self.add_pr(60, '2' * 40, probe_conclusion='failure')
+        self.add_pr(61, '3' * 40)
+        c61 = self.cfg[61]
+        c61['probe'].update(status='in_progress', conclusion=None,
+                             run_started_at='2026-12-24T11:59:00Z')
+        self.jobs[c61['pjob']].update(started_at='2026-12-24T11:59:05Z',
+                                      completed_at='2026-12-24T11:59:15Z')
+        evals = {'n': 0}
+        orig_get = self.get
+        def toggling_get(path, raw=False):
+            route = path.removeprefix(g.R).split('?')[0]
+            if route == '/pulls':
+                evals['n'] += 1
+                if evals['n'] >= 2:
+                    c61['probe'].update(status='completed', conclusion='success')
+            return orig_get(path, raw)
+        clock = {'t': 0.0}
+        rc = g.evaluate_with_recovery(
+            toggling_get, self.log, self.post, self.main,
+            lambda: NOW, lambda: clock['t'],
+            lambda seconds: clock.__setitem__('t', clock['t'] + seconds),
+            10, 5)
+        self.assertEqual(rc, 1)
+        self.assertEqual(self.states('1' * 40)[-1], 'success')
+        self.assertEqual(self.states('2' * 40)[-1], 'failure')
+        self.assertIn('pending', self.states('3' * 40))
+        self.assertEqual(self.states('3' * 40)[-1], 'success')
+
+    def test_coexistence_pass_hold_pending_recovers_pending_independently(self):
+        self.add_pr(59, '1' * 40)
+        self.add_pr(60, '2' * 40, probe_conclusion='failure')
+        self.add_pr(61, '3' * 40)
+        c61 = self.cfg[61]
+        c61['probe'].update(status='in_progress', conclusion=None,
+                            run_started_at='2026-12-24T11:59:00Z')
+        self.jobs[c61['pjob']].update(started_at='2026-12-24T11:59:05Z',
+                                      completed_at='2026-12-24T11:59:15Z')
+        polls = {'n': 0}
+        orig_get = self.get
+        def toggling_get(path, raw=False):
+            route = path.removeprefix(g.R).split('?')[0]
+            if route == '/pulls':
+                polls['n'] += 1
+                if polls['n'] >= 2:
+                    c61['probe'].update(status='completed', conclusion='success')
+            return orig_get(path, raw)
+        clock = {'t': 0.0}
+        rc = g.evaluate_with_recovery(
+            toggling_get, self.log, self.post, self.main,
+            lambda: NOW, lambda: clock['t'],
+            lambda seconds: clock.__setitem__('t', clock['t'] + seconds), 10, 5)
+        self.assertEqual(rc, 1)
+        self.assertEqual(self.states('1' * 40)[-1], 'success')
+        self.assertEqual(self.states('2' * 40)[-1], 'failure')
+        self.assertIn('pending', self.states('3' * 40))
+        self.assertEqual(self.states('3' * 40)[-1], 'success')
+        self.assertEqual(self.states('3' * 40).count('failure'), 0)
+
     def test_no_open_prs_is_idle(self):
         self.assertEqual(g.evaluate(self.get,self.log,self.post,NOW,self.main),0)
         self.assertEqual(self.writes,[])
@@ -315,6 +573,62 @@ class PageTests(unittest.TestCase):
     def test_duplicate_pr_number_rejected(self):
         rows=[{'id':1,'number':63},{'id':2,'number':63}]
         with self.assertRaisesRegex(g.Hold,'duplicato'):self.run_page(rows,'number')
+
+
+class PinConsistencyTests(unittest.TestCase):
+    def test_pins_match_working_tree(self):
+        import hashlib
+        root = pathlib.Path(__file__).resolve().parents[1]
+        for path, expected in g.PINS.items():
+            with self.subTest(path=path):
+                self.assertEqual(hashlib.sha256((root / path).read_bytes()).hexdigest(), expected)
+
+    def test_scheduled_recovery_is_bounded_and_non_recursive(self):
+        root = pathlib.Path(__file__).resolve().parents[1]
+        premerge = (root / '.github/workflows/des-premerge.yml').read_text()
+        gate = (root / 'scripts/des_premerge_gate.py').read_text()
+        self.assertIn('schedule:', premerge)
+        self.assertIn("cron: '*/10 * * * *'", premerge)
+        self.assertIn("github.event_name == 'schedule'", premerge)
+        self.assertIn("'0' || '660'", premerge)
+        self.assertIn('schedule', g.ALLOWED_EVENTS)
+        self.assertNotIn('/dispatches', gate)
+        self.assertNotIn('workflow run', gate)
+
+    def test_scheduled_hosted_context_is_allowed_and_other_events_rejected(self):
+        env = {
+            'GITHUB_REPOSITORY': g.REPO,
+            'GITHUB_REPOSITORY_ID': str(g.RID),
+            'GITHUB_REF': 'refs/heads/main',
+            'GITHUB_WORKFLOW_REF': g.REPO + '/' + g.WORKFLOW + '@refs/heads/main',
+            'GITHUB_SHA': 'a' * 40,
+            'GITHUB_WORKFLOW_SHA': 'a' * 40,
+            'GITHUB_EVENT_NAME': 'schedule',
+        }
+        proc = types.SimpleNamespace(stdout='a' * 40 + '\n')
+        with patch.dict(os.environ, env, clear=False), \
+             patch.object(g.subprocess, 'run', return_value=proc):
+            self.assertEqual(g.hosted_context(), 'a' * 40)
+        env['GITHUB_EVENT_NAME'] = 'issues'
+        with patch.dict(os.environ, env, clear=False), \
+             patch.object(g.subprocess, 'run', return_value=proc):
+            with self.assertRaisesRegex(g.Hold, 'Evento non ammesso'):
+                g.hosted_context()
+
+    def test_workflow_triggers_and_recovery_configuration(self):
+        root = pathlib.Path(__file__).resolve().parents[1]
+        caller = (root / '.github/workflows/attribution-identity-caller.yml').read_text()
+        self.assertIn('converted_to_draft', caller)
+        self.assertIn('concurrency:', caller)
+        self.assertIn('cancel-in-progress: true', caller)
+        reusable = (root / '.github/workflows/attribution-identity.yml').read_text()
+        self.assertIn('ATTR_EVENT_ACTION', reusable)
+        self.assertIn('ATTR_LIFECYCLE', reusable)
+        self.assertNotIn('\n    if:', reusable)
+        premerge = (root / '.github/workflows/des-premerge.yml').read_text()
+        self.assertIn('Validate DES documentation', premerge)
+        self.assertIn('Validate DES attribution', premerge)
+        self.assertIn('DES_PREMERGE_RECOVERY_SECONDS', premerge)
 
 
 if __name__=='__main__':
