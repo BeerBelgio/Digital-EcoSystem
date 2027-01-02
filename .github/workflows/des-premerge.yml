@@ -34,4 +34,6 @@ jobs:
       - name: Verify native evidence and report exact candidate status
         env:
           GH_TOKEN: ${{ github.token }}
+          DES_PREMERGE_RECOVERY_SECONDS: '120'
+          DES_PREMERGE_POLL_SECONDS: '10'
         run: python3 -B scripts/des_premerge_gate.py

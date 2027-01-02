@@ -63,6 +63,10 @@ jobs:
           PR_NUMBER: ${{ inputs.pr_number || github.event.pull_request.number }}
           BASE_SHA: ${{ inputs.base_sha || github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ inputs.head_sha || github.event.pull_request.head.sha }}
+          ATTR_LIFECYCLE: ${{ (inputs.pr_number == '' && inputs.base_sha == '' && inputs.head_sha == '') && 'auto' || 'explicit' }}
+          ATTR_EVENT_ACTION: ${{ github.event.action }}
+          ATTR_EVENT_HEAD: ${{ github.event.pull_request.head.sha }}
+          ATTR_EVENT_BASE: ${{ github.event.pull_request.base.sha }}
         run: |
           set -euo pipefail
           test -n "$PR_NUMBER"
