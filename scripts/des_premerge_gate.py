@@ -42,14 +42,14 @@ PINS={
  'scripts/check-git-identity.py':'1185c91f33034f7dec3ecc60f126bc63b99ca9361c4b488a372a1e35265406e9',
  '.github/workflows/attribution-identity.yml':'04fff4c6e5329b59c876f389d8947ff0216e8f056f7d6a4ef3dc121f68139a76',
  '.github/workflows/attribution-identity-caller.yml':'6a745e62ee3a9f93521e82ae0b9f10f7a4cac53055cf66a6792be81f0e1f4705',
- '.github/workflows/des-premerge.yml':'8b5491131ed30ff352f9f5ab635acba6a819df408e1f1054bec4e606af3bac82'}
+ '.github/workflows/des-premerge.yml':'03c091ace4f6877734de3f86d35b93e179e73485e6078d64d720175f1a89fbf5'}
 PROTECTED=set(PINS)|{'SYSTEM/RECOVERY-SOURCES.json','SYSTEM/ATTRIBUTION/MC01/v1/mc01_probe.py',
  'SYSTEM/ATTRIBUTION/MC01/v1/MC01-POLICY.md','.github/workflows/mc01-attribution-v1.yml',
  'SYSTEM/ATTRIBUTION/MC01/commits-frontier.json'}
 MANDATES='SYSTEM/ATTRIBUTION/mandates/'
 EVIDENCE_GRACE_SECONDS=120
 ACTIVE_EVIDENCE_TIMEOUT_SECONDS=600
-MAX_RECOVERY_SECONDS=120
+MAX_RECOVERY_SECONDS=660
 class Hold(ValueError):pass
 class Pending(ValueError):pass
 
@@ -270,13 +270,15 @@ def post(head,state,description):
         '-f','state='+state,'-f','context='+CONTEXT,'-f','description='+description,
         '-f','target_url=https://github.com/'+REPO+'/actions/runs/'+run])
 
+ALLOWED_EVENTS=('pull_request_target','workflow_run','workflow_dispatch','push','schedule')
+
 def hosted_context():
     for key,value in {'GITHUB_REPOSITORY':REPO,'GITHUB_REPOSITORY_ID':str(RID),
         'GITHUB_REF':'refs/heads/main','GITHUB_WORKFLOW_REF':REPO+'/'+WORKFLOW+'@refs/heads/main'}.items():
         need(os.environ.get(key)==value,'Contesto hosted non fidato')
     base=os.environ.get('GITHUB_SHA')
     need(oid(base) and os.environ.get('GITHUB_WORKFLOW_SHA')==base,'SHA hosted non fidato')
-    need(os.environ.get('GITHUB_EVENT_NAME') in ('pull_request_target','workflow_run','workflow_dispatch','push'),'Evento non ammesso')
+    need(os.environ.get('GITHUB_EVENT_NAME') in ALLOWED_EVENTS,'Evento non ammesso')
     checkout=subprocess.run(['git','rev-parse','HEAD'],check=True,capture_output=True,text=True).stdout.strip()
     need(checkout==base,'Checkout trusted divergente')
     return base
@@ -322,12 +324,19 @@ def evaluate_with_recovery(get,log,post,base,now_fn,monotonic_fn,sleep_fn,wait_s
     wait=max(0.0,min(float(wait_seconds),float(MAX_RECOVERY_SECONDS)))
     poll=max(0.1,float(poll_seconds))
     deadline=monotonic_fn()+wait
+    last_rc=0
     while True:
+        # A HOLD on one candidate must not stop recovery of other PENDING PRs.
         rc,pending=evaluate_result(get,log,post,now_fn(),base)
-        if rc or not pending:return rc
+        last_rc=rc
+        if not pending:return rc
         remaining=deadline-monotonic_fn()
-        if remaining<=0:return 0
-        sleep_fn(min(poll,remaining))
+        if remaining<=0:
+            print('DES_PREMERGE_RECOVERY_EXHAUSTED / pending='+str(pending))
+            return last_rc
+        delay=min(poll,remaining)
+        print('DES_PREMERGE_RECOVERY_WAIT / pending='+str(pending)+' seconds='+str(round(delay,1)),flush=True)
+        sleep_fn(delay)
 
 def main():
     base=hosted_context()

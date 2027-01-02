@@ -11,6 +11,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Bounded, non-recursive fallback sweep for PENDING evidence even if a
+  # workflow_run event is missing or delayed. Each scheduled run is a single
+  # read-only evaluation pass (no polling wait) under the same concurrency group.
+  schedule:
+    - cron: '*/10 * * * *'
 permissions:
   contents: read
   pull-requests: read
@@ -22,7 +27,7 @@ concurrency:
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
@@ -34,6 +39,6 @@ jobs:
       - name: Verify native evidence and report exact candidate status
         env:
           GH_TOKEN: ${{ github.token }}
-          DES_PREMERGE_RECOVERY_SECONDS: '120'
+          DES_PREMERGE_RECOVERY_SECONDS: "${{ github.event_name == 'schedule' && '0' || '660' }}"
           DES_PREMERGE_POLL_SECONDS: '10'
         run: python3 -B scripts/des_premerge_gate.py
