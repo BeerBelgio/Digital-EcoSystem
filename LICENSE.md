@@ -1,6 +1,6 @@
 # DES — Licensing
 
-Copyright © 2026 Matteo Belgiovine / BeerBelgio, to the extent applicable.
+Copyright © 2026–2027 Matteo Belgiovine / BeerBelgio, to the extent applicable.
 
 This repository uses a mixed licensing structure. Only rights held and lawfully grantable by the licensor are licensed. References to third-party works, facts and ideas do not grant rights over those works, facts or ideas.
 
